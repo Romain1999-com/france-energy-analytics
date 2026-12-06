@@ -1,0 +1,13 @@
+﻿id_convention;parametre;description;version
+C01;CALENDRIER;Europe/Paris pour les annees et UTC pour les cles;DS01_PREPARATION_V1.0
+C02;DOUBLONS;Application du registre temporel RTE valide;DS01_PREPARATION_V1.0
+C03;VALEURS_MANQUANTES;Aucune imputation;DS01_PREPARATION_V1.0
+C04;PUISSANCE;Moyenne temporelle si toutes les mesures attendues existent;DS01_PREPARATION_V1.0
+C05;ENERGIE;Estimation par puissance moyenne et duree de 1 heure;DS01_PREPARATION_V1.0
+C06;ECHANGES_COMMERCIAUX;Mesures retenues a 00 et 30 minutes;DS01_PREPARATION_V1.0
+C07;CARBONE;Moyenne temporelle non ponderee par la production;DS01_PREPARATION_V1.0
+C08;RESERVES;Exclusion individuelle dans la version stricte;DS01_PREPARATION_V1.0
+C09;PRODUCTION_TOTALE;Somme des huit filieres principales hors pompage;DS01_PREPARATION_V1.0
+C10;RENOUVELABLES;Proxy eolien solaire hydraulique et bioenergies;DS01_PREPARATION_V1.0
+C11;SYNTHESES_ANNUELLES;Sommes observees non extrapolees aux heures absentes;DS01_PREPARATION_V1.0
+C12;CERTIFICATION;Indicateurs derives non certifies par RTE;DS01_PREPARATION_V1.0

@@ -1,0 +1,24 @@
+﻿id_controle,controle,controle_valide,statut
+C01,Nombre de fichiers sources,True,OK
+C02,Nombre d'enregistrements,True,OK
+C03,Nombre de variables,True,OK
+C04,Nombre de departements,True,OK
+C05,Nombre de regles par code,True,OK
+C06,Nombre de regles techniques,True,OK
+C07,Nombre de regles operationnelles,True,OK
+C08,Unicite des identifiants,True,OK
+C09,Unicite des priorites,True,OK
+C10,Ordre des priorites,True,OK
+C11,Couverture des regles operationnelles,True,OK
+C12,Nombre de tests synthetiques,True,OK
+C13,Validation des tests synthetiques,True,OK
+C14,Concordance des regles attendues et obtenues,True,OK
+C15,Couverture des regles par les tests,True,OK
+C16,Nombre de controles precedents,True,OK
+C17,Validation des controles precedents,True,OK
+C18,Couverture des codes observes,True,OK
+C19,Concordance nationale des codes,True,OK
+C20,Concordance des situations exclusives,True,OK
+C21,Conservation des mesures originales,True,OK
+C22,Conservation des codes originaux,True,OK
+C23,Absence d'imputation dans la politique technique,True,OK

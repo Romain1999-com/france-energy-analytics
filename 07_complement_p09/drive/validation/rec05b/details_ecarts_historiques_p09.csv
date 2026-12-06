@@ -1,0 +1,13 @@
+code_region;id_heure;date_heure_utc;moyenne;contributions;moyenne_historique;contributions_historiques;ecart_contributions;moyennes_conformes;variable;perimetre
+28;4028;2021-06-17 18:00:00+00:00;;0;9.0;1;-1;False;N;REGIONAL
+28;5942;2021-09-05 12:00:00+00:00;;0;9.0;1;-1;False;N;REGIONAL
+28;10868;2022-03-29 18:00:00+00:00;;0;9.0;1;-1;False;N;REGIONAL
+53;20717;2023-05-14 03:00:00+00:00;;0;9.0;1;-1;False;N;REGIONAL
+53;23667;2023-09-14 01:00:00+00:00;;0;9.0;1;-1;False;N;REGIONAL
+75;1329;2021-02-25 07:00:00+00:00;;0;9.0;1;-1;False;N;REGIONAL
+;1329;2021-02-25 07:00:00+00:00;;0;9.0;1;-1;False;N;NATIONAL
+;4028;2021-06-17 18:00:00+00:00;;0;9.0;1;-1;False;N;NATIONAL
+;5942;2021-09-05 12:00:00+00:00;;0;9.0;1;-1;False;N;NATIONAL
+;10868;2022-03-29 18:00:00+00:00;;0;9.0;1;-1;False;N;NATIONAL
+;20717;2023-05-14 03:00:00+00:00;;0;9.0;1;-1;False;N;NATIONAL
+;23667;2023-09-14 01:00:00+00:00;;0;9.0;1;-1;False;N;NATIONAL

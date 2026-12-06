@@ -1,0 +1,223 @@
+﻿niveau;mode;variable;origine;type_pandas;presents;absents;taux_presence_pct;non_additif_temps
+national;principal;id_heure;REFERENTIEL_COMMUN;object;43824;0;100.0;False
+national;principal;date_heure_utc;REFERENTIEL_COMMUN;object;43824;0;100.0;False
+national;principal;annee;REFERENTIEL_COMMUN;object;43824;0;100.0;False
+national;principal;energie_Consommation (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Prévision J-1 (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Prévision J (MW);RTE;float64;43771;53;99.87906170135086;True
+national;principal;energie_Fioul (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Charbon (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Gaz (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Nucléaire (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Eolien (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Solaire (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Hydraulique (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Pompage (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Bioénergies (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Ech. physiques (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Taux de CO2 (g/kWh);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Ech. comm. Angleterre (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Ech. comm. Espagne (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Ech. comm. Italie (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Ech. comm. Suisse (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Ech. comm. Allemagne-Belgique (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Fioul - TAC (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Fioul - Cogénération (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Fioul - Autres (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Gaz - TAC (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Gaz - Cogénération (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Gaz - CCG (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Gaz - Autres (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Hydraulique - Fil de l'eau + éclusée (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Hydraulique - Lacs (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Hydraulique - STEP turbinage (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Bioénergies - Déchets (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Bioénergies - Biomasse (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Bioénergies - Biogaz (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Thermique_calcule (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Production_totale_calculee (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Production_renouvelable_calculee (MW);RTE;float64;43819;5;99.98859072654254;True
+national;principal;energie_Consommation_estimee (MWh);RTE;float64;43819;5;99.98859072654254;False
+national;principal;energie_Production_estimee (MWh);RTE;float64;43819;5;99.98859072654254;False
+national;principal;energie_Production_renouvelable_estimee (MWh);RTE;float64;43819;5;99.98859072654254;False
+national;principal;energie_Part_renouvelable_calculee (%);RTE;float64;43819;5;99.98859072654254;True
+national;principal;meteo_T;Meteo-France;float64;43824;0;100.0;True
+national;principal;meteo_TN;Meteo-France;float64;43824;0;100.0;True
+national;principal;meteo_TX;Meteo-France;float64;43824;0;100.0;True
+national;principal;meteo_RR1;Meteo-France;float64;43824;0;100.0;True
+national;principal;meteo_FF;Meteo-France;float64;43824;0;100.0;True
+national;principal;meteo_DD;Meteo-France;float64;43824;0;100.0;True
+national;principal;meteo_GLO;Meteo-France;float64;3641;40183;8.308232931726907;True
+national;principal;meteo_INS;Meteo-France;float64;2687;41137;6.131343556042351;True
+national;principal;meteo_U;Meteo-France;float64;43824;0;100.0;True
+national;principal;meteo_TD;Meteo-France;float64;43824;0;100.0;True
+national;principal;meteo_FXI;Meteo-France;float64;43824;0;100.0;True
+national;principal;meteo_FXY;Meteo-France;float64;43824;0;100.0;True
+national;principal;meteo_PSTAT;Meteo-France;float64;43824;0;100.0;True
+national;principal;meteo_PMER;Meteo-France;float64;43824;0;100.0;True
+national;principal;meteo_N;Meteo-France;float64;250;43574;0.5704636728733115;True
+national;principal;population_totale;INSEE;int64;43824;0;100.0;True
+national;principal;statut_population;INSEE;object;43824;0;100.0;False
+national;strict;id_heure;REFERENTIEL_COMMUN;object;43824;0;100.0;False
+national;strict;date_heure_utc;REFERENTIEL_COMMUN;object;43824;0;100.0;False
+national;strict;annee;REFERENTIEL_COMMUN;object;43824;0;100.0;False
+national;strict;energie_Consommation (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Prévision J-1 (MW);RTE;float64;43814;10;99.97718145308507;True
+national;strict;energie_Prévision J (MW);RTE;float64;43766;58;99.86765242789339;True
+national;strict;energie_Fioul (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Charbon (MW);RTE;float64;43819;5;99.98859072654254;True
+national;strict;energie_Gaz (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Nucléaire (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Eolien (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Solaire (MW);RTE;float64;43819;5;99.98859072654254;True
+national;strict;energie_Hydraulique (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Pompage (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Bioénergies (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Ech. physiques (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Taux de CO2 (g/kWh);RTE;float64;43819;5;99.98859072654254;True
+national;strict;energie_Ech. comm. Angleterre (MW);RTE;float64;43816;8;99.98174516246806;True
+national;strict;energie_Ech. comm. Espagne (MW);RTE;float64;43817;7;99.98402701715955;True
+national;strict;energie_Ech. comm. Italie (MW);RTE;float64;43815;9;99.97946330777656;True
+national;strict;energie_Ech. comm. Suisse (MW);RTE;float64;43815;9;99.97946330777656;True
+national;strict;energie_Ech. comm. Allemagne-Belgique (MW);RTE;float64;43814;10;99.97718145308507;True
+national;strict;energie_Fioul - TAC (MW);RTE;float64;43819;5;99.98859072654254;True
+national;strict;energie_Fioul - Cogénération (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Fioul - Autres (MW);RTE;float64;43819;5;99.98859072654254;True
+national;strict;energie_Gaz - TAC (MW);RTE;float64;43819;5;99.98859072654254;True
+national;strict;energie_Gaz - Cogénération (MW);RTE;float64;43819;5;99.98859072654254;True
+national;strict;energie_Gaz - CCG (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Gaz - Autres (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Hydraulique - Fil de l'eau + éclusée (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Hydraulique - Lacs (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Hydraulique - STEP turbinage (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Bioénergies - Déchets (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Bioénergies - Biomasse (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Bioénergies - Biogaz (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Thermique_calcule (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Production_totale_calculee (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Production_renouvelable_calculee (MW);RTE;float64;43818;6;99.98630887185104;True
+national;strict;energie_Consommation_estimee (MWh);RTE;float64;43818;6;99.98630887185104;False
+national;strict;energie_Production_estimee (MWh);RTE;float64;43818;6;99.98630887185104;False
+national;strict;energie_Production_renouvelable_estimee (MWh);RTE;float64;43818;6;99.98630887185104;False
+national;strict;energie_Part_renouvelable_calculee (%);RTE;float64;43818;6;99.98630887185104;True
+national;strict;meteo_T;Meteo-France;float64;43824;0;100.0;True
+national;strict;meteo_TN;Meteo-France;float64;43824;0;100.0;True
+national;strict;meteo_TX;Meteo-France;float64;43824;0;100.0;True
+national;strict;meteo_RR1;Meteo-France;float64;43824;0;100.0;True
+national;strict;meteo_FF;Meteo-France;float64;43824;0;100.0;True
+national;strict;meteo_DD;Meteo-France;float64;43824;0;100.0;True
+national;strict;meteo_GLO;Meteo-France;float64;3641;40183;8.308232931726907;True
+national;strict;meteo_INS;Meteo-France;float64;2687;41137;6.131343556042351;True
+national;strict;meteo_U;Meteo-France;float64;43824;0;100.0;True
+national;strict;meteo_TD;Meteo-France;float64;43824;0;100.0;True
+national;strict;meteo_FXI;Meteo-France;float64;43824;0;100.0;True
+national;strict;meteo_FXY;Meteo-France;float64;43824;0;100.0;True
+national;strict;meteo_PSTAT;Meteo-France;float64;43824;0;100.0;True
+national;strict;meteo_PMER;Meteo-France;float64;43824;0;100.0;True
+national;strict;meteo_N;Meteo-France;float64;250;43574;0.5704636728733115;True
+national;strict;population_totale;INSEE;int64;43824;0;100.0;True
+national;strict;statut_population;INSEE;object;43824;0;100.0;False
+regional;principal;code_region;REFERENTIEL_COMMUN;object;525888;0;100.0;False
+regional;principal;id_heure;REFERENTIEL_COMMUN;object;525888;0;100.0;False
+regional;principal;date_heure_utc;REFERENTIEL_COMMUN;object;525888;0;100.0;False
+regional;principal;annee;REFERENTIEL_COMMUN;object;525888;0;100.0;False
+regional;principal;energie_Consommation (MW);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_Thermique (MW);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_Nucléaire (MW);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_Eolien (MW);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_Solaire (MW);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_Hydraulique (MW);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_Pompage (MW);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_Bioénergies (MW);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_Ech. physiques (MW);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_Eolien terrestre;RTE;float64;210504;315384;40.028294998174516;False
+regional;principal;energie_Eolien offshore;RTE;float64;210504;315384;40.028294998174516;False
+regional;principal;energie_TCO Thermique (%);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_TCO Nucléaire (%);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_TCO Eolien (%);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_TCO Solaire (%);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_TCO Hydraulique (%);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_TCO Bioénergies (%);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_TCH Thermique (%);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_TCH Nucléaire (%);RTE;float64;306733;219155;58.326677923816476;True
+regional;principal;energie_TCH Eolien (%);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_TCH Solaire (%);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_TCH Hydraulique (%);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_TCH Bioénergies (%);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_Production_totale_calculee (MW);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_Production_renouvelable_calculee (MW);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;energie_Consommation_estimee (MWh);RTE;float64;525828;60;99.98859072654254;False
+regional;principal;energie_Production_estimee (MWh);RTE;float64;525828;60;99.98859072654254;False
+regional;principal;energie_Production_renouvelable_estimee (MWh);RTE;float64;525828;60;99.98859072654254;False
+regional;principal;energie_Part_renouvelable_calculee (%);RTE;float64;525828;60;99.98859072654254;True
+regional;principal;meteo_T;Meteo-France;float64;525888;0;100.0;True
+regional;principal;meteo_TN;Meteo-France;float64;525888;0;100.0;True
+regional;principal;meteo_TX;Meteo-France;float64;525888;0;100.0;True
+regional;principal;meteo_RR1;Meteo-France;float64;525888;0;100.0;True
+regional;principal;meteo_FF;Meteo-France;float64;525888;0;100.0;True
+regional;principal;meteo_DD;Meteo-France;float64;525888;0;100.0;True
+regional;principal;meteo_GLO;Meteo-France;float64;3725;522163;0.7083257271510284;True
+regional;principal;meteo_INS;Meteo-France;float64;2808;523080;0.5339539978094195;True
+regional;principal;meteo_U;Meteo-France;float64;525888;0;100.0;True
+regional;principal;meteo_TD;Meteo-France;float64;525888;0;100.0;True
+regional;principal;meteo_FXI;Meteo-France;float64;525888;0;100.0;True
+regional;principal;meteo_FXY;Meteo-France;float64;525888;0;100.0;True
+regional;principal;meteo_PSTAT;Meteo-France;float64;525888;0;100.0;True
+regional;principal;meteo_PMER;Meteo-France;float64;525888;0;100.0;True
+regional;principal;meteo_N;Meteo-France;float64;251;525637;0.04772879396373372;True
+regional;principal;population_totale;INSEE;int64;525888;0;100.0;True
+regional;principal;statut_population;INSEE;object;525888;0;100.0;False
+regional;principal;consommation_estimee_kWh_par_habitant;CALCUL;float64;525828;60;99.98859072654254;False
+regional;principal;production_estimee_kWh_par_habitant;CALCUL;float64;525828;60;99.98859072654254;False
+regional;strict;code_region;REFERENTIEL_COMMUN;object;525888;0;100.0;False
+regional;strict;id_heure;REFERENTIEL_COMMUN;object;525888;0;100.0;False
+regional;strict;date_heure_utc;REFERENTIEL_COMMUN;object;525888;0;100.0;False
+regional;strict;annee;REFERENTIEL_COMMUN;object;525888;0;100.0;False
+regional;strict;energie_Consommation (MW);RTE;float64;525816;72;99.98630887185104;True
+regional;strict;energie_Thermique (MW);RTE;float64;525822;66;99.98744979919678;True
+regional;strict;energie_Nucléaire (MW);RTE;float64;525821;67;99.98725964463917;True
+regional;strict;energie_Eolien (MW);RTE;float64;525816;72;99.98630887185104;True
+regional;strict;energie_Solaire (MW);RTE;float64;525828;60;99.98859072654254;True
+regional;strict;energie_Hydraulique (MW);RTE;float64;525821;67;99.98725964463917;True
+regional;strict;energie_Pompage (MW);RTE;float64;525825;63;99.98802026286965;True
+regional;strict;energie_Bioénergies (MW);RTE;float64;525818;70;99.9866891809663;True
+regional;strict;energie_Ech. physiques (MW);RTE;float64;525816;72;99.98630887185104;True
+regional;strict;energie_Eolien terrestre;RTE;float64;210492;315396;40.02601314348302;False
+regional;strict;energie_Eolien offshore;RTE;float64;210501;315387;40.027724534501644;False
+regional;strict;energie_TCO Thermique (%);RTE;float64;525816;72;99.98630887185104;True
+regional;strict;energie_TCO Nucléaire (%);RTE;float64;525816;72;99.98630887185104;True
+regional;strict;energie_TCO Eolien (%);RTE;float64;525816;72;99.98630887185104;True
+regional;strict;energie_TCO Solaire (%);RTE;float64;525816;72;99.98630887185104;True
+regional;strict;energie_TCO Hydraulique (%);RTE;float64;525816;72;99.98630887185104;True
+regional;strict;energie_TCO Bioénergies (%);RTE;float64;525816;72;99.98630887185104;True
+regional;strict;energie_TCH Thermique (%);RTE;float64;525822;66;99.98744979919678;True
+regional;strict;energie_TCH Nucléaire (%);RTE;float64;306726;219162;58.32534684191311;True
+regional;strict;energie_TCH Eolien (%);RTE;float64;525816;72;99.98630887185104;True
+regional;strict;energie_TCH Solaire (%);RTE;float64;525828;60;99.98859072654254;True
+regional;strict;energie_TCH Hydraulique (%);RTE;float64;525821;67;99.98725964463917;True
+regional;strict;energie_TCH Bioénergies (%);RTE;float64;525818;70;99.9866891809663;True
+regional;strict;energie_Production_totale_calculee (MW);RTE;float64;525816;72;99.98630887185104;True
+regional;strict;energie_Production_renouvelable_calculee (MW);RTE;float64;525816;72;99.98630887185104;True
+regional;strict;energie_Consommation_estimee (MWh);RTE;float64;525816;72;99.98630887185104;False
+regional;strict;energie_Production_estimee (MWh);RTE;float64;525816;72;99.98630887185104;False
+regional;strict;energie_Production_renouvelable_estimee (MWh);RTE;float64;525816;72;99.98630887185104;False
+regional;strict;energie_Part_renouvelable_calculee (%);RTE;float64;525816;72;99.98630887185104;True
+regional;strict;meteo_T;Meteo-France;float64;525888;0;100.0;True
+regional;strict;meteo_TN;Meteo-France;float64;525888;0;100.0;True
+regional;strict;meteo_TX;Meteo-France;float64;525888;0;100.0;True
+regional;strict;meteo_RR1;Meteo-France;float64;525888;0;100.0;True
+regional;strict;meteo_FF;Meteo-France;float64;525888;0;100.0;True
+regional;strict;meteo_DD;Meteo-France;float64;525888;0;100.0;True
+regional;strict;meteo_GLO;Meteo-France;float64;3725;522163;0.7083257271510284;True
+regional;strict;meteo_INS;Meteo-France;float64;2808;523080;0.5339539978094195;True
+regional;strict;meteo_U;Meteo-France;float64;525888;0;100.0;True
+regional;strict;meteo_TD;Meteo-France;float64;525888;0;100.0;True
+regional;strict;meteo_FXI;Meteo-France;float64;525888;0;100.0;True
+regional;strict;meteo_FXY;Meteo-France;float64;525888;0;100.0;True
+regional;strict;meteo_PSTAT;Meteo-France;float64;525888;0;100.0;True
+regional;strict;meteo_PMER;Meteo-France;float64;525888;0;100.0;True
+regional;strict;meteo_N;Meteo-France;float64;251;525637;0.04772879396373372;True
+regional;strict;population_totale;INSEE;int64;525888;0;100.0;True
+regional;strict;statut_population;INSEE;object;525888;0;100.0;False
+regional;strict;consommation_estimee_kWh_par_habitant;CALCUL;float64;525816;72;99.98630887185104;False
+regional;strict;production_estimee_kWh_par_habitant;CALCUL;float64;525816;72;99.98630887185104;False

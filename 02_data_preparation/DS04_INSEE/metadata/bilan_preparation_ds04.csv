@@ -1,0 +1,2 @@
+﻿source;version;nombre_regions;nombre_annees;lignes_regionales;lignes_nationales;estimations_definitives;estimations_provisoires;referentiels_intacts;controles_valides;modification_source;imputation;jointure_intersources_effectuee;nombre_exports;statut
+DS04_INSEE;DS04_PREPARATION_V1.0;12;5;60;5;36;24;8;55;False;False;False;8;PREPARATION_DS04_VALIDEE

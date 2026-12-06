@@ -1,0 +1,7 @@
+code_departement;variable;heures_controlees;contributions_historiques;contributions_pilote;heures_avec_ecart;ecarts_justifies;ecarts_inexpliques
+01;GLO;43824;13;13;0;0;0
+01;INS;43824;23;23;0;0;0
+01;N;43824;0;0;0;0;0
+29;GLO;43824;537;537;0;0;0
+29;INS;43824;223;223;0;0;0
+29;N;43824;13;11;2;2;0

@@ -1,0 +1,4 @@
+﻿id_decision,categorie,decision,critere,utilisation_principale_stricte,utilisation_complementaire,utilisation_sensibilite,conservation_source
+D_R07_01,PRESSION_COHERENTE,UTILISATION_CONDITIONNELLE,PSTAT favorable et score robuste de pression dans le seuil,False,True,True,True
+D_R07_02,THERMODYNAMIQUE_COHERENTE_MAIS_INCERTAINE,UTILISATION_CONDITIONNELLE,"Ecart humidite dans le seuil, sans certification independante",False,True,True,True
+D_R07_03,PERSISTANCE_VENT_NUL,EXCLUSION_ANALYTIQUE_PRINCIPALE,Episode prolonge de vent nul avec incertitude instrumentale,False,False,True,True

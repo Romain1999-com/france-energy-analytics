@@ -1,0 +1,21 @@
+﻿controle,statut
+Validation nationale confirmee,OK
+Nombre de fichiers traites,OK
+Nombre total d'enregistrements parcourus,OK
+Concordance des enregistrements par fichier,OK
+Nombre total d'occurrences,OK
+Nombre de variables,OK
+Nombre de departements,OK
+Nombre de combinaisons fichier-variable,OK
+Concordance avec l'application nationale,OK
+Unicite des identifiants,OK
+Unicite des occurrences sources,OK
+Presence des identifiants stations,OK
+Presence des valeurs originales,OK
+Codes qualite exclusivement egaux a 2,OK
+Horodatages convertibles,OK
+Valeurs numeriques convertibles,OK
+Regle R07 exclusivement,OK
+Evaluation individuelle en attente,OK
+Utilisation analytique soumise a evaluation,OK
+Taille et date des sources inchangees,OK

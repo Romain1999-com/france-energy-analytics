@@ -1,0 +1,112 @@
+﻿niveau;variable;valeurs_ecartees
+national;id_heure;0
+national;date_heure_utc;0
+national;annee;0
+national;energie_Consommation (MW);1
+national;energie_Prévision J-1 (MW);5
+national;energie_Prévision J (MW);5
+national;energie_Fioul (MW);1
+national;energie_Charbon (MW);0
+national;energie_Gaz (MW);1
+national;energie_Nucléaire (MW);1
+national;energie_Eolien (MW);1
+national;energie_Solaire (MW);0
+national;energie_Hydraulique (MW);1
+national;energie_Pompage (MW);1
+national;energie_Bioénergies (MW);1
+national;energie_Ech. physiques (MW);1
+national;energie_Taux de CO2 (g/kWh);0
+national;energie_Ech. comm. Angleterre (MW);3
+national;energie_Ech. comm. Espagne (MW);2
+national;energie_Ech. comm. Italie (MW);4
+national;energie_Ech. comm. Suisse (MW);4
+national;energie_Ech. comm. Allemagne-Belgique (MW);5
+national;energie_Fioul - TAC (MW);0
+national;energie_Fioul - Cogénération (MW);1
+national;energie_Fioul - Autres (MW);0
+national;energie_Gaz - TAC (MW);0
+national;energie_Gaz - Cogénération (MW);0
+national;energie_Gaz - CCG (MW);1
+national;energie_Gaz - Autres (MW);1
+national;energie_Hydraulique - Fil de l'eau + éclusée (MW);1
+national;energie_Hydraulique - Lacs (MW);1
+national;energie_Hydraulique - STEP turbinage (MW);1
+national;energie_Bioénergies - Déchets (MW);1
+national;energie_Bioénergies - Biomasse (MW);1
+national;energie_Bioénergies - Biogaz (MW);1
+national;energie_Thermique_calcule (MW);1
+national;energie_Production_totale_calculee (MW);1
+national;energie_Production_renouvelable_calculee (MW);1
+national;energie_Consommation_estimee (MWh);1
+national;energie_Production_estimee (MWh);1
+national;energie_Production_renouvelable_estimee (MWh);1
+national;energie_Part_renouvelable_calculee (%);1
+national;meteo_T;0
+national;meteo_TN;0
+national;meteo_TX;0
+national;meteo_RR1;0
+national;meteo_FF;0
+national;meteo_DD;0
+national;meteo_GLO;0
+national;meteo_INS;0
+national;meteo_U;0
+national;meteo_TD;0
+national;meteo_FXI;0
+national;meteo_FXY;0
+national;meteo_PSTAT;0
+national;meteo_PMER;0
+national;meteo_N;0
+national;population_totale;0
+national;statut_population;0
+regional;code_region;0
+regional;id_heure;0
+regional;date_heure_utc;0
+regional;annee;0
+regional;energie_Consommation (MW);12
+regional;energie_Thermique (MW);6
+regional;energie_Nucléaire (MW);7
+regional;energie_Eolien (MW);12
+regional;energie_Solaire (MW);0
+regional;energie_Hydraulique (MW);7
+regional;energie_Pompage (MW);3
+regional;energie_Bioénergies (MW);10
+regional;energie_Ech. physiques (MW);12
+regional;energie_Eolien terrestre;12
+regional;energie_Eolien offshore;3
+regional;energie_TCO Thermique (%);12
+regional;energie_TCO Nucléaire (%);12
+regional;energie_TCO Eolien (%);12
+regional;energie_TCO Solaire (%);12
+regional;energie_TCO Hydraulique (%);12
+regional;energie_TCO Bioénergies (%);12
+regional;energie_TCH Thermique (%);6
+regional;energie_TCH Nucléaire (%);7
+regional;energie_TCH Eolien (%);12
+regional;energie_TCH Solaire (%);0
+regional;energie_TCH Hydraulique (%);7
+regional;energie_TCH Bioénergies (%);10
+regional;energie_Production_totale_calculee (MW);12
+regional;energie_Production_renouvelable_calculee (MW);12
+regional;energie_Consommation_estimee (MWh);12
+regional;energie_Production_estimee (MWh);12
+regional;energie_Production_renouvelable_estimee (MWh);12
+regional;energie_Part_renouvelable_calculee (%);12
+regional;meteo_T;0
+regional;meteo_TN;0
+regional;meteo_TX;0
+regional;meteo_RR1;0
+regional;meteo_FF;0
+regional;meteo_DD;0
+regional;meteo_GLO;0
+regional;meteo_INS;0
+regional;meteo_U;0
+regional;meteo_TD;0
+regional;meteo_FXI;0
+regional;meteo_FXY;0
+regional;meteo_PSTAT;0
+regional;meteo_PMER;0
+regional;meteo_N;0
+regional;population_totale;0
+regional;statut_population;0
+regional;consommation_estimee_kWh_par_habitant;12
+regional;production_estimee_kWh_par_habitant;12

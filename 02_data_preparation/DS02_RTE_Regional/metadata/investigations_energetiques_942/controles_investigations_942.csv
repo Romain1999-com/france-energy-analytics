@@ -1,0 +1,71 @@
+﻿controle;statut
+Referentiel accessible : registre_decisions_temporelles_rte_valide.csv;OK
+Referentiel accessible : registre_reserves_variables_rte.csv;OK
+Referentiel accessible : registre_creneaux_manquants_rte_valide.csv;OK
+Referentiel accessible : politique_temporelle_rte_v1.csv;OK
+Referentiel accessible : bilan_cloture_temporelle_rte.csv;OK
+Referentiel accessible : statistiques_variables_ds02.csv;OK
+Referentiel accessible : qualification_variables_ds02.csv;OK
+Politique temporelle historiquement validee;OK
+280 decisions individuelles disponibles;OK
+274 reserves individuelles disponibles;OK
+140 exclusions et 140 conservations;OK
+Identifiants des decisions uniques;OK
+Identifiants des reserves uniques;OK
+DS01 accessible;OK
+DS01 - SHA256 historique conforme;OK
+DS02 accessible;OK
+DS02 - SHA256 historique conforme;OK
+DS01 - toutes les decisions retrouvees;OK
+DS01 - exclusions exactement appliquees;OK
+DS01 - aucun doublon temporel restant;OK
+DS02 - toutes les decisions retrouvees;OK
+DS02 - exclusions exactement appliquees;OK
+DS02 - aucun doublon temporel restant;OK
+175276 lignes nationales retenues;OK
+1051656 lignes regionales retenues;OK
+Douze regions continentales exactes;OK
+87638 observations retenues par region;OK
+Grilles temporelles conformes;OK
+DS01 - aucun creneau hors grille;OK
+DS01 - absences conformes au registre valide;OK
+Region 11 - grille et absences conformes;OK
+Region 24 - grille et absences conformes;OK
+Region 27 - grille et absences conformes;OK
+Region 28 - grille et absences conformes;OK
+Region 32 - grille et absences conformes;OK
+Region 44 - grille et absences conformes;OK
+Region 52 - grille et absences conformes;OK
+Region 53 - grille et absences conformes;OK
+Region 75 - grille et absences conformes;OK
+Region 76 - grille et absences conformes;OK
+Region 84 - grille et absences conformes;OK
+Region 93 - grille et absences conformes;OK
+Neuf variables comparees dans deux modes;OK
+90 syntheses annuelles disponibles;OK
+Couverture exhaustive de la grille comparative;OK
+87638 comparaisons principales par variable;OK
+Analyse stricte incluse dans analyse principale;OK
+60 syntheses eoliennes region-annee;OK
+Douze regions examinees pour le TCH nucleaire;OK
+Toutes les absences TCH nucleaire comptabilisees;OK
+Douze indicateurs TCO/TCH examines;OK
+144 syntheses regionales TCO/TCH;OK
+Six hypotheses de calcul TCO testees;OK
+26 variables qualifiees;OK
+Conservation exacte des effectifs par variable;OK
+Column 30 integralement vide;OK
+Stockage batterie - toutes les valeurs presentes sont nulles au sens zero;OK
+Déstockage batterie - toutes les valeurs presentes sont nulles au sens zero;OK
+Aucune creation artificielle de valeur;OK
+Impact exact des 120 exclusions DS02;OK
+DS01 - source brute intacte;OK
+DS02 - source brute intacte;OK
+Referentiel intact : registre_decisions_temporelles_rte_valide.csv;OK
+Referentiel intact : registre_reserves_variables_rte.csv;OK
+Referentiel intact : registre_creneaux_manquants_rte_valide.csv;OK
+Referentiel intact : politique_temporelle_rte_v1.csv;OK
+Referentiel intact : bilan_cloture_temporelle_rte.csv;OK
+Referentiel intact : statistiques_variables_ds02.csv;OK
+Referentiel intact : qualification_variables_ds02.csv;OK
+Neuf entrees controlees et intactes;OK

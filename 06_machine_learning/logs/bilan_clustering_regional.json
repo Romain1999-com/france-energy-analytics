@@ -1,0 +1,23 @@
+{
+    "statut": "CLUSTERING_REGIONAL_VALIDE",
+    "date_execution_utc": "2026-12-06T09:26:52.386673+00:00",
+    "duree_secondes": 52.73,
+    "controles_total": 813,
+    "controles_ok": 813,
+    "controles_echecs": 0,
+    "nombre_regions": 12,
+    "nombre_profils_annuels_total": 120,
+    "nombre_profils_regionaux_total": 24,
+    "nombre_features": 8,
+    "nombre_configurations_k": 5,
+    "nombre_clusters_retenu": 2,
+    "silhouette": 0.366227287628839,
+    "inertie": 51.48027268958693,
+    "stabilite_ari_moyenne": 1.0,
+    "variance_pca_cumulee_pct": 73.88846786993805,
+    "regions_cluster_identique": 12,
+    "ari_principal_strict": 1.0,
+    "sources_modifiees": false,
+    "imputation_effectuee": false,
+    "nombre_exports_total": 22
+}

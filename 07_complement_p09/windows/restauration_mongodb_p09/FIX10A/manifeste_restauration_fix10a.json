@@ -1,0 +1,51 @@
+{
+    "etape": "P09_REC10G_FIX10A",
+    "date_execution_utc": "2026-12-06T13:10:04.586744+00:00",
+    "source": {
+        "fichier": "C:\\France_Energy_Analytics\\P09_Solaire\\transfert_p09_v1_1\\donnees_navicat\\fait_p09_solaire_national.csv",
+        "taille_octets": 17752459,
+        "sha256": "b67ea7ef1c669e4f36552fcd6ec9b61b31dffa59a9d139f882d1c7aee3b046a4",
+        "lignes": 43824,
+        "colonnes": 101
+    },
+    "extraction": {
+        "fichier": "C:\\France_Energy_Analytics\\P09_Solaire\\restauration_mongodb_p09\\FIX10A\\p09_national_19_documents_a_restaurer.csv",
+        "taille_octets": 12572,
+        "sha256": "93ace38f2c97f82f7737eeae63fe99ce6cfeaecd68c8022c216f7b2cb1f95092",
+        "lignes": 19,
+        "colonnes": 101,
+        "identifiants": [
+            4174,
+            6730,
+            6731,
+            6739,
+            6807,
+            6826,
+            7646,
+            7835,
+            8723,
+            8748,
+            8771,
+            8892,
+            15305,
+            22405,
+            22653,
+            23436,
+            24092,
+            31071,
+            37891
+        ]
+    },
+    "rapport_controles": {
+        "fichier": "C:\\France_Energy_Analytics\\P09_Solaire\\restauration_mongodb_p09\\FIX10A\\controles_fix10a.csv",
+        "sha256": "b9a70548b2d1b09c5d9d1bdad2cd65ae1c77f38ead9fb2207b26f632d2d34016"
+    },
+    "controles_valides": 28,
+    "controles_total": 28,
+    "modification_source": false,
+    "modification_mongodb": false,
+    "modification_mysql": false,
+    "imputation": false,
+    "duree_secondes": 0.27,
+    "statut": "FIX10A_EXTRACTION_VALIDEE"
+}

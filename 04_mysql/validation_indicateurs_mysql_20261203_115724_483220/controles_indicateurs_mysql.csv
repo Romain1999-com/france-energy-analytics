@@ -1,0 +1,13 @@
+﻿controle;statut
+Connexion MySQL en lecture seule;OK
+Population nationale : 5 annees;OK
+Population regionale : 60 couples region-annee;OK
+260 indicateurs de reference;OK
+national - Consommation : 10 groupes;OK
+national - Production : 10 groupes;OK
+regional - Consommation : 120 groupes;OK
+regional - Production : 120 groupes;OK
+260 indicateurs recalcules;OK
+Indicateurs conformes : 260/260;OK
+130 comparaisons principal / strict;OK
+Coherence des ratios et annees completes;OK

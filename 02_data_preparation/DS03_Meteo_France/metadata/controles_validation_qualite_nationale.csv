@@ -1,0 +1,33 @@
+﻿controle,statut
+Nombre de fichiers nationaux,OK
+Unicite des fichiers,OK
+Concordance des fichiers avec l'audit,OK
+Nombre de variables,OK
+Couverture des huit regles,OK
+Nombre total d'enregistrements,OK
+Nombre total d'emplacements,OK
+Nombre de lignes detaillees,OK
+Unicite des resultats detailles,OK
+Concordance des enregistrements par fichier,OK
+Concordance des emplacements par fichier,OK
+Concordance globale des effectifs,OK
+Absence d'effectifs negatifs,OK
+Concordance des effectifs par regle,OK
+Concordance des taux par regle,OK
+Concordance des cinq situations avec l'audit,OK
+Nombre de controles de l'application nationale,OK
+Validation des controles de l'application nationale,OK
+Nombre de tests synthetiques,OK
+Validation des tests synthetiques,OK
+Couverture synthetique des huit regles,OK
+Concordance avec la politique consolidee,OK
+Conservation des mesures et codes originaux,OK
+Absence de suppression et d'imputation,OK
+Concordance de la synthese analytique,OK
+Couverture de la comparaison pilote national,OK
+Concordance des occurrences R07,OK
+Localisation des occurrences R07,OK
+Concordance des agregations R07,OK
+Nombre de regles observees,OK
+Nombre de regles non observees,OK
+Absence des anomalies R01 et R04,OK

@@ -1,0 +1,3 @@
+﻿source;creneaux_attendus;enregistrements_sources_cibles;doublons_excedentaires_avant;lignes_ecartees_analytiquement;creneaux_sources_uniques_apres;doublons_excedentaires_apres;creneaux_manquants;emplacements_grille_apres;couverture_temporelle_source_pct;couverture_grille_pct;application_effective;statut
+DS01;175296;175296;20;20;175276;0;20;175296;99.98859072654254;100.0;False;PROJECTION_VALIDEE
+DS02;1051776;1051776;120;120;1051656;0;120;1051776;99.98859072654254;100.0;False;PROJECTION_VALIDEE

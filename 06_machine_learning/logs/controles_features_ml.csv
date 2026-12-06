@@ -1,0 +1,57 @@
+﻿mode;controle;statut;detail
+principal;Presence du fichier source;OK;energie_meteo_population_national_principal.csv
+principal;Nombre de lignes source;OK;43824
+principal;Unicite des identifiants;OK;
+principal;Unicite des dates;OK;
+principal;Conformite de la grille horaire;OK;
+principal;Coherence des annees locales;OK;
+principal;Conformite du retard 1h;OK;
+principal;Conformite du retard 24h;OK;
+principal;Conformite du retard 48h;OK;
+principal;Conformite du retard 168h;OK;
+principal;Absence de consommation contemporaine dans la moyenne 24h;OK;
+principal;Absence de consommation contemporaine dans la moyenne 168h;OK;
+principal;Absence de cible dans les features;OK;
+principal;Exclusion des previsions RTE;OK;
+principal;Exclusion des variables meteo peu couvertes;OK;
+principal;Exclusion des variables energetiques contemporaines;OK;
+principal;Unicite des variables explicatives;OK;
+principal;Variables explicatives numeriques;OK;
+principal;Absence de valeurs infinies;OK;
+principal;Couverture des variables meteorologiques;OK;
+principal;Population positive et renseignee;OK;
+principal;Absence de cible manquante apres selection;OK;
+principal;Absence de feature manquante apres selection;OK;
+principal;Conservation de l'ordre chronologique;OK;
+principal;Conservation des valeurs cibles originales;OK;
+principal;Presence du dataset ML exporte;OK;
+strict;Presence du fichier source;OK;energie_meteo_population_national_strict.csv
+strict;Nombre de lignes source;OK;43824
+strict;Unicite des identifiants;OK;
+strict;Unicite des dates;OK;
+strict;Conformite de la grille horaire;OK;
+strict;Coherence des annees locales;OK;
+strict;Conformite du retard 1h;OK;
+strict;Conformite du retard 24h;OK;
+strict;Conformite du retard 48h;OK;
+strict;Conformite du retard 168h;OK;
+strict;Absence de consommation contemporaine dans la moyenne 24h;OK;
+strict;Absence de consommation contemporaine dans la moyenne 168h;OK;
+strict;Absence de cible dans les features;OK;
+strict;Exclusion des previsions RTE;OK;
+strict;Exclusion des variables meteo peu couvertes;OK;
+strict;Exclusion des variables energetiques contemporaines;OK;
+strict;Unicite des variables explicatives;OK;
+strict;Variables explicatives numeriques;OK;
+strict;Absence de valeurs infinies;OK;
+strict;Couverture des variables meteorologiques;OK;
+strict;Population positive et renseignee;OK;
+strict;Absence de cible manquante apres selection;OK;
+strict;Absence de feature manquante apres selection;OK;
+strict;Conservation de l'ordre chronologique;OK;
+strict;Conservation des valeurs cibles originales;OK;
+strict;Presence du dataset ML exporte;OK;
+commun;Structures ML identiques;OK;
+commun;Observations strict incluses dans principal;OK;
+commun;Cibles identiques sur les observations communes;OK;
+commun;Features identiques sur les observations communes;OK;

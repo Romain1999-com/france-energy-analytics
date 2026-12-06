@@ -1,0 +1,12 @@
+﻿collection;table;documents;champs;valeurs_comparees;nulls;ecarts
+energie_nationale_principal;fait_energie_nationale;43824;59;2585616;125137;0
+energie_nationale_strict;fait_energie_nationale;43824;59;2585616;125190;0
+energie_regionale_principal;fait_energie_regionale;525888;52;27346176;2422483;0
+energie_regionale_strict;fait_energie_regionale;525888;52;27346176;2422777;0
+dim_calendrier;dim_calendrier;43824;16;701184;0;0
+dim_region;dim_region;12;6;72;0;0
+dim_population_regionale;dim_population_regionale;60;20;1200;0;0
+dim_population_nationale;dim_population_nationale;5;10;50;1;0
+dictionnaire_donnees;dictionnaire_donnees;222;9;1998;0;0
+indicateurs_annuels;indicateurs_annuels;260;11;2860;40;0
+reserves_methodologiques;reserves_methodologiques;8;3;24;0;0

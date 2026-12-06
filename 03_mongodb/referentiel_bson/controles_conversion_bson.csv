@@ -1,0 +1,12 @@
+﻿collection;documents;colonnes;cles_uniques;valeurs_null;statut
+energie_nationale_principal;43824;59;43824;125137;OK
+energie_nationale_strict;43824;59;43824;125190;OK
+energie_regionale_principal;525888;52;525888;2422483;OK
+energie_regionale_strict;525888;52;525888;2422777;OK
+dim_calendrier;43824;16;43824;0;OK
+dim_region;12;6;12;0;OK
+dim_population_regionale;60;20;60;0;OK
+dim_population_nationale;5;10;5;1;OK
+dictionnaire_donnees;222;9;222;0;OK
+indicateurs_annuels;260;11;260;40;OK
+reserves_methodologiques;8;3;8;0;OK

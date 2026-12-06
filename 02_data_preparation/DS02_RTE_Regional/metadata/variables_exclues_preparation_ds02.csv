@@ -1,0 +1,4 @@
+﻿variable;nombre_presents;nombre_absents;nombre_zeros;decision;conservation_source
+Stockage batterie;1051644;12;1051644;EXCLUSION_ANALYTIQUE;True
+Déstockage batterie;1051644;12;1051644;EXCLUSION_ANALYTIQUE;True
+Column 30;0;1051656;0;EXCLUSION_COLONNE_VIDE;True

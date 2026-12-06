@@ -1,0 +1,9 @@
+﻿variable;departements_total;departements_avec_mesures;departements_sans_mesure;couverture_geographique_pct;departements_completude_90_pct;departements_completude_50_pct;departements_completude_10_pct;completude_moyenne_pct;completude_mediane_pct;completude_min_pct;completude_max_pct;departements_absents;valeurs_presentes;taux_completude_pct;taux_exploitable_pct;mesures_douteuses;definition_officielle;classification_provisoire
+T;95;95;0;100.0;93;95;95;98.7747;99.5656;81.6843;99.9983;;105243898;98.5314;98.5314;2;température sous abri instantanée (en °C et 1/10);PRIORITAIRE
+TN;95;95;0;100.0;84;95;95;95.698;98.7949;69.7994;99.9884;;101317385;94.8553;94.8553;0;température minimale sous abri dans l’heure (en °C et 1/10);PRIORITAIRE
+TX;95;95;0;100.0;84;95;95;95.7073;98.795;69.7975;99.9884;;101323567;94.8611;94.8611;0;température maximale sous abri dans l’heure (en °C et 1/10);PRIORITAIRE
+RR1;95;95;0;100.0;86;95;95;96.1184;98.5986;64.3469;99.7794;;101140743;94.69;94.69;0;quantité de précipitation tombée en 1 heure (en mm et 1/10);PRIORITAIRE
+FF;95;92;3;96.8421;0;28;92;41.0033;39.0435;0.0;79.5654;92, 93, 94;44319407;41.4927;41.4927;25;force du vent moyenné sur 10 mn, mesurée à 10 m (en m/s et 1/10);PRIORITAIRE
+DD;95;92;3;96.8421;0;26;92;40.8465;38.9675;0.0;79.3314;92, 93, 94;44149238;41.3334;41.3334;0;direction de FF (en rose de 360);PRIORITAIRE
+GLO;95;91;4;95.7895;0;0;54;11.9581;10.7955;0.0;34.8429;90, 92, 93, 94;11988382;11.2238;11.2238;0;rayonnement global horaire en heure UTC (en J/cm2);PRIORITAIRE
+INS;95;91;4;95.7895;0;0;44;10.1632;9.1086;0.0;33.4004;90, 92, 93, 94;10097106;9.4531;9.4531;0;insolation horaire en heure UTC (en mn);PRIORITAIRE

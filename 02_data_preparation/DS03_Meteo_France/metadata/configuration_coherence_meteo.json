@@ -1,0 +1,120 @@
+{
+    "source": "DS03_Meteo_France",
+    "nombre_variables": 15,
+    "nature_seuils": "Seuils analytiques de vigilance",
+    "codes_qualite_acceptes": [
+        0,
+        1,
+        9
+    ],
+    "codes_qualite_exclus": [
+        2
+    ],
+    "conserver_valeurs_manquantes": true,
+    "modifier_donnees_brutes": false,
+    "suppression_automatique": false,
+    "taille_bloc": 100000,
+    "regles_variables": {
+        "T": {
+            "unite": "degC",
+            "min": -60,
+            "max": 60
+        },
+        "TN": {
+            "unite": "degC",
+            "min": -60,
+            "max": 60
+        },
+        "TX": {
+            "unite": "degC",
+            "min": -60,
+            "max": 60
+        },
+        "RR1": {
+            "unite": "mm",
+            "min": 0,
+            "max": 300
+        },
+        "FF": {
+            "unite": "m/s",
+            "min": 0,
+            "max": 100
+        },
+        "DD": {
+            "unite": "degre",
+            "min": 0,
+            "max": 360
+        },
+        "GLO": {
+            "unite": "J/cm2",
+            "min": 0,
+            "max": 500
+        },
+        "INS": {
+            "unite": "minute",
+            "min": 0,
+            "max": 60
+        },
+        "U": {
+            "unite": "%",
+            "min": 0,
+            "max": 100
+        },
+        "TD": {
+            "unite": "degC",
+            "min": -80,
+            "max": 60
+        },
+        "FXI": {
+            "unite": "m/s",
+            "min": 0,
+            "max": 150
+        },
+        "FXY": {
+            "unite": "m/s",
+            "min": 0,
+            "max": 100
+        },
+        "PSTAT": {
+            "unite": "hPa",
+            "min": 400,
+            "max": 1100
+        },
+        "PMER": {
+            "unite": "hPa",
+            "min": 850,
+            "max": 1100
+        },
+        "N": {
+            "unite": "octa/code",
+            "min": 0,
+            "max": 9
+        }
+    },
+    "regles_intervariables": {
+        "TN_TX": {
+            "condition": "TN <= TX",
+            "action": "SIGNALER"
+        },
+        "TN_T": {
+            "condition": "TN <= T",
+            "action": "CONTROLER"
+        },
+        "T_TX": {
+            "condition": "T <= TX",
+            "action": "CONTROLER"
+        },
+        "TD_T": {
+            "condition": "TD <= T",
+            "action": "CONTROLER"
+        },
+        "FF_FXY": {
+            "condition": "FF <= FXY",
+            "action": "CONTROLER"
+        },
+        "FXY_FXI": {
+            "condition": "FXY <= FXI",
+            "action": "CONTROLER"
+        }
+    }
+}

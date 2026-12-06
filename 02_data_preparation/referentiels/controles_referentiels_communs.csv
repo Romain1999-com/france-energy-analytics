@@ -1,0 +1,80 @@
+﻿controle;statut
+Racine du projet accessible;OK
+DS01 - Politique disponible;OK
+DS01 - Bilan disponible;OK
+DS01 - Nombre de regles conforme;OK
+DS01 - Bilan unique;OK
+DS01 - Statut de cloture conforme;OK
+DS01 - Version de politique identifiee;OK
+DS02 - Politique disponible;OK
+DS02 - Bilan disponible;OK
+DS02 - Nombre de regles conforme;OK
+DS02 - Bilan unique;OK
+DS02 - Statut de cloture conforme;OK
+DS02 - Version de politique identifiee;OK
+DS03 - Politique disponible;OK
+DS03 - Bilan disponible;OK
+DS03 - Nombre de regles conforme;OK
+DS03 - Bilan unique;OK
+DS03 - Statut de cloture conforme;OK
+DS03 - Version de politique identifiee;OK
+DS04 - Politique disponible;OK
+DS04 - Bilan disponible;OK
+DS04 - Nombre de regles conforme;OK
+DS04 - Bilan unique;OK
+DS04 - Statut de cloture conforme;OK
+DS04 - Version de politique identifiee;OK
+Quatre politiques de qualite validees;OK
+43824 heures theoriques;OK
+Horodatages UTC uniques;OK
+Identifiants horaires uniques;OK
+Calendrier UTC continu sans interruption;OK
+Annees metier comprises entre 2021 et 2025;OK
+Borne UTC initiale conforme;OK
+Borne UTC finale conforme;OK
+Nombre d'heures annuel conforme;OK
+Dix journees de changement d'heure;OK
+Cinq journees de 23 heures;OK
+Cinq journees de 25 heures;OK
+Douze regions dans le referentiel;OK
+94 departements dans le referentiel;OK
+Chaque departement appartient a une seule region;OK
+Liste exhaustive des departements continentaux;OK
+Referentiel disponible : couverture_geographique_ds02.csv;OK
+Referentiel disponible : dimension_population_ds04_v2.csv;OK
+Colonne geographique DS02 identifiee;OK
+Correspondance exacte des regions DS02;OK
+Correspondance exacte des regions DS04;OK
+Dimension demographique de 60 observations;OK
+Cle demographique unique;OK
+Couverture exhaustive des couples region-annee;OK
+Statuts demographiques officiels conserves;OK
+Nombre theorique de couples region-heure;OK
+Referentiel intact : politique_qualite_ds01_v1.csv;OK
+Referentiel intact : bilan_cloture_audit_ds01.csv;OK
+Referentiel intact : politique_qualite_ds02_v1.csv;OK
+Referentiel intact : bilan_cloture_audit_ds02.csv;OK
+Referentiel intact : politique_qualite_nationale_v2.csv;OK
+Referentiel intact : bilan_validation_finale_r07.csv;OK
+Referentiel intact : politique_qualite_ds04_v2.csv;OK
+Referentiel intact : bilan_cloture_ds04.csv;OK
+Referentiel intact : couverture_geographique_ds02.csv;OK
+Referentiel intact : dimension_population_ds04_v2.csv;OK
+Absence de conflit : registre_sources_validees.csv;OK
+Absence de conflit : dim_calendrier_horaire.csv;OK
+Absence de conflit : couverture_annuelle_calendrier.csv;OK
+Absence de conflit : transitions_horaires.csv;OK
+Absence de conflit : dim_region.csv;OK
+Absence de conflit : referentiel_departement_region.csv;OK
+Absence de conflit : referentiel_granularites.csv;OK
+Absence de conflit : conventions_harmonisation_v1.csv;OK
+Absence de conflit : integrite_referentiels_communs.csv;OK
+Export conforme : registre_sources_validees.csv;OK
+Export conforme : dim_calendrier_horaire.csv;OK
+Export conforme : couverture_annuelle_calendrier.csv;OK
+Export conforme : transitions_horaires.csv;OK
+Export conforme : dim_region.csv;OK
+Export conforme : referentiel_departement_region.csv;OK
+Export conforme : referentiel_granularites.csv;OK
+Export conforme : conventions_harmonisation_v1.csv;OK
+Export conforme : integrite_referentiels_communs.csv;OK

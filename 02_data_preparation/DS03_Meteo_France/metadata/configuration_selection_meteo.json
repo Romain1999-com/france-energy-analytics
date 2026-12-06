@@ -1,0 +1,99 @@
+{
+    "dataset": "DS03_Meteo_France",
+    "nombre_variables_candidates": 21,
+    "nombre_variables_retenues": 15,
+    "nombre_variables_exclues": 6,
+    "variables_prioritaires": [
+        "T",
+        "TN",
+        "TX",
+        "RR1",
+        "FF",
+        "DD",
+        "GLO",
+        "INS"
+    ],
+    "variables_complementaires": [
+        "U",
+        "TD",
+        "FXI",
+        "FXY",
+        "PSTAT",
+        "PMER",
+        "N"
+    ],
+    "variables_retenues": [
+        "T",
+        "TN",
+        "TX",
+        "RR1",
+        "FF",
+        "DD",
+        "GLO",
+        "INS",
+        "U",
+        "TD",
+        "FXI",
+        "FXY",
+        "PSTAT",
+        "PMER",
+        "N"
+    ],
+    "variables_exclues": [
+        "GLO2",
+        "INS2",
+        "VV",
+        "DRR1",
+        "DIR",
+        "DIF"
+    ],
+    "codes_qualite_retenus": [
+        "QT",
+        "QTN",
+        "QTX",
+        "QRR1",
+        "QFF",
+        "QDD",
+        "QGLO",
+        "QINS",
+        "QU",
+        "QTD",
+        "QFXI",
+        "QFXY",
+        "QPSTAT",
+        "QPMER",
+        "QN"
+    ],
+    "associations_mesures_qualite": {
+        "T": "QT",
+        "TN": "QTN",
+        "TX": "QTX",
+        "RR1": "QRR1",
+        "FF": "QFF",
+        "DD": "QDD",
+        "GLO": "QGLO",
+        "INS": "QINS",
+        "U": "QU",
+        "TD": "QTD",
+        "FXI": "QFXI",
+        "FXY": "QFXY",
+        "PSTAT": "QPSTAT",
+        "PMER": "QPMER",
+        "N": "QN"
+    },
+    "cle_metier": [
+        "NUM_POSTE",
+        "AAAAMMJJHH"
+    ],
+    "conserver_fichiers_bruts": true,
+    "conserver_codes_qualite": true,
+    "remplacer_valeurs_manquantes_par_zero": false,
+    "imputation_automatique": false,
+    "verification_reference_temporelle_requise": [
+        "GLO",
+        "GLO2",
+        "INS",
+        "INS2"
+    ],
+    "verification_couverture_horaire_requise": true
+}

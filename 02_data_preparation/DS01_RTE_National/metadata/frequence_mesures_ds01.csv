@@ -1,0 +1,129 @@
+﻿variable,minute_utc,nombre_creneaux,valeurs_presentes,valeurs_manquantes,taux_presence_pct
+Consommation (MW),0,43824,43824,0,100.0
+Consommation (MW),15,43824,0,43824,0.0
+Consommation (MW),30,43824,43824,0,100.0
+Consommation (MW),45,43824,0,43824,0.0
+Prévision J-1 (MW),0,43824,43824,0,100.0
+Prévision J-1 (MW),15,43824,43824,0,100.0
+Prévision J-1 (MW),30,43824,43824,0,100.0
+Prévision J-1 (MW),45,43824,43824,0,100.0
+Prévision J (MW),0,43824,43824,0,100.0
+Prévision J (MW),15,43824,43824,0,100.0
+Prévision J (MW),30,43824,43824,0,100.0
+Prévision J (MW),45,43824,43824,0,100.0
+Fioul (MW),0,43824,43824,0,100.0
+Fioul (MW),15,43824,0,43824,0.0
+Fioul (MW),30,43824,43824,0,100.0
+Fioul (MW),45,43824,0,43824,0.0
+Charbon (MW),0,43824,43824,0,100.0
+Charbon (MW),15,43824,0,43824,0.0
+Charbon (MW),30,43824,43824,0,100.0
+Charbon (MW),45,43824,0,43824,0.0
+Gaz (MW),0,43824,43824,0,100.0
+Gaz (MW),15,43824,0,43824,0.0
+Gaz (MW),30,43824,43824,0,100.0
+Gaz (MW),45,43824,0,43824,0.0
+Nucléaire (MW),0,43824,43824,0,100.0
+Nucléaire (MW),15,43824,0,43824,0.0
+Nucléaire (MW),30,43824,43824,0,100.0
+Nucléaire (MW),45,43824,0,43824,0.0
+Eolien (MW),0,43824,43824,0,100.0
+Eolien (MW),15,43824,0,43824,0.0
+Eolien (MW),30,43824,43824,0,100.0
+Eolien (MW),45,43824,0,43824,0.0
+Solaire (MW),0,43824,43824,0,100.0
+Solaire (MW),15,43824,0,43824,0.0
+Solaire (MW),30,43824,43824,0,100.0
+Solaire (MW),45,43824,0,43824,0.0
+Hydraulique (MW),0,43824,43824,0,100.0
+Hydraulique (MW),15,43824,0,43824,0.0
+Hydraulique (MW),30,43824,43824,0,100.0
+Hydraulique (MW),45,43824,0,43824,0.0
+Pompage (MW),0,43824,43824,0,100.0
+Pompage (MW),15,43824,0,43824,0.0
+Pompage (MW),30,43824,43824,0,100.0
+Pompage (MW),45,43824,0,43824,0.0
+Bioénergies (MW),0,43824,43824,0,100.0
+Bioénergies (MW),15,43824,0,43824,0.0
+Bioénergies (MW),30,43824,43824,0,100.0
+Bioénergies (MW),45,43824,0,43824,0.0
+Ech. physiques (MW),0,43824,43824,0,100.0
+Ech. physiques (MW),15,43824,0,43824,0.0
+Ech. physiques (MW),30,43824,43824,0,100.0
+Ech. physiques (MW),45,43824,0,43824,0.0
+Taux de CO2 (g/kWh),0,43824,43824,0,100.0
+Taux de CO2 (g/kWh),15,43824,0,43824,0.0
+Taux de CO2 (g/kWh),30,43824,43824,0,100.0
+Taux de CO2 (g/kWh),45,43824,0,43824,0.0
+Ech. comm. Angleterre (MW),0,43824,43824,0,100.0
+Ech. comm. Angleterre (MW),15,43824,13272,30552,30.284775465498356
+Ech. comm. Angleterre (MW),30,43824,43824,0,100.0
+Ech. comm. Angleterre (MW),45,43824,13272,30552,30.284775465498356
+Ech. comm. Espagne (MW),0,43824,43824,0,100.0
+Ech. comm. Espagne (MW),15,43824,13272,30552,30.284775465498356
+Ech. comm. Espagne (MW),30,43824,43824,0,100.0
+Ech. comm. Espagne (MW),45,43824,13272,30552,30.284775465498356
+Ech. comm. Italie (MW),0,43824,43824,0,100.0
+Ech. comm. Italie (MW),15,43824,13272,30552,30.284775465498356
+Ech. comm. Italie (MW),30,43824,43824,0,100.0
+Ech. comm. Italie (MW),45,43824,13272,30552,30.284775465498356
+Ech. comm. Suisse (MW),0,43824,43824,0,100.0
+Ech. comm. Suisse (MW),15,43824,13272,30552,30.284775465498356
+Ech. comm. Suisse (MW),30,43824,43824,0,100.0
+Ech. comm. Suisse (MW),45,43824,13272,30552,30.284775465498356
+Ech. comm. Allemagne-Belgique (MW),0,43824,43824,0,100.0
+Ech. comm. Allemagne-Belgique (MW),15,43824,13272,30552,30.284775465498356
+Ech. comm. Allemagne-Belgique (MW),30,43824,43824,0,100.0
+Ech. comm. Allemagne-Belgique (MW),45,43824,13272,30552,30.284775465498356
+Fioul - TAC (MW),0,43824,43824,0,100.0
+Fioul - TAC (MW),15,43824,0,43824,0.0
+Fioul - TAC (MW),30,43824,43824,0,100.0
+Fioul - TAC (MW),45,43824,0,43824,0.0
+Fioul - Cogénération (MW),0,43824,43824,0,100.0
+Fioul - Cogénération (MW),15,43824,0,43824,0.0
+Fioul - Cogénération (MW),30,43824,43824,0,100.0
+Fioul - Cogénération (MW),45,43824,0,43824,0.0
+Fioul - Autres (MW),0,43824,43824,0,100.0
+Fioul - Autres (MW),15,43824,0,43824,0.0
+Fioul - Autres (MW),30,43824,43824,0,100.0
+Fioul - Autres (MW),45,43824,0,43824,0.0
+Gaz - TAC (MW),0,43824,43824,0,100.0
+Gaz - TAC (MW),15,43824,0,43824,0.0
+Gaz - TAC (MW),30,43824,43824,0,100.0
+Gaz - TAC (MW),45,43824,0,43824,0.0
+Gaz - Cogénération (MW),0,43824,43824,0,100.0
+Gaz - Cogénération (MW),15,43824,0,43824,0.0
+Gaz - Cogénération (MW),30,43824,43824,0,100.0
+Gaz - Cogénération (MW),45,43824,0,43824,0.0
+Gaz - CCG (MW),0,43824,43824,0,100.0
+Gaz - CCG (MW),15,43824,0,43824,0.0
+Gaz - CCG (MW),30,43824,43824,0,100.0
+Gaz - CCG (MW),45,43824,0,43824,0.0
+Gaz - Autres (MW),0,43824,43824,0,100.0
+Gaz - Autres (MW),15,43824,0,43824,0.0
+Gaz - Autres (MW),30,43824,43824,0,100.0
+Gaz - Autres (MW),45,43824,0,43824,0.0
+Hydraulique - Fil de l'eau + éclusée (MW),0,43824,43824,0,100.0
+Hydraulique - Fil de l'eau + éclusée (MW),15,43824,0,43824,0.0
+Hydraulique - Fil de l'eau + éclusée (MW),30,43824,43824,0,100.0
+Hydraulique - Fil de l'eau + éclusée (MW),45,43824,0,43824,0.0
+Hydraulique - Lacs (MW),0,43824,43824,0,100.0
+Hydraulique - Lacs (MW),15,43824,0,43824,0.0
+Hydraulique - Lacs (MW),30,43824,43824,0,100.0
+Hydraulique - Lacs (MW),45,43824,0,43824,0.0
+Hydraulique - STEP turbinage (MW),0,43824,43824,0,100.0
+Hydraulique - STEP turbinage (MW),15,43824,0,43824,0.0
+Hydraulique - STEP turbinage (MW),30,43824,43824,0,100.0
+Hydraulique - STEP turbinage (MW),45,43824,0,43824,0.0
+Bioénergies - Déchets (MW),0,43824,43824,0,100.0
+Bioénergies - Déchets (MW),15,43824,0,43824,0.0
+Bioénergies - Déchets (MW),30,43824,43824,0,100.0
+Bioénergies - Déchets (MW),45,43824,0,43824,0.0
+Bioénergies - Biomasse (MW),0,43824,43824,0,100.0
+Bioénergies - Biomasse (MW),15,43824,0,43824,0.0
+Bioénergies - Biomasse (MW),30,43824,43824,0,100.0
+Bioénergies - Biomasse (MW),45,43824,0,43824,0.0
+Bioénergies - Biogaz (MW),0,43824,43824,0,100.0
+Bioénergies - Biogaz (MW),15,43824,0,43824,0.0
+Bioénergies - Biogaz (MW),30,43824,43824,0,100.0
+Bioénergies - Biogaz (MW),45,43824,0,43824,0.0

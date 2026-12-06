@@ -1,0 +1,24 @@
+controle;statut
+Empreinte manifeste REC05B;OK
+Huit rapports attendus;OK
+SHA256 - comparaison_historique_p09.csv;OK
+SHA256 - details_ecarts_historiques_p09.csv;OK
+SHA256 - ecarts_documentes_checkpoints_p09.csv;OK
+SHA256 - couverture_annuelle_regionale_p09.csv;OK
+SHA256 - couverture_annuelle_nationale_p09.csv;OK
+SHA256 - couverture_geographique_regionale_p09.csv;OK
+SHA256 - couverture_geographique_nationale_p09.csv;OK
+SHA256 - controles_rec05b.csv;OK
+45 controles REC05B valides;OK
+Six exclusions documentees;OK
+Exclusions concernant uniquement N;OK
+Valeurs historiques egales a 9;OK
+Une contribution exclue par occurrence;OK
+Six exclusions justifiees;OK
+REGIONAL - Concordance des exclusions N;OK
+NATIONAL - Concordance des exclusions N;OK
+188 metadonnees disponibles;OK
+Une seule mesure GLO hors bornes identifiee;OK
+Mesure exclue de code qualite Q9;OK
+Mesure GLO negative;OK
+Conservation GLO apres exclusion;OK

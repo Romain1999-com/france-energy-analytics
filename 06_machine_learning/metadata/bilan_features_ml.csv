@@ -1,0 +1,3 @@
+﻿mode;lignes_initiales;cibles_manquantes;lignes_features_incompletes;lignes_exclues_total;lignes_exploitables;taux_exploitable_pct;nombre_features;nombre_colonnes_exportees;taille_mio;fichier
+principal;43824;5;1008;1013;42811;97.6885;33;38;17.23;dataset_ml_national_principal.csv
+strict;43824;6;1176;1182;42642;97.3028;33;38;17.16;dataset_ml_national_strict.csv

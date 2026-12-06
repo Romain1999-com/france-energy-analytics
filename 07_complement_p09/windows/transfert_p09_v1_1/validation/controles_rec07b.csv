@@ -1,0 +1,149 @@
+﻿controle;statut
+Manifeste REC06E disponible;OK
+SHA256 manifeste REC06E;OK
+Dix-sept livrables REC06E;OK
+SHA256 - anomalies_tch_solaire.csv;OK
+SHA256 - bilan_integration_p09.csv;OK
+SHA256 - coherence_territoriale.parquet;OK
+SHA256 - controles_rec06c.csv;OK
+SHA256 - controles_rec06d.csv;OK
+SHA256 - diagnostics_rec06c.csv;OK
+SHA256 - dictionnaire_analytique_p09.csv;OK
+SHA256 - differences_tco.csv;OK
+SHA256 - disponibilite_annuelle_p09.csv;OK
+SHA256 - p09_energie_meteo_national.parquet;OK
+SHA256 - p09_energie_meteo_regional.parquet;OK
+SHA256 - politique_analytique_p09.csv;OK
+SHA256 - reserves_meteorologiques_p09.csv;OK
+SHA256 - synthese_anomalies_tch.csv;OK
+SHA256 - synthese_regionale_p09.csv;OK
+SHA256 - synthese_territoriale.csv;OK
+SHA256 - tco_superieur_100.csv;OK
+Stockage local suffisant;OK
+NATIONAL - Dimensions source;OK
+NATIONAL - Unicite des cles;OK
+NATIONAL - Cles non manquantes;OK
+NATIONAL - Marqueur NULL absent - date_heure_paris;OK
+NATIONAL - Longueur texte - date_heure_paris;OK
+NATIONAL - Marqueur NULL absent - date_locale;OK
+NATIONAL - Longueur texte - date_locale;OK
+NATIONAL - Marqueur NULL absent - saison;OK
+NATIONAL - Longueur texte - saison;OK
+NATIONAL - Valeurs finies - energie_solaire_mw;OK
+NATIONAL - Valeurs finies - glo_reference_somme;OK
+NATIONAL - Valeurs finies - glo_reference_minimum;OK
+NATIONAL - Valeurs finies - glo_reference_maximum;OK
+NATIONAL - Valeurs finies - glo_reference_couverture_geographique_pct;OK
+NATIONAL - Valeurs finies - glo_reference_couverture_regions_pct;OK
+NATIONAL - Valeurs finies - glo_reference;OK
+NATIONAL - Valeurs finies - glo_reference_part_q9_pct;OK
+NATIONAL - Valeurs finies - glo_complementaire_somme;OK
+NATIONAL - Valeurs finies - glo_complementaire_minimum;OK
+NATIONAL - Valeurs finies - glo_complementaire_maximum;OK
+NATIONAL - Valeurs finies - glo_complementaire_couverture_geographique_pct;OK
+NATIONAL - Valeurs finies - glo_complementaire_couverture_regions_pct;OK
+NATIONAL - Valeurs finies - glo_complementaire;OK
+NATIONAL - Valeurs finies - glo_complementaire_part_q9_pct;OK
+NATIONAL - Valeurs finies - ins_reference_somme;OK
+NATIONAL - Valeurs finies - ins_reference_minimum;OK
+NATIONAL - Valeurs finies - ins_reference_maximum;OK
+NATIONAL - Valeurs finies - ins_reference_couverture_geographique_pct;OK
+NATIONAL - Valeurs finies - ins_reference_couverture_regions_pct;OK
+NATIONAL - Valeurs finies - ins_reference;OK
+NATIONAL - Valeurs finies - ins_reference_part_q9_pct;OK
+NATIONAL - Valeurs finies - ins_complementaire_somme;OK
+NATIONAL - Valeurs finies - ins_complementaire_minimum;OK
+NATIONAL - Valeurs finies - ins_complementaire_maximum;OK
+NATIONAL - Valeurs finies - ins_complementaire_couverture_geographique_pct;OK
+NATIONAL - Valeurs finies - ins_complementaire_couverture_regions_pct;OK
+NATIONAL - Valeurs finies - ins_complementaire;OK
+NATIONAL - Valeurs finies - ins_complementaire_part_q9_pct;OK
+NATIONAL - Valeurs finies - n_reference_somme;OK
+NATIONAL - Valeurs finies - n_reference_minimum;OK
+NATIONAL - Valeurs finies - n_reference_maximum;OK
+NATIONAL - Valeurs finies - n_reference_couverture_geographique_pct;OK
+NATIONAL - Valeurs finies - n_reference_couverture_regions_pct;OK
+NATIONAL - Valeurs finies - n_reference;OK
+NATIONAL - Valeurs finies - n_reference_part_q9_pct;OK
+NATIONAL - Valeurs finies - n_complementaire_somme;OK
+NATIONAL - Valeurs finies - n_complementaire_minimum;OK
+NATIONAL - Valeurs finies - n_complementaire_maximum;OK
+NATIONAL - Valeurs finies - n_complementaire_couverture_geographique_pct;OK
+NATIONAL - Valeurs finies - n_complementaire_couverture_regions_pct;OK
+NATIONAL - Valeurs finies - n_complementaire;OK
+NATIONAL - Valeurs finies - n_complementaire_part_q9_pct;OK
+NATIONAL - Dates UTC non manquantes;OK
+NATIONAL - Precision horaire UTC;OK
+NATIONAL - Dates locales valides;OK
+NATIONAL - Concordance date locale;OK
+NATIONAL - Nombre de lignes relues;OK
+NATIONAL - Relecture exacte des valeurs;OK
+REGIONAL - Dimensions source;OK
+REGIONAL - Unicite des cles;OK
+REGIONAL - Cles non manquantes;OK
+REGIONAL - Marqueur NULL absent - code_region;OK
+REGIONAL - Longueur texte - code_region;OK
+REGIONAL - Marqueur NULL absent - date_heure_paris;OK
+REGIONAL - Longueur texte - date_heure_paris;OK
+REGIONAL - Marqueur NULL absent - date_locale;OK
+REGIONAL - Longueur texte - date_locale;OK
+REGIONAL - Marqueur NULL absent - saison;OK
+REGIONAL - Longueur texte - saison;OK
+REGIONAL - Valeurs finies - energie_solaire_mw;OK
+REGIONAL - Valeurs finies - energie_tch_solaire;OK
+REGIONAL - Valeurs finies - energie_tco_solaire_principal;OK
+REGIONAL - Valeurs finies - energie_tco_solaire_strict;OK
+REGIONAL - Valeurs finies - glo_reference_somme;OK
+REGIONAL - Valeurs finies - glo_reference_minimum;OK
+REGIONAL - Valeurs finies - glo_reference_maximum;OK
+REGIONAL - Valeurs finies - glo_reference_couverture_geographique_pct;OK
+REGIONAL - Valeurs finies - glo_reference;OK
+REGIONAL - Valeurs finies - glo_reference_part_q9_pct;OK
+REGIONAL - Valeurs finies - glo_complementaire_somme;OK
+REGIONAL - Valeurs finies - glo_complementaire_minimum;OK
+REGIONAL - Valeurs finies - glo_complementaire_maximum;OK
+REGIONAL - Valeurs finies - glo_complementaire_couverture_geographique_pct;OK
+REGIONAL - Valeurs finies - glo_complementaire;OK
+REGIONAL - Valeurs finies - glo_complementaire_part_q9_pct;OK
+REGIONAL - Valeurs finies - ins_reference_somme;OK
+REGIONAL - Valeurs finies - ins_reference_minimum;OK
+REGIONAL - Valeurs finies - ins_reference_maximum;OK
+REGIONAL - Valeurs finies - ins_reference_couverture_geographique_pct;OK
+REGIONAL - Valeurs finies - ins_reference;OK
+REGIONAL - Valeurs finies - ins_reference_part_q9_pct;OK
+REGIONAL - Valeurs finies - ins_complementaire_somme;OK
+REGIONAL - Valeurs finies - ins_complementaire_minimum;OK
+REGIONAL - Valeurs finies - ins_complementaire_maximum;OK
+REGIONAL - Valeurs finies - ins_complementaire_couverture_geographique_pct;OK
+REGIONAL - Valeurs finies - ins_complementaire;OK
+REGIONAL - Valeurs finies - ins_complementaire_part_q9_pct;OK
+REGIONAL - Valeurs finies - n_reference_somme;OK
+REGIONAL - Valeurs finies - n_reference_minimum;OK
+REGIONAL - Valeurs finies - n_reference_maximum;OK
+REGIONAL - Valeurs finies - n_reference_couverture_geographique_pct;OK
+REGIONAL - Valeurs finies - n_reference;OK
+REGIONAL - Valeurs finies - n_reference_part_q9_pct;OK
+REGIONAL - Valeurs finies - n_complementaire_somme;OK
+REGIONAL - Valeurs finies - n_complementaire_minimum;OK
+REGIONAL - Valeurs finies - n_complementaire_maximum;OK
+REGIONAL - Valeurs finies - n_complementaire_couverture_geographique_pct;OK
+REGIONAL - Valeurs finies - n_complementaire;OK
+REGIONAL - Valeurs finies - n_complementaire_part_q9_pct;OK
+REGIONAL - Dates UTC non manquantes;OK
+REGIONAL - Precision horaire UTC;OK
+REGIONAL - Dates locales valides;OK
+REGIONAL - Concordance date locale;OK
+Codes region sur deux caracteres;OK
+Douze codes region attendus;OK
+REGIONAL - Nombre de lignes relues;OK
+REGIONAL - Relecture exacte des valeurs;OK
+188 descriptions de transfert;OK
+Unicite des descriptions;OK
+Trois colonnes de cles primaires;OK
+Correspondance du dictionnaire;OK
+Conservation - valeurs_presentes;OK
+Conservation - valeurs_manquantes;OK
+Deux instructions CREATE TABLE;OK
+Aucune instruction destructive;OK
+569712 lignes CSV analytiques;OK
+Quatre livrables principaux;OK

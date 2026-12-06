@@ -1,0 +1,21 @@
+﻿horodatage_utc,horodatage_paris,nombre_lignes,numeros_enregistrements,nombre_mesures_divergentes,colonnes_divergentes,mesures_identiques,statut
+2021-03-28 01:00:00+00:00,2021-03-28 03:00:00+02:00,2,190359|190360,5,Ech. comm. Angleterre (MW)|Ech. comm. Espagne (MW)|Ech. comm. Italie (MW)|Ech. comm. Suisse (MW)|Ech. comm. Allemagne-Belgique (MW),False,MESURES_DIFFERENTES
+2021-03-28 01:15:00+00:00,2021-03-28 03:15:00+02:00,2,190357|190358,2,Prévision J-1 (MW)|Prévision J (MW),False,MESURES_DIFFERENTES
+2021-03-28 01:30:00+00:00,2021-03-28 03:30:00+02:00,2,190355|190356,7,Prévision J-1 (MW)|Prévision J (MW)|Ech. comm. Angleterre (MW)|Ech. comm. Espagne (MW)|Ech. comm. Italie (MW)|Ech. comm. Suisse (MW)|Ech. comm. Allemagne-Belgique (MW),False,MESURES_DIFFERENTES
+2021-03-28 01:45:00+00:00,2021-03-28 03:45:00+02:00,2,190353|190354,2,Prévision J-1 (MW)|Prévision J (MW),False,MESURES_DIFFERENTES
+2022-03-27 01:00:00+00:00,2022-03-27 03:00:00+02:00,2,155415|155416,5,Ech. comm. Angleterre (MW)|Ech. comm. Espagne (MW)|Ech. comm. Italie (MW)|Ech. comm. Suisse (MW)|Ech. comm. Allemagne-Belgique (MW),False,MESURES_DIFFERENTES
+2022-03-27 01:15:00+00:00,2022-03-27 03:15:00+02:00,2,155413|155414,2,Prévision J-1 (MW)|Prévision J (MW),False,MESURES_DIFFERENTES
+2022-03-27 01:30:00+00:00,2022-03-27 03:30:00+02:00,2,155411|155412,7,Prévision J-1 (MW)|Prévision J (MW)|Ech. comm. Angleterre (MW)|Ech. comm. Espagne (MW)|Ech. comm. Italie (MW)|Ech. comm. Suisse (MW)|Ech. comm. Allemagne-Belgique (MW),False,MESURES_DIFFERENTES
+2022-03-27 01:45:00+00:00,2022-03-27 03:45:00+02:00,2,155409|155410,2,Prévision J-1 (MW)|Prévision J (MW),False,MESURES_DIFFERENTES
+2023-03-26 01:00:00+00:00,2023-03-26 03:00:00+02:00,2,120471|120472,5,Prévision J-1 (MW)|Prévision J (MW)|Ech. comm. Italie (MW)|Ech. comm. Suisse (MW)|Ech. comm. Allemagne-Belgique (MW),False,MESURES_DIFFERENTES
+2023-03-26 01:15:00+00:00,2023-03-26 03:15:00+02:00,2,120469|120470,2,Prévision J-1 (MW)|Prévision J (MW),False,MESURES_DIFFERENTES
+2023-03-26 01:30:00+00:00,2023-03-26 03:30:00+02:00,2,120467|120468,5,Prévision J-1 (MW)|Prévision J (MW)|Ech. comm. Italie (MW)|Ech. comm. Suisse (MW)|Ech. comm. Allemagne-Belgique (MW),False,MESURES_DIFFERENTES
+2023-03-26 01:45:00+00:00,2023-03-26 03:45:00+02:00,2,120465|120466,2,Prévision J-1 (MW)|Prévision J (MW),False,MESURES_DIFFERENTES
+2024-03-31 01:00:00+00:00,2024-03-31 03:00:00+02:00,2,84855|84856,5,Prévision J-1 (MW)|Prévision J (MW)|Ech. comm. Italie (MW)|Ech. comm. Suisse (MW)|Ech. comm. Allemagne-Belgique (MW),False,MESURES_DIFFERENTES
+2024-03-31 01:15:00+00:00,2024-03-31 03:15:00+02:00,2,84853|84854,2,Prévision J-1 (MW)|Prévision J (MW),False,MESURES_DIFFERENTES
+2024-03-31 01:30:00+00:00,2024-03-31 03:30:00+02:00,2,84851|84852,5,Prévision J-1 (MW)|Prévision J (MW)|Ech. comm. Italie (MW)|Ech. comm. Suisse (MW)|Ech. comm. Allemagne-Belgique (MW),False,MESURES_DIFFERENTES
+2024-03-31 01:45:00+00:00,2024-03-31 03:45:00+02:00,2,84849|84850,2,Prévision J-1 (MW)|Prévision J (MW),False,MESURES_DIFFERENTES
+2025-03-30 01:00:00+00:00,2025-03-30 03:00:00+02:00,2,49911|49912,4,Prévision J-1 (MW)|Prévision J (MW)|Ech. comm. Angleterre (MW)|Ech. comm. Allemagne-Belgique (MW),False,MESURES_DIFFERENTES
+2025-03-30 01:15:00+00:00,2025-03-30 03:15:00+02:00,2,49909|49910,4,Prévision J-1 (MW)|Prévision J (MW)|Ech. comm. Angleterre (MW)|Ech. comm. Allemagne-Belgique (MW),False,MESURES_DIFFERENTES
+2025-03-30 01:30:00+00:00,2025-03-30 03:30:00+02:00,2,49907|49908,22,Consommation (MW)|Prévision J-1 (MW)|Prévision J (MW)|Fioul (MW)|Gaz (MW)|Nucléaire (MW)|Eolien (MW)|Hydraulique (MW)|Pompage (MW)|Bioénergies (MW)|Ech. physiques (MW)|Ech. comm. Angleterre (MW)|Ech. comm. Allemagne-Belgique (MW)|Fioul - Cogénération (MW)|Gaz - CCG (MW)|Gaz - Autres (MW)|Hydraulique - Fil de l'eau + éclusée (MW)|Hydraulique - Lacs (MW)|Hydraulique - STEP turbinage (MW)|Bioénergies - Déchets (MW)|Bioénergies - Biomasse (MW)|Bioénergies - Biogaz (MW),False,MESURES_DIFFERENTES
+2025-03-30 01:45:00+00:00,2025-03-30 03:45:00+02:00,2,49905|49906,5,Prévision J-1 (MW)|Prévision J (MW)|Ech. comm. Angleterre (MW)|Ech. comm. Espagne (MW)|Ech. comm. Allemagne-Belgique (MW),False,MESURES_DIFFERENTES

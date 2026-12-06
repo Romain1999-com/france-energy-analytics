@@ -1,0 +1,60 @@
+﻿variable;role_preliminaire
+id_heure;reference_temporelle
+date_heure_utc;reference_temporelle
+annee;reference_temporelle
+energie_Consommation (MW);cible
+energie_Prévision J-1 (MW);reference_comparaison_RTE
+energie_Prévision J (MW);reference_comparaison_RTE
+energie_Fioul (MW);exclusion_preventive_energie_contemporaine
+energie_Charbon (MW);exclusion_preventive_energie_contemporaine
+energie_Gaz (MW);exclusion_preventive_energie_contemporaine
+energie_Nucléaire (MW);exclusion_preventive_energie_contemporaine
+energie_Eolien (MW);exclusion_preventive_energie_contemporaine
+energie_Solaire (MW);exclusion_preventive_energie_contemporaine
+energie_Hydraulique (MW);exclusion_preventive_energie_contemporaine
+energie_Pompage (MW);exclusion_preventive_energie_contemporaine
+energie_Bioénergies (MW);exclusion_preventive_energie_contemporaine
+energie_Ech. physiques (MW);exclusion_preventive_energie_contemporaine
+energie_Taux de CO2 (g/kWh);exclusion_preventive_energie_contemporaine
+energie_Ech. comm. Angleterre (MW);exclusion_preventive_energie_contemporaine
+energie_Ech. comm. Espagne (MW);exclusion_preventive_energie_contemporaine
+energie_Ech. comm. Italie (MW);exclusion_preventive_energie_contemporaine
+energie_Ech. comm. Suisse (MW);exclusion_preventive_energie_contemporaine
+energie_Ech. comm. Allemagne-Belgique (MW);exclusion_preventive_energie_contemporaine
+energie_Fioul - TAC (MW);exclusion_preventive_energie_contemporaine
+energie_Fioul - Cogénération (MW);exclusion_preventive_energie_contemporaine
+energie_Fioul - Autres (MW);exclusion_preventive_energie_contemporaine
+energie_Gaz - TAC (MW);exclusion_preventive_energie_contemporaine
+energie_Gaz - Cogénération (MW);exclusion_preventive_energie_contemporaine
+energie_Gaz - CCG (MW);exclusion_preventive_energie_contemporaine
+energie_Gaz - Autres (MW);exclusion_preventive_energie_contemporaine
+energie_Hydraulique - Fil de l'eau + éclusée (MW);exclusion_preventive_energie_contemporaine
+energie_Hydraulique - Lacs (MW);exclusion_preventive_energie_contemporaine
+energie_Hydraulique - STEP turbinage (MW);exclusion_preventive_energie_contemporaine
+energie_Bioénergies - Déchets (MW);exclusion_preventive_energie_contemporaine
+energie_Bioénergies - Biomasse (MW);exclusion_preventive_energie_contemporaine
+energie_Bioénergies - Biogaz (MW);exclusion_preventive_energie_contemporaine
+energie_Thermique_calcule (MW);exclusion_preventive_energie_contemporaine
+energie_Production_totale_calculee (MW);exclusion_preventive_energie_contemporaine
+energie_Production_renouvelable_calculee (MW);exclusion_preventive_energie_contemporaine
+energie_Consommation_estimee (MWh);exclusion_fuite_cible
+energie_Production_estimee (MWh);exclusion_preventive_energie_contemporaine
+energie_Production_renouvelable_estimee (MWh);exclusion_preventive_energie_contemporaine
+energie_Part_renouvelable_calculee (%);exclusion_preventive_energie_contemporaine
+meteo_T;candidate_meteorologique
+meteo_TN;candidate_meteorologique
+meteo_TX;candidate_meteorologique
+meteo_RR1;candidate_meteorologique
+meteo_FF;candidate_meteorologique
+meteo_DD;candidate_meteorologique
+meteo_GLO;candidate_meteorologique
+meteo_INS;candidate_meteorologique
+meteo_U;candidate_meteorologique
+meteo_TD;candidate_meteorologique
+meteo_FXI;candidate_meteorologique
+meteo_FXY;candidate_meteorologique
+meteo_PSTAT;candidate_meteorologique
+meteo_PMER;candidate_meteorologique
+meteo_N;candidate_meteorologique
+population_totale;candidate_population
+statut_population;candidate_population

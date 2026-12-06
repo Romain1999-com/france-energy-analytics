@@ -1,0 +1,42 @@
+﻿variable;famille;role;utilisee_entrainement
+meteo_T;meteorologie;feature;True
+meteo_TN;meteorologie;feature;True
+meteo_TX;meteorologie;feature;True
+meteo_RR1;meteorologie;feature;True
+meteo_FF;meteorologie;feature;True
+meteo_DD;meteorologie;feature;True
+meteo_U;meteorologie;feature;True
+meteo_TD;meteorologie;feature;True
+meteo_FXI;meteorologie;feature;True
+meteo_FXY;meteorologie;feature;True
+meteo_PSTAT;meteorologie;feature;True
+meteo_PMER;meteorologie;feature;True
+annee;calendrier;feature;True
+mois;calendrier;feature;True
+trimestre;calendrier;feature;True
+jour_mois;calendrier;feature;True
+jour_semaine;calendrier;feature;True
+heure_locale;calendrier;feature;True
+weekend;calendrier;feature;True
+heure_ete;calendrier;feature;True
+heure_sin;encodage_cyclique;feature;True
+heure_cos;encodage_cyclique;feature;True
+jour_semaine_sin;encodage_cyclique;feature;True
+jour_semaine_cos;encodage_cyclique;feature;True
+mois_sin;encodage_cyclique;feature;True
+mois_cos;encodage_cyclique;feature;True
+consommation_lag_1h;consommation_retardee;feature;True
+consommation_lag_24h;consommation_retardee;feature;True
+consommation_lag_48h;consommation_retardee;feature;True
+consommation_lag_168h;consommation_retardee;feature;True
+consommation_moyenne_24h;moyenne_mobile_historique;feature;True
+consommation_moyenne_168h;moyenne_mobile_historique;feature;True
+population_totale;population;feature;True
+energie_Consommation (MW);consommation;cible;False
+energie_Prévision J-1 (MW);previsions_rte;reference_comparaison;False
+energie_Prévision J (MW);previsions_rte;reference_comparaison;False
+meteo_GLO;meteorologie;exclusion_faible_couverture;False
+meteo_INS;meteorologie;exclusion_faible_couverture;False
+meteo_N;meteorologie;exclusion_faible_couverture;False
+id_heure;identification;reference_temporelle;False
+date_heure_utc;identification;reference_temporelle;False

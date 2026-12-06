@@ -1,0 +1,22 @@
+{
+  "statut": "VALIDATION_FINALE_MYSQL_REUSSIE",
+  "collections_mongodb": 11,
+  "documents_mongodb": 1183815,
+  "tables_mysql": 10,
+  "lignes_mysql": 1183817,
+  "colonnes_mysql": 193,
+  "cles_primaires": 10,
+  "cles_etrangeres": 8,
+  "index_mysql": 21,
+  "vues_mysql": 4,
+  "valeurs_comparees": 60570972,
+  "ecarts_valeurs": 0,
+  "nulls_conserves": 5095628,
+  "nulls_supplementaires_strict": 347,
+  "indicateurs_controles": 260,
+  "controles_valides": 84,
+  "modification_mongodb": false,
+  "modification_mysql": false,
+  "modification_referentiels": false,
+  "duree_secondes": 73.59
+}

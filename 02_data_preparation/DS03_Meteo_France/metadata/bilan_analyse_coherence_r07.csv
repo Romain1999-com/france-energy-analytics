@@ -1,0 +1,2 @@
+﻿etape,nombre_occurrences_analysees,nombre_lignes_contexte,nombre_variables,nombre_stations,nombre_controles_physiques,occurrences_avec_signal,occurrences_sans_signal,evaluations_limitees,nombre_controles_validation,nombre_controles_valides,fichiers_entree_inchanges,modification_sources,suppression,imputation,decision_finale_effectuee,statut
+7.8.4.3.2,49,4692,6,5,92,43,6,28,22,22,True,False,False,False,False,ANALYSE_COHERENCE_R07_VALIDEE

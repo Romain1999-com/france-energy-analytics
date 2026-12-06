@@ -1,0 +1,13 @@
+﻿code_region;region;nombre_observations;tch_absents;tch_presents;production_nucleaire_positive;production_nucleaire_max_mw;tch_absent_production_positive;tch_present_production_nulle;absence_structurelle_observee
+11;Ile-de-France;87638;87638;0;0;0.0;0;0;True
+24;Centre-Val de Loire;87638;0;87638;87638;11749.0;0;0;False
+27;Bourgogne-Franche-Comte;87638;87638;0;0;0.0;0;0;True
+28;Normandie;87638;0;87638;87638;11237.0;0;0;False
+32;Hauts-de-France;87638;0;87638;87539;5462.0;0;99;False
+44;Grand Est;87638;0;87638;87638;10870.0;0;0;False
+52;Pays de la Loire;87638;87638;0;0;0.0;0;0;True
+53;Bretagne;87638;87638;0;0;0.0;0;0;True
+75;Nouvelle-Aquitaine;87638;0;87638;87638;6755.0;0;0;False
+76;Occitanie;87638;0;87638;77584;2633.0;0;10054;False
+84;Auvergne-Rhone-Alpes;87638;0;87638;87638;13689.0;0;0;False
+93;Provence-Alpes-Cote d'Azur;87638;87638;0;0;0.0;0;0;True

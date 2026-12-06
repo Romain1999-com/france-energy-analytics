@@ -1,0 +1,13 @@
+﻿code_region;region;nombre_departements;perimetre;present_ds02;present_ds04
+11;Île-de-France;8;FRANCE_CONTINENTALE;True;True
+24;Centre-Val de Loire;6;FRANCE_CONTINENTALE;True;True
+27;Bourgogne-Franche-Comté;8;FRANCE_CONTINENTALE;True;True
+28;Normandie;5;FRANCE_CONTINENTALE;True;True
+32;Hauts-de-France;5;FRANCE_CONTINENTALE;True;True
+44;Grand Est;10;FRANCE_CONTINENTALE;True;True
+52;Pays de la Loire;5;FRANCE_CONTINENTALE;True;True
+53;Bretagne;4;FRANCE_CONTINENTALE;True;True
+75;Nouvelle-Aquitaine;12;FRANCE_CONTINENTALE;True;True
+76;Occitanie;13;FRANCE_CONTINENTALE;True;True
+84;Auvergne-Rhône-Alpes;12;FRANCE_CONTINENTALE;True;True
+93;Provence-Alpes-Côte d'Azur;6;FRANCE_CONTINENTALE;True;True

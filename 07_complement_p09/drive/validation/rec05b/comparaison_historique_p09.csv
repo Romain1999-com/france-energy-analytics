@@ -1,0 +1,7 @@
+perimetre;variable;heures_controlees;heures_historiques_valides;heures_reference_valides;contributions_historiques;contributions_reference;ecart_contributions_total;heures_avec_ecart
+REGIONAL;GLO;525888;3725;3725;3779;3779;0;0
+REGIONAL;INS;525888;2808;2808;2838;2838;0;0
+REGIONAL;N;525888;251;245;252;246;-6;6
+NATIONAL;GLO;43824;3641;3641;3779;3779;0;0
+NATIONAL;INS;43824;2687;2687;2838;2838;0;0
+NATIONAL;N;43824;250;244;252;246;-6;6

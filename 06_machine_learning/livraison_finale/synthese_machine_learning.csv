@@ -1,0 +1,15 @@
+﻿volet;indicateur;valeur;unite
+Supervise;Modele national retenu;ML05_HistGradientBoosting;
+Supervise;Nombre de variables explicatives;33;variables
+Supervise;MAE validation 2024;407.4476528928748;MW
+Supervise;RMSE validation 2024;553.23335138823;MW
+Supervise;MAPE validation 2024;0.8156508078823445;%
+Supervise;R2 validation 2024;0.9969596664947451;
+Non supervise;nombre_regions;12;regions
+Non supervise;nombre_clusters_retenu;2;clusters
+Non supervise;nombre_features;8;variables
+Non supervise;silhouette;0.366227287628839;
+Non supervise;stabilite_ari_moyenne;1.0;
+Non supervise;variance_pca_cumulee_pct;73.88846786993805;%
+Non supervise;regions_cluster_identique;12;regions
+Non supervise;ari_principal_strict;1.0;

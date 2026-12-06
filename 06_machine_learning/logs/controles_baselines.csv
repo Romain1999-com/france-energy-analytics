@@ -1,0 +1,95 @@
+﻿controle;statut;detail
+Presence de configuration_decoupage_ml.json;OK;
+Presence de bilan_decoupage_ml.json;OK;
+Presence de manifeste_decoupage_ml.csv;OK;
+Validation de l'etape precedente;OK;
+Nombre de variables explicatives;OK;33
+Presence du fichier train_commun;OK;
+Unicite de la reference SHA256 - train_commun;OK;
+Integrite SHA256 - train_commun;OK;
+Effectif - train_commun;OK;25605
+Structure - train_commun;OK;
+Unicite des identifiants - train_commun;OK;
+Ordre chronologique - train_commun;OK;
+Cible positive et finie - train_commun;OK;
+Presence du fichier validation_commune;OK;
+Unicite de la reference SHA256 - validation_commune;OK;
+Integrite SHA256 - validation_commune;OK;
+Effectif - validation_commune;OK;8615
+Structure - validation_commune;OK;
+Unicite des identifiants - validation_commune;OK;
+Ordre chronologique - validation_commune;OK;
+Cible positive et finie - validation_commune;OK;
+Periode d'entrainement;OK;
+Periode de validation;OK;
+Absence de chevauchement temporel;OK;
+Absence de chevauchement des identifiants;OK;
+Predictions finies - B01_Moyenne_historique;OK;
+Couverture validation - B01_Moyenne_historique;OK;8615
+Presence de la variable - B02_Persistance_H1;OK;consommation_lag_1h
+Variable historique autorisee - B02_Persistance_H1;OK;
+Predictions finies - B02_Persistance_H1;OK;
+Couverture validation - B02_Persistance_H1;OK;8615
+Presence de la variable - B03_Persistance_H24;OK;consommation_lag_24h
+Variable historique autorisee - B03_Persistance_H24;OK;
+Predictions finies - B03_Persistance_H24;OK;
+Couverture validation - B03_Persistance_H24;OK;8615
+Presence de la variable - B04_Persistance_H48;OK;consommation_lag_48h
+Variable historique autorisee - B04_Persistance_H48;OK;
+Predictions finies - B04_Persistance_H48;OK;
+Couverture validation - B04_Persistance_H48;OK;8615
+Presence de la variable - B05_Persistance_H168;OK;consommation_lag_168h
+Variable historique autorisee - B05_Persistance_H168;OK;
+Predictions finies - B05_Persistance_H168;OK;
+Couverture validation - B05_Persistance_H168;OK;8615
+Presence de la variable - B06_Moyenne_mobile_24h;OK;consommation_moyenne_24h
+Variable historique autorisee - B06_Moyenne_mobile_24h;OK;
+Predictions finies - B06_Moyenne_mobile_24h;OK;
+Couverture validation - B06_Moyenne_mobile_24h;OK;8615
+Presence de la variable - B07_Moyenne_mobile_168h;OK;consommation_moyenne_168h
+Variable historique autorisee - B07_Moyenne_mobile_168h;OK;
+Predictions finies - B07_Moyenne_mobile_168h;OK;
+Couverture validation - B07_Moyenne_mobile_168h;OK;8615
+Presence de la variable - R08_RTE_J1;OK;energie_Prévision J-1 (MW)
+Reference RTE autorisee - R08_RTE_J1;OK;
+Predictions finies - R08_RTE_J1;OK;
+Couverture validation - R08_RTE_J1;OK;8615
+Presence de la variable - R09_RTE_J;OK;energie_Prévision J (MW)
+Reference RTE autorisee - R09_RTE_J;OK;
+Predictions finies - R09_RTE_J;OK;
+Couverture validation - R09_RTE_J;OK;8615
+Nombre de modeles de reference;OK;9
+Metriques finies - B01_Moyenne_historique;OK;
+Coherence MAE / RMSE - B01_Moyenne_historique;OK;
+Metriques finies - B02_Persistance_H1;OK;
+Coherence MAE / RMSE - B02_Persistance_H1;OK;
+Metriques finies - B03_Persistance_H24;OK;
+Coherence MAE / RMSE - B03_Persistance_H24;OK;
+Metriques finies - B04_Persistance_H48;OK;
+Coherence MAE / RMSE - B04_Persistance_H48;OK;
+Metriques finies - B05_Persistance_H168;OK;
+Coherence MAE / RMSE - B05_Persistance_H168;OK;
+Metriques finies - B06_Moyenne_mobile_24h;OK;
+Coherence MAE / RMSE - B06_Moyenne_mobile_24h;OK;
+Metriques finies - B07_Moyenne_mobile_168h;OK;
+Coherence MAE / RMSE - B07_Moyenne_mobile_168h;OK;
+Metriques finies - R08_RTE_J1;OK;
+Coherence MAE / RMSE - R08_RTE_J1;OK;
+Metriques finies - R09_RTE_J;OK;
+Coherence MAE / RMSE - R09_RTE_J;OK;
+Evaluation sur un perimetre identique;OK;
+MAE historique strictement positive;OK;
+Nombre de resultats mensuels;OK;108
+Conservation des effectifs mensuels;OK;
+Metriques mensuelles finies;OK;
+Presence de la semaine illustrative;OK;168
+Integrite structure export - metriques_baselines_validation.csv;OK;(9, 12)
+Integrite structure export - predictions_baselines_validation.csv;OK;(8615, 14)
+Integrite structure export - metriques_mensuelles_baselines.csv;OK;(108, 10)
+Integrite structure export - dictionnaire_baselines.csv;OK;(9, 6)
+Presence figure - baselines_mae_validation.png;OK;
+Presence figure - baselines_rmse_validation.png;OK;
+Presence figure - baselines_predictions_semaine.png;OK;
+Presence figure - baselines_mae_mensuelle.png;OK;
+Empreinte source inchangee - train_commun;OK;
+Empreinte source inchangee - validation_commune;OK;

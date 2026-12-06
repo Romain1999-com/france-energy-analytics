@@ -1,0 +1,223 @@
+﻿niveau;mode;variable;origine
+national;principal;id_heure;REFERENTIEL_COMMUN
+national;principal;date_heure_utc;REFERENTIEL_COMMUN
+national;principal;annee;REFERENTIEL_COMMUN
+national;principal;energie_Consommation (MW);RTE
+national;principal;energie_Prévision J-1 (MW);RTE
+national;principal;energie_Prévision J (MW);RTE
+national;principal;energie_Fioul (MW);RTE
+national;principal;energie_Charbon (MW);RTE
+national;principal;energie_Gaz (MW);RTE
+national;principal;energie_Nucléaire (MW);RTE
+national;principal;energie_Eolien (MW);RTE
+national;principal;energie_Solaire (MW);RTE
+national;principal;energie_Hydraulique (MW);RTE
+national;principal;energie_Pompage (MW);RTE
+national;principal;energie_Bioénergies (MW);RTE
+national;principal;energie_Ech. physiques (MW);RTE
+national;principal;energie_Taux de CO2 (g/kWh);RTE
+national;principal;energie_Ech. comm. Angleterre (MW);RTE
+national;principal;energie_Ech. comm. Espagne (MW);RTE
+national;principal;energie_Ech. comm. Italie (MW);RTE
+national;principal;energie_Ech. comm. Suisse (MW);RTE
+national;principal;energie_Ech. comm. Allemagne-Belgique (MW);RTE
+national;principal;energie_Fioul - TAC (MW);RTE
+national;principal;energie_Fioul - Cogénération (MW);RTE
+national;principal;energie_Fioul - Autres (MW);RTE
+national;principal;energie_Gaz - TAC (MW);RTE
+national;principal;energie_Gaz - Cogénération (MW);RTE
+national;principal;energie_Gaz - CCG (MW);RTE
+national;principal;energie_Gaz - Autres (MW);RTE
+national;principal;energie_Hydraulique - Fil de l'eau + éclusée (MW);RTE
+national;principal;energie_Hydraulique - Lacs (MW);RTE
+national;principal;energie_Hydraulique - STEP turbinage (MW);RTE
+national;principal;energie_Bioénergies - Déchets (MW);RTE
+national;principal;energie_Bioénergies - Biomasse (MW);RTE
+national;principal;energie_Bioénergies - Biogaz (MW);RTE
+national;principal;energie_Thermique_calcule (MW);RTE
+national;principal;energie_Production_totale_calculee (MW);RTE
+national;principal;energie_Production_renouvelable_calculee (MW);RTE
+national;principal;energie_Consommation_estimee (MWh);RTE
+national;principal;energie_Production_estimee (MWh);RTE
+national;principal;energie_Production_renouvelable_estimee (MWh);RTE
+national;principal;energie_Part_renouvelable_calculee (%);RTE
+national;principal;meteo_T;Meteo-France
+national;principal;meteo_TN;Meteo-France
+national;principal;meteo_TX;Meteo-France
+national;principal;meteo_RR1;Meteo-France
+national;principal;meteo_FF;Meteo-France
+national;principal;meteo_DD;Meteo-France
+national;principal;meteo_GLO;Meteo-France
+national;principal;meteo_INS;Meteo-France
+national;principal;meteo_U;Meteo-France
+national;principal;meteo_TD;Meteo-France
+national;principal;meteo_FXI;Meteo-France
+national;principal;meteo_FXY;Meteo-France
+national;principal;meteo_PSTAT;Meteo-France
+national;principal;meteo_PMER;Meteo-France
+national;principal;meteo_N;Meteo-France
+national;principal;population_totale;INSEE
+national;principal;statut_population;INSEE
+national;strict;id_heure;REFERENTIEL_COMMUN
+national;strict;date_heure_utc;REFERENTIEL_COMMUN
+national;strict;annee;REFERENTIEL_COMMUN
+national;strict;energie_Consommation (MW);RTE
+national;strict;energie_Prévision J-1 (MW);RTE
+national;strict;energie_Prévision J (MW);RTE
+national;strict;energie_Fioul (MW);RTE
+national;strict;energie_Charbon (MW);RTE
+national;strict;energie_Gaz (MW);RTE
+national;strict;energie_Nucléaire (MW);RTE
+national;strict;energie_Eolien (MW);RTE
+national;strict;energie_Solaire (MW);RTE
+national;strict;energie_Hydraulique (MW);RTE
+national;strict;energie_Pompage (MW);RTE
+national;strict;energie_Bioénergies (MW);RTE
+national;strict;energie_Ech. physiques (MW);RTE
+national;strict;energie_Taux de CO2 (g/kWh);RTE
+national;strict;energie_Ech. comm. Angleterre (MW);RTE
+national;strict;energie_Ech. comm. Espagne (MW);RTE
+national;strict;energie_Ech. comm. Italie (MW);RTE
+national;strict;energie_Ech. comm. Suisse (MW);RTE
+national;strict;energie_Ech. comm. Allemagne-Belgique (MW);RTE
+national;strict;energie_Fioul - TAC (MW);RTE
+national;strict;energie_Fioul - Cogénération (MW);RTE
+national;strict;energie_Fioul - Autres (MW);RTE
+national;strict;energie_Gaz - TAC (MW);RTE
+national;strict;energie_Gaz - Cogénération (MW);RTE
+national;strict;energie_Gaz - CCG (MW);RTE
+national;strict;energie_Gaz - Autres (MW);RTE
+national;strict;energie_Hydraulique - Fil de l'eau + éclusée (MW);RTE
+national;strict;energie_Hydraulique - Lacs (MW);RTE
+national;strict;energie_Hydraulique - STEP turbinage (MW);RTE
+national;strict;energie_Bioénergies - Déchets (MW);RTE
+national;strict;energie_Bioénergies - Biomasse (MW);RTE
+national;strict;energie_Bioénergies - Biogaz (MW);RTE
+national;strict;energie_Thermique_calcule (MW);RTE
+national;strict;energie_Production_totale_calculee (MW);RTE
+national;strict;energie_Production_renouvelable_calculee (MW);RTE
+national;strict;energie_Consommation_estimee (MWh);RTE
+national;strict;energie_Production_estimee (MWh);RTE
+national;strict;energie_Production_renouvelable_estimee (MWh);RTE
+national;strict;energie_Part_renouvelable_calculee (%);RTE
+national;strict;meteo_T;Meteo-France
+national;strict;meteo_TN;Meteo-France
+national;strict;meteo_TX;Meteo-France
+national;strict;meteo_RR1;Meteo-France
+national;strict;meteo_FF;Meteo-France
+national;strict;meteo_DD;Meteo-France
+national;strict;meteo_GLO;Meteo-France
+national;strict;meteo_INS;Meteo-France
+national;strict;meteo_U;Meteo-France
+national;strict;meteo_TD;Meteo-France
+national;strict;meteo_FXI;Meteo-France
+national;strict;meteo_FXY;Meteo-France
+national;strict;meteo_PSTAT;Meteo-France
+national;strict;meteo_PMER;Meteo-France
+national;strict;meteo_N;Meteo-France
+national;strict;population_totale;INSEE
+national;strict;statut_population;INSEE
+regional;principal;code_region;REFERENTIEL_COMMUN
+regional;principal;id_heure;REFERENTIEL_COMMUN
+regional;principal;date_heure_utc;REFERENTIEL_COMMUN
+regional;principal;annee;REFERENTIEL_COMMUN
+regional;principal;energie_Consommation (MW);RTE
+regional;principal;energie_Thermique (MW);RTE
+regional;principal;energie_Nucléaire (MW);RTE
+regional;principal;energie_Eolien (MW);RTE
+regional;principal;energie_Solaire (MW);RTE
+regional;principal;energie_Hydraulique (MW);RTE
+regional;principal;energie_Pompage (MW);RTE
+regional;principal;energie_Bioénergies (MW);RTE
+regional;principal;energie_Ech. physiques (MW);RTE
+regional;principal;energie_Eolien terrestre;RTE
+regional;principal;energie_Eolien offshore;RTE
+regional;principal;energie_TCO Thermique (%);RTE
+regional;principal;energie_TCO Nucléaire (%);RTE
+regional;principal;energie_TCO Eolien (%);RTE
+regional;principal;energie_TCO Solaire (%);RTE
+regional;principal;energie_TCO Hydraulique (%);RTE
+regional;principal;energie_TCO Bioénergies (%);RTE
+regional;principal;energie_TCH Thermique (%);RTE
+regional;principal;energie_TCH Nucléaire (%);RTE
+regional;principal;energie_TCH Eolien (%);RTE
+regional;principal;energie_TCH Solaire (%);RTE
+regional;principal;energie_TCH Hydraulique (%);RTE
+regional;principal;energie_TCH Bioénergies (%);RTE
+regional;principal;energie_Production_totale_calculee (MW);RTE
+regional;principal;energie_Production_renouvelable_calculee (MW);RTE
+regional;principal;energie_Consommation_estimee (MWh);RTE
+regional;principal;energie_Production_estimee (MWh);RTE
+regional;principal;energie_Production_renouvelable_estimee (MWh);RTE
+regional;principal;energie_Part_renouvelable_calculee (%);RTE
+regional;principal;meteo_T;Meteo-France
+regional;principal;meteo_TN;Meteo-France
+regional;principal;meteo_TX;Meteo-France
+regional;principal;meteo_RR1;Meteo-France
+regional;principal;meteo_FF;Meteo-France
+regional;principal;meteo_DD;Meteo-France
+regional;principal;meteo_GLO;Meteo-France
+regional;principal;meteo_INS;Meteo-France
+regional;principal;meteo_U;Meteo-France
+regional;principal;meteo_TD;Meteo-France
+regional;principal;meteo_FXI;Meteo-France
+regional;principal;meteo_FXY;Meteo-France
+regional;principal;meteo_PSTAT;Meteo-France
+regional;principal;meteo_PMER;Meteo-France
+regional;principal;meteo_N;Meteo-France
+regional;principal;population_totale;INSEE
+regional;principal;statut_population;INSEE
+regional;principal;consommation_estimee_kWh_par_habitant;CALCUL
+regional;principal;production_estimee_kWh_par_habitant;CALCUL
+regional;strict;code_region;REFERENTIEL_COMMUN
+regional;strict;id_heure;REFERENTIEL_COMMUN
+regional;strict;date_heure_utc;REFERENTIEL_COMMUN
+regional;strict;annee;REFERENTIEL_COMMUN
+regional;strict;energie_Consommation (MW);RTE
+regional;strict;energie_Thermique (MW);RTE
+regional;strict;energie_Nucléaire (MW);RTE
+regional;strict;energie_Eolien (MW);RTE
+regional;strict;energie_Solaire (MW);RTE
+regional;strict;energie_Hydraulique (MW);RTE
+regional;strict;energie_Pompage (MW);RTE
+regional;strict;energie_Bioénergies (MW);RTE
+regional;strict;energie_Ech. physiques (MW);RTE
+regional;strict;energie_Eolien terrestre;RTE
+regional;strict;energie_Eolien offshore;RTE
+regional;strict;energie_TCO Thermique (%);RTE
+regional;strict;energie_TCO Nucléaire (%);RTE
+regional;strict;energie_TCO Eolien (%);RTE
+regional;strict;energie_TCO Solaire (%);RTE
+regional;strict;energie_TCO Hydraulique (%);RTE
+regional;strict;energie_TCO Bioénergies (%);RTE
+regional;strict;energie_TCH Thermique (%);RTE
+regional;strict;energie_TCH Nucléaire (%);RTE
+regional;strict;energie_TCH Eolien (%);RTE
+regional;strict;energie_TCH Solaire (%);RTE
+regional;strict;energie_TCH Hydraulique (%);RTE
+regional;strict;energie_TCH Bioénergies (%);RTE
+regional;strict;energie_Production_totale_calculee (MW);RTE
+regional;strict;energie_Production_renouvelable_calculee (MW);RTE
+regional;strict;energie_Consommation_estimee (MWh);RTE
+regional;strict;energie_Production_estimee (MWh);RTE
+regional;strict;energie_Production_renouvelable_estimee (MWh);RTE
+regional;strict;energie_Part_renouvelable_calculee (%);RTE
+regional;strict;meteo_T;Meteo-France
+regional;strict;meteo_TN;Meteo-France
+regional;strict;meteo_TX;Meteo-France
+regional;strict;meteo_RR1;Meteo-France
+regional;strict;meteo_FF;Meteo-France
+regional;strict;meteo_DD;Meteo-France
+regional;strict;meteo_GLO;Meteo-France
+regional;strict;meteo_INS;Meteo-France
+regional;strict;meteo_U;Meteo-France
+regional;strict;meteo_TD;Meteo-France
+regional;strict;meteo_FXI;Meteo-France
+regional;strict;meteo_FXY;Meteo-France
+regional;strict;meteo_PSTAT;Meteo-France
+regional;strict;meteo_PMER;Meteo-France
+regional;strict;meteo_N;Meteo-France
+regional;strict;population_totale;INSEE
+regional;strict;statut_population;INSEE
+regional;strict;consommation_estimee_kWh_par_habitant;CALCUL
+regional;strict;production_estimee_kWh_par_habitant;CALCUL

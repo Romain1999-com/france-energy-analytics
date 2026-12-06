@@ -1,0 +1,19 @@
+{
+    "statut": "VALIDATION_KPI_TABLEAU_REUSSIE",
+    "kpi_distincts": 26,
+    "valeurs_nationales": 120,
+    "valeurs_regionales": 1680,
+    "valeurs_comparees": 1800,
+    "valeurs_conformes": 1800,
+    "ecarts_significatifs": 0,
+    "ecart_absolu_maximal": 0.0,
+    "tolerance_relative": 1e-10,
+    "tolerance_absolue": 1e-07,
+    "controles": 16,
+    "controles_echoues": 0,
+    "modification_mysql": false,
+    "modification_mongodb": false,
+    "modification_excel": false,
+    "erreur_fatale": null,
+    "duree_secondes": 18.87
+}

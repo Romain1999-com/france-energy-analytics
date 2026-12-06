@@ -1,0 +1,4 @@
+﻿id_decision,decision_analytique,nombre_occurrences_recalcule,pourcentage_recalcule,nombre_occurrences_reference,pourcentage_reference,_merge,concordance_effectifs,concordance_globale,concordance_pourcentages
+D_R07_01,UTILISATION_CONDITIONNELLE,5,10.204081632653061,5,10.204081632653061,both,True,True,True
+D_R07_02,UTILISATION_CONDITIONNELLE,6,12.244897959183673,6,12.244897959183673,both,True,True,True
+D_R07_03,EXCLUSION_ANALYTIQUE_PRINCIPALE,38,77.55102040816327,38,77.55102040816327,both,True,True,True

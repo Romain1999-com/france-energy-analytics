@@ -1,0 +1,26 @@
+﻿controle,statut
+Dossier sources accessible,OK
+Nombre de fichiers sources,OK
+Nombre de fichiers de reference,OK
+Unicite des fichiers,OK
+Absence de fichiers manquants,OK
+Absence de fichiers supplementaires,OK
+Nombre de departements,OK
+Concordance des departements,OK
+Deux fichiers par departement,OK
+Concordance des periodes,OK
+Nombre de variables,OK
+Nombre de colonnes qualite,OK
+Unicite des colonnes requises,OK
+Presence des colonnes requises,OK
+Unicite des colonnes sources,OK
+Nombre total d'enregistrements,OK
+Nombre total d'emplacements,OK
+Concordance avec audit des fichiers,OK
+Nombre de regles operationnelles,OK
+Version de la politique,OK
+Validation technique de la politique,OK
+Validation du perimetre pilote,OK
+Validation des controles pilotes,OK
+Validite du nombre de blocs,OK
+Conformite de tous les fichiers,OK

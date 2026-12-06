@@ -1,0 +1,6 @@
+﻿categorie,description,code_officiel,decision_traitement
+MESURE_ABSENTE,Valeur meteorologique manquante,False,A_DEFINIR
+CODE_ABSENT,Code qualite non renseigne,False,A_DEFINIR
+CODE_NON_REFERENCE,Code absent du referentiel documentaire,False,A_DEFINIR
+MESURE_PRESENTE_CODE_ABSENT,Valeur disponible sans code qualite associe,False,A_DEFINIR
+MESURE_ABSENTE_CODE_PRESENT,Code qualite disponible sans valeur meteorologique,False,A_DEFINIR

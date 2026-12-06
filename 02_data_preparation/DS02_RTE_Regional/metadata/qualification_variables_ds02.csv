@@ -1,0 +1,27 @@
+﻿variable;role_analytique;decision_proposee;justification;nombre_absents;nombre_non_numeriques;conservation_source;imputation_autorisee;statut
+Consommation (MW);VARIABLE_PRINCIPALE;RETENIR_SOUS_RESERVE_TEMPORELLE;Variable energetique principale;0;0;True;False;PROVISOIRE
+Thermique (MW);VARIABLE_PRINCIPALE;RETENIR_SOUS_RESERVE_TEMPORELLE;Variable energetique principale;0;0;True;False;PROVISOIRE
+Nucléaire (MW);VARIABLE_PRINCIPALE;RETENIR_SOUS_RESERVE_TEMPORELLE;Variable energetique principale;0;0;True;False;PROVISOIRE
+Eolien (MW);VARIABLE_PRINCIPALE;RETENIR_SOUS_RESERVE_TEMPORELLE;Variable energetique principale;0;0;True;False;PROVISOIRE
+Solaire (MW);VARIABLE_PRINCIPALE;RETENIR_SOUS_RESERVE_TEMPORELLE;Variable energetique principale;0;0;True;False;PROVISOIRE
+Hydraulique (MW);VARIABLE_PRINCIPALE;RETENIR_SOUS_RESERVE_TEMPORELLE;Variable energetique principale;0;0;True;False;PROVISOIRE
+Pompage (MW);VARIABLE_PRINCIPALE;RETENIR_SOUS_RESERVE_TEMPORELLE;"Variable energetique principale ; convention de signe a confirmer";0;0;True;False;PROVISOIRE
+Bioénergies (MW);VARIABLE_PRINCIPALE;RETENIR_SOUS_RESERVE_TEMPORELLE;Variable energetique principale;0;0;True;False;PROVISOIRE
+Ech. physiques (MW);VARIABLE_PRINCIPALE;RETENIR_SOUS_RESERVE_TEMPORELLE;"Variable energetique principale ; sens des flux a confirmer";0;0;True;False;PROVISOIRE
+Stockage batterie;VARIABLE_COMPLEMENTAIRE;EXCLURE_ANALYSE_PRINCIPALE_PROVISOIRE;Absence de variation sur la periode cible;12;0;True;False;PROVISOIRE
+Déstockage batterie;VARIABLE_COMPLEMENTAIRE;EXCLURE_ANALYSE_PRINCIPALE_PROVISOIRE;Absence de variation sur la periode cible;12;0;True;False;PROVISOIRE
+Eolien terrestre;VARIABLE_COMPLEMENTAIRE;CONSERVER_SOUS_RESERVE;Couverture historique et coherence avec les agregats a verifier;12;0;True;False;PROVISOIRE
+Eolien offshore;VARIABLE_COMPLEMENTAIRE;CONSERVER_SOUS_RESERVE;Couverture historique et coherence avec les agregats a verifier;12;0;True;False;PROVISOIRE
+TCO Thermique (%);INDICATEUR_COMPLEMENTAIRE;QUALIFICATION_DEFINITION_REQUISE;"Taux non additif ; valeurs > 100 % possibles";0;0;True;False;PROVISOIRE
+TCH Thermique (%);INDICATEUR_COMPLEMENTAIRE;QUALIFICATION_DEFINITION_REQUISE;"Taux non additif ; capacite de reference et valeurs atypiques a examiner";0;0;True;False;PROVISOIRE
+TCO Nucléaire (%);INDICATEUR_COMPLEMENTAIRE;QUALIFICATION_DEFINITION_REQUISE;"Taux non additif ; valeurs > 100 % possibles";0;0;True;False;PROVISOIRE
+TCH Nucléaire (%);INDICATEUR_COMPLEMENTAIRE;QUALIFICATION_DEFINITION_REQUISE;"Taux non additif ; capacite de reference et valeurs atypiques a examiner";438240;0;True;False;PROVISOIRE
+TCO Eolien (%);INDICATEUR_COMPLEMENTAIRE;QUALIFICATION_DEFINITION_REQUISE;"Taux non additif ; valeurs > 100 % possibles";0;0;True;False;PROVISOIRE
+TCH Eolien (%);INDICATEUR_COMPLEMENTAIRE;QUALIFICATION_DEFINITION_REQUISE;"Taux non additif ; capacite de reference et valeurs atypiques a examiner";0;0;True;False;PROVISOIRE
+TCO Solaire (%);INDICATEUR_COMPLEMENTAIRE;QUALIFICATION_DEFINITION_REQUISE;"Taux non additif ; valeurs > 100 % possibles";0;0;True;False;PROVISOIRE
+TCH Solaire (%);INDICATEUR_COMPLEMENTAIRE;QUALIFICATION_DEFINITION_REQUISE;"Taux non additif ; capacite de reference et valeurs atypiques a examiner";0;0;True;False;PROVISOIRE
+TCO Hydraulique (%);INDICATEUR_COMPLEMENTAIRE;QUALIFICATION_DEFINITION_REQUISE;"Taux non additif ; valeurs > 100 % possibles";0;0;True;False;PROVISOIRE
+TCH Hydraulique (%);INDICATEUR_COMPLEMENTAIRE;QUALIFICATION_DEFINITION_REQUISE;"Taux non additif ; capacite de reference et valeurs atypiques a examiner";0;0;True;False;PROVISOIRE
+TCO Bioénergies (%);INDICATEUR_COMPLEMENTAIRE;QUALIFICATION_DEFINITION_REQUISE;"Taux non additif ; valeurs > 100 % possibles";0;0;True;False;PROVISOIRE
+TCH Bioénergies (%);INDICATEUR_COMPLEMENTAIRE;QUALIFICATION_DEFINITION_REQUISE;"Taux non additif ; capacite de reference et valeurs atypiques a examiner";0;0;True;False;PROVISOIRE
+Column 30;COLONNE_VIDE;EXCLURE_MODELE_ANALYTIQUE;Colonne sans valeur exploitable;1051776;0;True;False;PROVISOIRE

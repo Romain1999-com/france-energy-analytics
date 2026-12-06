@@ -1,0 +1,3 @@
+﻿id_episode,departement,NUM_POSTE,NOM_USUEL,variable,debut,fin,duree_heures,nombre_occurrences_r07,valeur_constante,variable_associee,mesures_associees_disponibles,mesures_associees_favorables,mesures_associees_favorables_nulles,mesures_associees_favorables_positives,T_min_favorable,T_max_favorable,heures_T_favorable_inferieure_ou_egale_0,nombre_T_favorables,U_mediane_favorable,nombre_U_favorables,heures_contexte_avant,heures_contexte_apres,diagnostic_capteur
+EPISODE_VENT_001,64,64330400,SOUM COUY-NIVOSE,FF,2026-11-26 15:00:00,2026-11-27 15:00:00,25,25,0.0,FXI,8,8,8,0,-6.3,-0.8,25,25,91.5,24,48,47,NON_DETERMINE
+EPISODE_VENT_002,73,73071403,BELLECOTE-NIVOSE,FXI,2026-11-27 09:00:00,2026-11-27 21:00:00,13,13,0.0,FF,13,13,13,0,-11.0,-8.2,13,13,40.0,13,48,48,NON_DETERMINE

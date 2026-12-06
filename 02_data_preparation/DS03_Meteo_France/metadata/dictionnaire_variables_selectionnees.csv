@@ -1,0 +1,28 @@
+﻿variable;definition_officielle;ligne_source
+NUM_POSTE;numéro Météo-France du poste sur 8 chiffres;1
+NOM_USUEL;nom usuel du poste;2
+LAT;latitude, négative au sud (en degrés et millionièmes de degré);3
+LON;longitude, négative à l’ouest de GREENWICH (en degrés et millionièmes de degré);4
+ALTI;altitude du pied de l'abri ou du pluviomètre si pas d'abri (en m);5
+AAAAMMJJHH;date de la mesure (année mois jour heure);6
+RR1;quantité de précipitation tombée en 1 heure (en mm et 1/10);7
+DRR1;durée des précipitations (en mn);8
+FF;force du vent moyenné sur 10 mn, mesurée à 10 m (en m/s et 1/10);9
+DD;direction de FF (en rose de 360);10
+FXY;valeur maximale de FF dans l’heure (en m/s et 1/10);11
+FXI;force maximale du vent instantané dans l’heure, mesurée à 10 m (en m/s et 1/10);14
+T;température sous abri instantanée (en °C et 1/10);25
+TD;température du point de rosée (en °C et 1/10);26
+TN;température minimale sous abri dans l’heure (en °C et 1/10);27
+TX;température maximale sous abri dans l’heure (en °C et 1/10);29
+U;humidité relative (en %);40
+PMER;pression mer, seulement pour les postes dont l’altitude est inférieure ou égale à 750 m (en hPa et 1/10);48
+PSTAT;pression station (en hPa et 1/10);49
+N;nébulosité totale (en octa), 9=ciel invisible par brouillard et/ou autre phénomène météorologique;52
+VV;visibilité (en m);79
+GLO;rayonnement global horaire en heure UTC (en J/cm2);150
+GLO2;rayonnement global horaire en heure TSV (en J/cm2);151
+DIR;rayonnement direct horaire en heure UTC (en J/cm2);152
+DIF;rayonnement diffus horaire en heure UTC (en J/cm2);154
+INS;insolation horaire en heure UTC (en mn);161
+INS2;insolation horaire en heure TSV (en mn);162

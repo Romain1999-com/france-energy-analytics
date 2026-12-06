@@ -1,0 +1,12 @@
+﻿collection;documents;champs;valeurs_null;index;statut;duree_secondes
+energie_nationale_principal;43824;59;125137;4;OK;7.53
+energie_nationale_strict;43824;59;125190;4;OK;9.45
+energie_regionale_principal;525888;52;2422483;5;OK;79.94
+energie_regionale_strict;525888;52;2422777;5;OK;72.45
+dim_calendrier;43824;16;0;3;OK;2.2
+dim_region;12;6;0;2;OK;0.03
+dim_population_regionale;60;20;0;2;OK;0.02
+dim_population_nationale;5;10;1;2;OK;0.02
+dictionnaire_donnees;222;9;0;2;OK;0.02
+indicateurs_annuels;260;11;40;2;OK;0.03
+reserves_methodologiques;8;3;0;2;OK;0.02

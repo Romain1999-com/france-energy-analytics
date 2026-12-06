@@ -1,0 +1,131 @@
+﻿controle;statut
+Dossier metadata DS02 accessible;OK
+Resultat disponible : df_journal_lecture_942;OK
+Resultat disponible : df_coherence_eolienne_regionale_942;OK
+Resultat disponible : df_premieres_valeurs_eoliennes_942;OK
+Resultat disponible : df_investigation_tch_nucleaire_942;OK
+Resultat disponible : df_statistiques_taux_942;OK
+Resultat disponible : df_statistiques_taux_regionales_942;OK
+Resultat disponible : df_coherence_tco_942;OK
+Resultat disponible : df_statistiques_signes_942;OK
+Resultat disponible : df_absences_complementaires_942;OK
+Resultat disponible : df_evolution_statistiques_942;OK
+Resultat disponible : df_integrite_investigations_942;OK
+Resultat disponible : df_controles_investigations_942;OK
+Resultat disponible : df_bilan_investigations_942;OK
+70 controles historiques disponibles;OK
+70 controles historiques valides;OK
+Statut des investigations conforme;OK
+Neuf entrees historiquement controlees;OK
+Integrite historique des neuf entrees;OK
+Referentiel accessible : registre_decisions_temporelles_rte_valide.csv;OK
+Referentiel accessible : registre_reserves_variables_rte.csv;OK
+Referentiel accessible : registre_creneaux_manquants_rte_valide.csv;OK
+Referentiel accessible : politique_temporelle_rte_v1.csv;OK
+Referentiel accessible : bilan_cloture_temporelle_rte.csv;OK
+Referentiel accessible : statistiques_variables_ds02.csv;OK
+Referentiel accessible : qualification_variables_ds02.csv;OK
+26 variables dans la qualification initiale;OK
+Variables initiales uniques;OK
+14 regles de qualite consolidees;OK
+Identifiants des regles uniques;OK
+Statistiques disponibles pour les 26 variables;OK
+Correspondance exacte des inventaires de variables;OK
+Repartition exacte des 26 variables;OK
+Qualification individuelle unique;OK
+Conservation des effectifs par variable;OK
+Coherence des zeros et des valeurs signees;OK
+Perimetre regional identique pour toutes les variables;OK
+Conservation integrale des variables sources;OK
+Aucune imputation autorisee;OK
+Neuf mesures principales completes sur les lignes retenues;OK
+Exclusion analytique justifiee : Stockage batterie;OK
+Exclusion analytique justifiee : Déstockage batterie;OK
+Exclusion de la colonne vide justifiee;OK
+438190 absences du TCH nucleaire;OK
+Cinq regions avec absence structurelle observee;OK
+Aucune absence TCH avec production nucleaire positive;OK
+60 syntheses eoliennes region-annee;OK
+48 absences des variables complementaires;OK
+Six formules TCO examinees;OK
+Comparaison exhaustive des six TCO;OK
+Toutes les comparaisons TCO a moins de 0,01 point;OK
+Six indicateurs TCH qualifies;OK
+4060 depassements de 100 pour les TCH;OK
+306230 valeurs negatives de pompage conservees;OK
+485545 echanges physiques negatifs conserves;OK
+Conservation des 26 variables dans la synthese;OK
+Conservation des 27343056 emplacements;OK
+Projection temporelle conforme;OK
+525888 futurs creneaux region-heure;OK
+Reserves methodologiques identifiees;OK
+Referentiel historique intact : registre_decisions_temporelles_rte_valide.csv;OK
+Referentiel historique intact : registre_reserves_variables_rte.csv;OK
+Referentiel historique intact : registre_creneaux_manquants_rte_valide.csv;OK
+Referentiel historique intact : politique_temporelle_rte_v1.csv;OK
+Referentiel historique intact : bilan_cloture_temporelle_rte.csv;OK
+Referentiel historique intact : statistiques_variables_ds02.csv;OK
+Referentiel historique intact : qualification_variables_ds02.csv;OK
+Colonnes uniques dans les tableaux a exporter;OK
+Toutes les destinations sont dans metadata DS02;OK
+Serialisation conforme : absences_complementaires_942.csv;OK
+Serialisation conforme : bilan_investigations_942.csv;OK
+Serialisation conforme : coherence_eolienne_annuelle_942.csv;OK
+Serialisation conforme : coherence_eolienne_regionale_942.csv;OK
+Serialisation conforme : coherence_tco_942.csv;OK
+Serialisation conforme : comparaison_annuelle_942.csv;OK
+Serialisation conforme : comparaison_nationale_regionale_942.csv;OK
+Serialisation conforme : controles_investigations_942.csv;OK
+Serialisation conforme : detail_comparaison_942.csv;OK
+Serialisation conforme : ecarts_extremes_942.csv;OK
+Serialisation conforme : evolution_statistiques_942.csv;OK
+Serialisation conforme : extremes_taux_942.csv;OK
+Serialisation conforme : impact_reserves_942.csv;OK
+Serialisation conforme : integrite_investigations_942.csv;OK
+Serialisation conforme : investigation_tch_nucleaire_942.csv;OK
+Serialisation conforme : journal_lecture_942.csv;OK
+Serialisation conforme : national_942.csv;OK
+Serialisation conforme : premieres_valeurs_eoliennes_942.csv;OK
+Serialisation conforme : regional_942.csv;OK
+Serialisation conforme : statistiques_complementaires_942.csv;OK
+Serialisation conforme : statistiques_signes_942.csv;OK
+Serialisation conforme : statistiques_taux_942.csv;OK
+Serialisation conforme : statistiques_taux_regionales_942.csv;OK
+Serialisation conforme : politique_qualite_ds02_v1.csv;OK
+Serialisation conforme : qualification_finale_variables_ds02.csv;OK
+Serialisation conforme : synthese_qualification_finale_ds02.csv;OK
+Serialisation conforme : projection_analytique_ds02.csv;OK
+Serialisation conforme : reserves_methodologiques_ds02.csv;OK
+Serialisation conforme : integrite_referentiels_cloture_ds02.csv;OK
+Aucun bilan de cloture existant a ecraser;OK
+Export verifie : absences_complementaires_942.csv;OK
+Export verifie : bilan_investigations_942.csv;OK
+Export verifie : coherence_eolienne_annuelle_942.csv;OK
+Export verifie : coherence_eolienne_regionale_942.csv;OK
+Export verifie : coherence_tco_942.csv;OK
+Export verifie : comparaison_annuelle_942.csv;OK
+Export verifie : comparaison_nationale_regionale_942.csv;OK
+Export verifie : controles_investigations_942.csv;OK
+Export verifie : detail_comparaison_942.csv;OK
+Export verifie : ecarts_extremes_942.csv;OK
+Export verifie : evolution_statistiques_942.csv;OK
+Export verifie : extremes_taux_942.csv;OK
+Export verifie : impact_reserves_942.csv;OK
+Export verifie : integrite_investigations_942.csv;OK
+Export verifie : investigation_tch_nucleaire_942.csv;OK
+Export verifie : journal_lecture_942.csv;OK
+Export verifie : national_942.csv;OK
+Export verifie : premieres_valeurs_eoliennes_942.csv;OK
+Export verifie : regional_942.csv;OK
+Export verifie : statistiques_complementaires_942.csv;OK
+Export verifie : statistiques_signes_942.csv;OK
+Export verifie : statistiques_taux_942.csv;OK
+Export verifie : statistiques_taux_regionales_942.csv;OK
+Export verifie : politique_qualite_ds02_v1.csv;OK
+Export verifie : qualification_finale_variables_ds02.csv;OK
+Export verifie : synthese_qualification_finale_ds02.csv;OK
+Export verifie : projection_analytique_ds02.csv;OK
+Export verifie : reserves_methodologiques_ds02.csv;OK
+Export verifie : integrite_referentiels_cloture_ds02.csv;OK
+Tous les exports principaux sont verifies;OK
+Journal des exportations sauvegarde et verifie;OK

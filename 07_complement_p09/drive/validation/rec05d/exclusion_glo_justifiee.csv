@@ -1,0 +1,2 @@
+NUM_POSTE;AAAAMMJJHH;GLO;QGLO;date_heure_utc;fichier_source;code_departement;code_region;regle_nettoyage;decision;justification;suppression_enregistrement;imputation
+13054001;2021032420;-10;9;2021-03-24 20:00:00+00:00;HOR_departement_13_periode_2020-2024.csv.gz;13;93;NET_001;NEUTRALISATION_MESURE;Rayonnement solaire negatif hors bornes physiques;False;False

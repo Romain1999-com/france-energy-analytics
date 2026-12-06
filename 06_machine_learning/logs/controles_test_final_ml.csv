@@ -1,0 +1,121 @@
+﻿controle;statut;detail
+Entrainement national valide;OK;
+Test non evalue pendant entrainement;OK;
+Compatibilite version Scikit-learn;OK;1.6.1
+Modele selectionne avant ouverture du test;OK;ML05_HistGradientBoosting
+Conservation des 33 features;OK;
+Absence de cible et references RTE dans X;OK;
+Cinq modeles disponibles;OK;
+Reference SHA256 unique - principal;OK;
+Presence source - ml_national_test_principal.csv;OK;
+Integrite SHA256 - ml_national_test_principal.csv;OK;
+Effectif test - principal;OK;8591
+Structure test - principal;OK;(8591, 38)
+Unicite des identifiants - principal;OK;
+Unicite des dates - principal;OK;
+Ordre chronologique - principal;OK;
+Annee locale 2025 uniquement - principal;OK;
+Donnees ML finies - principal;OK;
+Cible positive - principal;OK;
+Reference SHA256 unique - strict;OK;
+Presence source - ml_national_test_strict.csv;OK;
+Integrite SHA256 - ml_national_test_strict.csv;OK;
+Effectif test - strict;OK;8422
+Structure test - strict;OK;(8422, 38)
+Unicite des identifiants - strict;OK;
+Unicite des dates - strict;OK;
+Ordre chronologique - strict;OK;
+Annee locale 2025 uniquement - strict;OK;
+Donnees ML finies - strict;OK;
+Cible positive - strict;OK;
+Strict inclus dans principal;OK;
+Observations supplementaires exclues;OK;169
+Dates communes identiques;OK;
+Cibles communes identiques;OK;
+Features communes identiques a tolerance;OK;
+Presence source - ML01_LinearRegression.joblib;OK;
+Integrite SHA256 - ML01_LinearRegression.joblib;OK;
+Ordre des features - ML01_LinearRegression;OK;
+Presence source - ML02_Ridge.joblib;OK;
+Integrite SHA256 - ML02_Ridge.joblib;OK;
+Ordre des features - ML02_Ridge;OK;
+Presence source - ML03_RandomForest.joblib;OK;
+Integrite SHA256 - ML03_RandomForest.joblib;OK;
+Ordre des features - ML03_RandomForest;OK;
+Presence source - ML04_ExtraTrees.joblib;OK;
+Integrite SHA256 - ML04_ExtraTrees.joblib;OK;
+Ordre des features - ML04_ExtraTrees;OK;
+Presence source - ML05_HistGradientBoosting.joblib;OK;
+Integrite SHA256 - ML05_HistGradientBoosting.joblib;OK;
+Ordre des features - ML05_HistGradientBoosting;OK;
+Modele selectionne disponible;OK;
+Reference SHA256 train unique;OK;
+Presence source - ml_national_train_commun.csv;OK;
+Integrite SHA256 - ml_national_train_commun.csv;OK;
+Effectif train conserve;OK;
+Quatorze modeles et references;OK;
+Predictions finies - principal - ML01_LinearRegression;OK;0.012 s
+Predictions finies - principal - ML02_Ridge;OK;0.011 s
+Predictions finies - principal - ML03_RandomForest;OK;0.452 s
+Predictions finies - principal - ML04_ExtraTrees;OK;0.648 s
+Predictions finies - principal - ML05_HistGradientBoosting;OK;0.737 s
+Predictions internes completes - principal;OK;
+Predictions finies - strict - ML01_LinearRegression;OK;0.025 s
+Predictions finies - strict - ML02_Ridge;OK;0.023 s
+Predictions finies - strict - ML03_RandomForest;OK;0.603 s
+Predictions finies - strict - ML04_ExtraTrees;OK;0.625 s
+Predictions finies - strict - ML05_HistGradientBoosting;OK;1.714 s
+Predictions internes completes - strict;OK;
+Nombre de resultats globaux;OK;28
+Nombre de resultats mensuels;OK;336
+Effectifs internes identiques - principal;OK;
+Effectifs internes identiques - strict;OK;
+Heures RTE communes disponibles - principal;OK;8591
+Heures RTE communes disponibles - strict;OK;8422
+Effectifs apparies identiques - principal;OK;
+MAE reference positive - principal - h1;OK;
+MAE reference positive - principal - rte_j1;OK;
+MAE reference positive - principal - rte_j;OK;
+Effectifs apparies identiques - strict;OK;
+MAE reference positive - strict - h1;OK;
+MAE reference positive - strict - rte_j1;OK;
+MAE reference positive - strict - rte_j;OK;
+Nombre de comparaisons de sensibilite;OK;
+Conservation des 169 observations exclues;OK;
+Reference validation unique;OK;
+Presence source - comparaison_globale_validation.csv;OK;
+Integrite SHA256 - comparaison_globale_validation.csv;OK;
+Quatorze references validation disponibles;OK;
+Nombre de comparaisons de generalisation;OK;
+Semaine illustrative disponible;OK;168
+Nombre de graphiques generes;OK;8
+Presence figure - test_2025_classement_principal.png;OK;
+Presence figure - test_2025_classement_strict.png;OK;
+Presence figure - test_2025_generalisation.png;OK;
+Presence figure - test_2025_sensibilite_modes.png;OK;
+Presence figure - test_2025_mae_mensuelle.png;OK;
+Presence figure - test_2025_predictions_semaine.png;OK;
+Presence figure - test_2025_distribution_residus.png;OK;
+Presence figure - test_2025_reel_estime.png;OK;
+Structure export - metriques_test_2025.csv;OK;(28, 11)
+Structure export - classement_test_2025_apparie.csv;OK;(28, 15)
+Structure export - metriques_mensuelles_test_2025.csv;OK;(336, 11)
+Structure export - sensibilite_modes_test_2025.csv;OK;(14, 12)
+Structure export - generalisation_validation_test.csv;OK;(28, 17)
+Structure export - predictions_test_2025_principal.csv;OK;(8591, 20)
+Structure export - predictions_test_2025_strict.csv;OK;(8422, 20)
+Structure export - observations_exclues_test_2025.csv;OK;(169, 6)
+Structure export - analyse_mensuelle_exclusions_2025.csv;OK;(2, 3)
+Structure export - bilan_modele_selectionne_test.csv;OK;(2, 15)
+Structure export - couverture_test_2025.csv;OK;(2, 6)
+Source inchangee - ml_national_test_principal.csv;OK;
+Source inchangee - ml_national_test_strict.csv;OK;
+Source inchangee - ML01_LinearRegression.joblib;OK;
+Source inchangee - ML02_Ridge.joblib;OK;
+Source inchangee - ML03_RandomForest.joblib;OK;
+Source inchangee - ML04_ExtraTrees.joblib;OK;
+Source inchangee - ML05_HistGradientBoosting.joblib;OK;
+Source inchangee - ml_national_train_commun.csv;OK;
+Source inchangee - comparaison_globale_validation.csv;OK;
+Selection du modele conservee;OK;
+Nombre total de predictions ML;OK;85065

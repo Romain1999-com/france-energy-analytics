@@ -1,0 +1,21 @@
+{
+    "statut": "DIAGNOSTIC_NATIONAL_ML_VALIDE",
+    "date_execution": "2026-12-06T09:00:53.729294",
+    "variable_cible": "energie_Consommation (MW)",
+    "unite_cible": "MW",
+    "periode": "2021-2025",
+    "nombre_modes": 2,
+    "lignes_principal": 43824,
+    "lignes_strict": 43824,
+    "colonnes_par_table": 59,
+    "variables_meteorologiques": 15,
+    "nombre_controles": 40,
+    "controles_valides": 40,
+    "controles_echoues": 0,
+    "valeurs_supplementaires_masquees_strict": 53,
+    "modification_sources": false,
+    "duplication_tables_analytiques": false,
+    "imputation_valeurs_manquantes": false,
+    "entrainement_modele": false,
+    "duree_secondes": 2.59
+}

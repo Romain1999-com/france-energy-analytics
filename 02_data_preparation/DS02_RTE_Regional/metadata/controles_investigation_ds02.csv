@@ -1,0 +1,29 @@
+﻿controle;statut
+Fichier accessible : eco2mix-national-cons-def.csv;OK
+Fichier accessible : eco2mix-regional-cons-def.csv;OK
+Fichier accessible : bilan_analyse_structurelle_ds02.csv;OK
+Fichier accessible : statistiques_variables_ds02.csv;OK
+Fichier accessible : couverture_temporelle_ds02.csv;OK
+Fichier accessible : comparaison_variables_ds01_ds02.csv;OK
+Analyse structurelle DS02 terminee;OK
+Horodatages DS01 interpretables;OK
+Horodatages DS02 interpretables;OK
+Effectif cible DS01 conforme;OK
+Effectif cible DS02 conforme;OK
+Douze regions attendues presentes;OK
+Reconciliation des effectifs temporels;OK
+Reconciliation des grilles temporelles;OK
+Reproduction des 120 doublons DS02;OK
+Reproduction des 120 creneaux manquants DS02;OK
+Reproduction des 120 incoherences DS02;OK
+Dix changements d'heure identifies;OK
+Qualification des 26 variables;OK
+Neuf variables principales identifiees;OK
+Variables principales integralement renseignees;OK
+Aucune valeur non numerique principale;OK
+Integrite : eco2mix-national-cons-def.csv;OK
+Integrite : eco2mix-regional-cons-def.csv;OK
+Integrite : bilan_analyse_structurelle_ds02.csv;OK
+Integrite : statistiques_variables_ds02.csv;OK
+Integrite : couverture_temporelle_ds02.csv;OK
+Integrite : comparaison_variables_ds01_ds02.csv;OK

@@ -1,0 +1,23 @@
+﻿controle,statut,bloquant
+Fichier source non vide,OK,True
+Fichier contenant des enregistrements,OK,True
+Noms de colonnes uniques,OK,True
+Volume total conforme au portail ODRE,OK,False
+Colonne Date disponible,OK,True
+Colonne Heure disponible,OK,True
+Colonne Nature disponible,OK,True
+Absence de doublons complets,OK,False
+Toutes les dates sont convertibles,OK,False
+Perimetre analytique non vide,OK,True
+175296 enregistrements cibles attendus,OK,False
+Effectifs annuels conformes,OK,False
+Toutes les donnees cibles sont definitives,OK,False
+Horodatages cibles convertibles,OK,False
+Absence de doublons temporels UTC,ALERTE,False
+Granularite de quinze minutes,ALERTE,False
+Correspondance exacte avec la grille UTC,ALERTE,False
+Reference temporelle exploitable,OK,False
+Variables energetiques identifiees,OK,True
+Taille du fichier source inchangee,OK,True
+Date de modification inchangee,OK,True
+Empreinte SHA256 source inchangee,OK,True

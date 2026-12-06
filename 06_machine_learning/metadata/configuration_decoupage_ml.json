@@ -1,0 +1,85 @@
+{
+    "variable_cible": "energie_Consommation (MW)",
+    "features": [
+        "meteo_T",
+        "meteo_TN",
+        "meteo_TX",
+        "meteo_RR1",
+        "meteo_FF",
+        "meteo_DD",
+        "meteo_U",
+        "meteo_TD",
+        "meteo_FXI",
+        "meteo_FXY",
+        "meteo_PSTAT",
+        "meteo_PMER",
+        "annee",
+        "mois",
+        "trimestre",
+        "jour_mois",
+        "jour_semaine",
+        "heure_locale",
+        "weekend",
+        "heure_ete",
+        "heure_sin",
+        "heure_cos",
+        "jour_semaine_sin",
+        "jour_semaine_cos",
+        "mois_sin",
+        "mois_cos",
+        "consommation_lag_1h",
+        "consommation_lag_24h",
+        "consommation_lag_48h",
+        "consommation_lag_168h",
+        "consommation_moyenne_24h",
+        "consommation_moyenne_168h",
+        "population_totale"
+    ],
+    "nombre_features": 33,
+    "references_rte": [
+        "energie_Prévision J-1 (MW)",
+        "energie_Prévision J (MW)"
+    ],
+    "periodes": {
+        "train": [
+            2021,
+            2022,
+            2023
+        ],
+        "validation": [
+            2024
+        ],
+        "test": [
+            2025
+        ]
+    },
+    "effectifs": {
+        "principal": {
+            "train": 25605,
+            "validation": 8615,
+            "test": 8591
+        },
+        "strict": {
+            "train": 25605,
+            "validation": 8615,
+            "test": 8422
+        }
+    },
+    "fuseau_decoupage": "Europe/Paris",
+    "decoupage_aleatoire": false,
+    "train_commun": true,
+    "validation_commune": true,
+    "mode_reference_train_validation": "principal",
+    "tests_distincts": true,
+    "observations_test_commun": 8422,
+    "normalisation_effectuee": false,
+    "imputation_effectuee": false,
+    "entrainement_effectue": false,
+    "random_state": 42,
+    "protocole_evaluation": "Estimation horaire conditionnelle avec historique observe disponible avant l'heure cible et meteorologie contemporaine observee",
+    "selection_modeles": "Entrainement 2021-2023, selection sur 2024, evaluation finale sur 2025",
+    "empreintes_datasets_sources": {
+        "principal": "0955dc31d47a393201741bfddcd57c1c1653701a5965783e17e98f599d7cc65d",
+        "strict": "909e3549e7dfa64ff02efcf5450dfb926940a00351f0a375d652fd7aaf911d26"
+    }
+}

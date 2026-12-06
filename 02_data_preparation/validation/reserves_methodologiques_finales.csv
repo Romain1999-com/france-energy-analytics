@@ -1,0 +1,9 @@
+﻿id_reserve;theme;description
+R01;Population;"Non additive dans le temps; estimations 2024-2025 provisoires."
+R02;National;Ratios par habitant non calcules: perimetre RTE a confirmer.
+R03;Energie;"MWh estimes; totaux annuels observes sans extrapolation."
+R04;Meteo;"Stations non ponderees spatialement; Q9 exclu; couverture variable; 8508 heures departementales absentes en Seine-Saint-Denis."
+R05;Qualite;"Modes principal et strict alternatifs; ne pas les additionner."
+R06;ML;"Jointures contemporaines non synonymes de disponibilite a la prediction; prevenir les fuites temporelles."
+R07;Journal 11.6;"112 controles archives; 113 au bilan CSV; 115 affiches. Trois exports controles apres capture du journal."
+R08;Renouvelables;"Part calculee indicative; ne constitue pas une certification officielle."

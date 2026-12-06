@@ -1,0 +1,20 @@
+﻿controle,statut
+Nombre de regles par code,OK
+Nombre de regles techniques initiales,OK
+Nombre de regles operationnelles,OK
+Unicite des identifiants,OK
+Unicite des priorites,OK
+Ordre des priorites,OK
+Priorite des codes non references,OK
+Nombre de tests,OK
+Validation des tests,OK
+Couverture des regles,OK
+Concordance des decisions par code,OK
+Concordance des situations techniques,OK
+Concordance du nombre de codes,OK
+Concordance des situations exclusives,OK
+Concordance du perimetre attendu,OK
+Conservation des mesures originales,OK
+Conservation des codes originaux,OK
+Absence de suppression,OK
+Absence d'imputation,OK

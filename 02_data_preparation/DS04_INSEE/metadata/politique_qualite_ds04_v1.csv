@@ -1,0 +1,9 @@
+﻿id_regle;regle;decision;version
+INSEE_R01;Conserver les populations totales officielles;RETENIR_COLONNE_G;DS04_QUALITE_V1.0
+INSEE_R02;Limiter le perimetre analytique a 2021-2025;FILTRER_ANNEES;DS04_QUALITE_V1.0
+INSEE_R03;Harmoniser les regions avec DS02;RETENIR_12_REGIONS;DS04_QUALITE_V1.0
+INSEE_R04;Controler les totaux par age et sexe;VERIFIER_SANS_CORRIGER;DS04_QUALITE_V1.0
+INSEE_R05;Ne pas inventer le statut des estimations;NON_CONFIRME_SANS_PREUVE;DS04_QUALITE_V1.0
+INSEE_R06;Population annuelle non additive dans le temps;INTERDIRE_SOMME_SUR_LES_HEURES;DS04_QUALITE_V1.0
+INSEE_R07;Conserver les donnees sources;AUCUNE_MODIFICATION_NI_IMPUTATION;DS04_QUALITE_V1.0
+INSEE_R08;Incoherence documentaire 60-69 contre 60-74 ans;CONSIGNER_SANS_MODIFIER_SOURCE;DS04_QUALITE_V1.0

@@ -1,0 +1,94 @@
+{
+    "variable_cible": "energie_Consommation (MW)",
+    "unite_cible": "MW",
+    "features": [
+        "meteo_T",
+        "meteo_TN",
+        "meteo_TX",
+        "meteo_RR1",
+        "meteo_FF",
+        "meteo_DD",
+        "meteo_U",
+        "meteo_TD",
+        "meteo_FXI",
+        "meteo_FXY",
+        "meteo_PSTAT",
+        "meteo_PMER",
+        "annee",
+        "mois",
+        "trimestre",
+        "jour_mois",
+        "jour_semaine",
+        "heure_locale",
+        "weekend",
+        "heure_ete",
+        "heure_sin",
+        "heure_cos",
+        "jour_semaine_sin",
+        "jour_semaine_cos",
+        "mois_sin",
+        "mois_cos",
+        "consommation_lag_1h",
+        "consommation_lag_24h",
+        "consommation_lag_48h",
+        "consommation_lag_168h",
+        "consommation_moyenne_24h",
+        "consommation_moyenne_168h",
+        "population_totale"
+    ],
+    "nombre_features": 33,
+    "variables_meteo_retenues": [
+        "meteo_T",
+        "meteo_TN",
+        "meteo_TX",
+        "meteo_RR1",
+        "meteo_FF",
+        "meteo_DD",
+        "meteo_U",
+        "meteo_TD",
+        "meteo_FXI",
+        "meteo_FXY",
+        "meteo_PSTAT",
+        "meteo_PMER"
+    ],
+    "variables_meteo_exclues": [
+        "meteo_GLO",
+        "meteo_INS",
+        "meteo_N"
+    ],
+    "references_rte": [
+        "energie_Prévision J-1 (MW)",
+        "energie_Prévision J (MW)"
+    ],
+    "retards_heures": [
+        1,
+        24,
+        48,
+        168
+    ],
+    "fenetres_mobiles_heures": [
+        24,
+        168
+    ],
+    "fuseau_calendrier": "Europe/Paris",
+    "fuseau_reference": "UTC",
+    "random_state": 42,
+    "imputation": false,
+    "horizon_historique_minimal_heures": 1,
+    "meteo_contemporaine_observee": true,
+    "prevision_operationnelle_certifiee": false,
+    "protocole": "Estimation horaire conditionnelle avec meteorologie observee et historique disponible",
+    "decoupage_prevu": {
+        "entrainement": [
+            2021,
+            2022,
+            2023
+        ],
+        "validation": [
+            2024
+        ],
+        "test": [
+            2025
+        ]
+    }
+}

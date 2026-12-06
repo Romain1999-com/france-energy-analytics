@@ -1,0 +1,71 @@
+﻿controle;statut;detail
+Fichier unique - configuration_features_ml.json;OK;1
+Conservation des 33 features;OK;
+Unicite des features;OK;
+Absence de cible dans X;OK;
+Absence de references RTE dans X;OK;
+Fichier unique - ML05_HistGradientBoosting.joblib;OK;1
+Nombre de features du modele;OK;
+Ordre des features du modele;OK;
+Fichier unique - ml_national_validation_commune.csv;OK;1
+Effectif validation 2024;OK;8615
+Validation limitee a 2024;OK;
+Donnees de validation finies;OK;
+Reproduction MAE validation;OK;407.447653
+Toutes les features classees;OK;
+Absence de double classification;OK;
+Importance des 33 variables calculee;OK;
+Importances individuelles finies;OK;
+Huit groupes analyses;OK;
+Fichier unique - ml_national_test_principal.csv;OK;1
+Effectif test - principal;OK;8591
+Identifiants uniques - principal;OK;
+Test limite a 2025 - principal;OK;
+Donnees finies - principal;OK;
+Reproduction MAE finale - principal;OK;431.083216
+Fichier unique - ml_national_test_strict.csv;OK;1
+Effectif test - strict;OK;8422
+Identifiants uniques - strict;OK;
+Test limite a 2025 - strict;OK;
+Donnees finies - strict;OK;
+Reproduction MAE finale - strict;OK;429.948705
+Nombre total d'observations analysees;OK;17013
+Huit resultats saisonniers;OK;
+48 resultats horaires;OK;
+24 resultats mensuels;OK;
+Conservation effectifs - saisons;OK;
+Conservation effectifs - heures;OK;
+Conservation effectifs - mois;OK;
+Conservation effectifs - jours;OK;
+Conservation effectifs - weekend;OK;
+Conservation effectifs - temperature;OK;
+Conservation effectifs - heatmap;OK;
+100 erreurs extremes conservees;OK;
+Figure - interpretation_top15_variables.png;OK;
+Figure - interpretation_familles_variables.png;OK;
+Figure - interpretation_erreurs_saisons.png;OK;
+Figure - interpretation_erreurs_heures.png;OK;
+Figure - interpretation_erreurs_mois.png;OK;
+Figure - interpretation_heatmap_mois_heures.png;OK;
+Figure - interpretation_erreurs_temperature.png;OK;
+Figure - interpretation_distribution_cumulative.png;OK;
+Figure - interpretation_biais_horaire.png;OK;
+Neuf graphiques generes;OK;
+Structure export - dictionnaire_familles_ml.csv;OK;(33, 2)
+Structure export - importance_variables_ml.csv;OK;(33, 10)
+Structure export - importance_familles_ml.csv;OK;(8, 7)
+Structure export - erreurs_saisons_2025.csv;OK;(8, 11)
+Structure export - erreurs_heures_2025.csv;OK;(48, 11)
+Structure export - erreurs_mois_2025.csv;OK;(24, 11)
+Structure export - erreurs_jours_2025.csv;OK;(14, 11)
+Structure export - erreurs_weekend_2025.csv;OK;(4, 11)
+Structure export - erreurs_temperature_2025.csv;OK;(14, 11)
+Structure export - erreurs_mois_heures_2025.csv;OK;(576, 12)
+Structure export - erreurs_extremes_2025.csv;OK;(100, 16)
+Structure export - distribution_erreurs_2025.csv;OK;(2, 11)
+Structure export - reserves_interpretation_ml.csv;OK;(11, 3)
+Source inchangee - configuration_features_ml.json;OK;
+Source inchangee - ML05_HistGradientBoosting.joblib;OK;
+Source inchangee - ml_national_validation_commune.csv;OK;
+Source inchangee - ml_national_test_principal.csv;OK;
+Source inchangee - ml_national_test_strict.csv;OK;

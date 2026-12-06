@@ -1,0 +1,132 @@
+{
+  "base": "france_energy_analytics",
+  "sha256_ddl": "caca4ab017557bff78212df963e3d001c75f5fc53478eb3fc6e6006920e158cf",
+  "instructions_executees": [
+    {
+      "numero": 1,
+      "instruction": "CREATE DATABASE `france_energy_analytics` CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_bin",
+      "statut": "OK"
+    },
+    {
+      "numero": 2,
+      "instruction": "USE `france_energy_analytics`",
+      "statut": "OK"
+    },
+    {
+      "numero": 3,
+      "instruction": "SET SESSION time_zone = '+00:00'",
+      "statut": "OK"
+    },
+    {
+      "numero": 4,
+      "instruction": "CREATE TABLE `dim_calendrier` ( `id_heure` INT NOT NULL, `date_heure_utc` DATETIME(3) NOT NULL, `date_heure_pa",
+      "statut": "OK"
+    },
+    {
+      "numero": 5,
+      "instruction": "CREATE TABLE `dim_region` ( `code_region` CHAR(2) NOT NULL, `region` VARCHAR(64) NOT NULL, `nombre_departement",
+      "statut": "OK"
+    },
+    {
+      "numero": 6,
+      "instruction": "CREATE TABLE `dim_mode` ( `id_mode` TINYINT UNSIGNED NOT NULL, `mode` VARCHAR(32) NOT NULL, `description` VARC",
+      "statut": "OK"
+    },
+    {
+      "numero": 7,
+      "instruction": "CREATE TABLE `dim_population_nationale` ( `annee` INT NOT NULL, `population_totale` BIGINT NOT NULL, `nombre_r",
+      "statut": "OK"
+    },
+    {
+      "numero": 8,
+      "instruction": "CREATE TABLE `dim_population_regionale` ( `code_region` CHAR(2) NOT NULL, `region` VARCHAR(64) NOT NULL, `anne",
+      "statut": "OK"
+    },
+    {
+      "numero": 9,
+      "instruction": "CREATE TABLE `dictionnaire_donnees` ( `niveau` VARCHAR(32) NOT NULL, `mode` VARCHAR(32) NOT NULL, `variable` V",
+      "statut": "OK"
+    },
+    {
+      "numero": 10,
+      "instruction": "CREATE TABLE `indicateurs_annuels` ( `niveau` VARCHAR(32) NOT NULL, `mode` VARCHAR(32) NOT NULL, `indicateur` ",
+      "statut": "OK"
+    },
+    {
+      "numero": 11,
+      "instruction": "CREATE TABLE `reserves_methodologiques` ( `id_reserve` VARCHAR(16) NOT NULL, `theme` VARCHAR(32) NOT NULL, `de",
+      "statut": "OK"
+    },
+    {
+      "numero": 12,
+      "instruction": "CREATE TABLE `fait_energie_nationale` ( `id_heure` INT NOT NULL, `date_heure_utc` DATETIME(3) NOT NULL, `annee",
+      "statut": "OK"
+    },
+    {
+      "numero": 13,
+      "instruction": "CREATE TABLE `fait_energie_regionale` ( `code_region` CHAR(2) NOT NULL, `id_heure` INT NOT NULL, `date_heure_u",
+      "statut": "OK"
+    },
+    {
+      "numero": 14,
+      "instruction": "INSERT INTO `dim_mode` (`id_mode`, `mode`, `description`) VALUES (1, 'principal', 'Mode analytique principal')",
+      "statut": "OK"
+    },
+    {
+      "numero": 15,
+      "instruction": "CREATE VIEW `v_energie_nationale_principal` AS SELECT * FROM `fait_energie_nationale` WHERE `id_mode` = 1",
+      "statut": "OK"
+    },
+    {
+      "numero": 16,
+      "instruction": "CREATE VIEW `v_energie_nationale_strict` AS SELECT * FROM `fait_energie_nationale` WHERE `id_mode` = 2",
+      "statut": "OK"
+    },
+    {
+      "numero": 17,
+      "instruction": "CREATE VIEW `v_energie_regionale_principal` AS SELECT * FROM `fait_energie_regionale` WHERE `id_mode` = 1",
+      "statut": "OK"
+    },
+    {
+      "numero": 18,
+      "instruction": "CREATE VIEW `v_energie_regionale_strict` AS SELECT * FROM `fait_energie_regionale` WHERE `id_mode` = 2",
+      "statut": "OK"
+    }
+  ],
+  "controles": {
+    "tables": 10,
+    "colonnes": 193,
+    "cles_primaires": 10,
+    "cles_etrangeres": 8,
+    "vues": 4,
+    "index_totaux": 21,
+    "lignes_initiales": 2,
+    "effectifs_par_table": {
+      "dictionnaire_donnees": 0,
+      "dim_calendrier": 0,
+      "dim_mode": 2,
+      "dim_population_nationale": 0,
+      "dim_population_regionale": 0,
+      "dim_region": 0,
+      "fait_energie_nationale": 0,
+      "fait_energie_regionale": 0,
+      "indicateurs_annuels": 0,
+      "reserves_methodologiques": 0
+    },
+    "collation": "utf8mb4_0900_bin",
+    "moteurs": {
+      "dictionnaire_donnees": "InnoDB",
+      "dim_calendrier": "InnoDB",
+      "dim_mode": "InnoDB",
+      "dim_population_nationale": "InnoDB",
+      "dim_population_regionale": "InnoDB",
+      "dim_region": "InnoDB",
+      "fait_energie_nationale": "InnoDB",
+      "fait_energie_regionale": "InnoDB",
+      "indicateurs_annuels": "InnoDB",
+      "reserves_methodologiques": "InnoDB"
+    }
+  },
+  "statut": "DATA_WAREHOUSE_MYSQL_CREE_VALIDE",
+  "duree_secondes": 11.43
+}

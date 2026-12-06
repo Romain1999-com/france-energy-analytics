@@ -1,0 +1,38 @@
+﻿position,colonne,type_lecture
+1,Périmètre,string
+2,Nature,string
+3,Date,string
+4,Heure,string
+5,Date et Heure,string
+6,Consommation (MW),string
+7,Prévision J-1 (MW),string
+8,Prévision J (MW),string
+9,Fioul (MW),string
+10,Charbon (MW),string
+11,Gaz (MW),string
+12,Nucléaire (MW),string
+13,Eolien (MW),string
+14,Solaire (MW),string
+15,Hydraulique (MW),string
+16,Pompage (MW),string
+17,Bioénergies (MW),string
+18,Ech. physiques (MW),string
+19,Taux de CO2 (g/kWh),string
+20,Ech. comm. Angleterre (MW),string
+21,Ech. comm. Espagne (MW),string
+22,Ech. comm. Italie (MW),string
+23,Ech. comm. Suisse (MW),string
+24,Ech. comm. Allemagne-Belgique (MW),string
+25,Fioul - TAC (MW),string
+26,Fioul - Cogénération (MW),string
+27,Fioul - Autres (MW),string
+28,Gaz - TAC (MW),string
+29,Gaz - Cogénération (MW),string
+30,Gaz - CCG (MW),string
+31,Gaz - Autres (MW),string
+32,Hydraulique - Fil de l'eau + éclusée (MW),string
+33,Hydraulique - Lacs (MW),string
+34,Hydraulique - STEP turbinage (MW),string
+35,Bioénergies - Déchets (MW),string
+36,Bioénergies - Biomasse (MW),string
+37,Bioénergies - Biogaz (MW),string

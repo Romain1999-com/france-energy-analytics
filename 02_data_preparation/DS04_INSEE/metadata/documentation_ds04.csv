@@ -1,0 +1,18 @@
+﻿feuille;cellule;texte
+À savoir;A1;Estimation de population au 1er janvier, par région, sexe et grande classe d'âge
+À savoir;A2;Source : Insee - Estimations de population
+À savoir;A3;Données actualisées au  23 décembre 2025
+À savoir;A8;"De 1975 à 1989, les estimations de population sont disponibles uniquement pour la métropole. De 1990 à 2026 le champ couvre l'ensemble des départements de France.
+Mayotte, devenu un département d'outre-mer, est intégré au champ France à partir de l'année 2014."
+À savoir;A11;"Avertissement : Les estimations de population de Mayotte au 1er janvier sont réalisées selon la méthode habituelle : jusqu’en 2017, soit la dernière année où le 
+recensement de la population est disponible à Mayotte, les niveaux de population sont directement issus du recensement ; pour les années ultérieures, la population (provisoire) au 1er janvier de l’année N est obtenue en ajoutant à la population au 1er janvier de l’année N-1 le solde naturel de l’année N-1 (définitif jusqu’en 2024, estimé ensuite) et le solde migratoire de l’année N-1 (estimé à partir de 2017). Les estimations de population de Mayotte publiées ici ne tiennent ainsi pas compte du recensement réalisé dans ce département entre le 27 novembre 2025 et le 10 janvier 2026."
+2021;A1;Estimation de population au 1er janvier, par région, sexe et grande classe d'âge
+2021;A28;Source : Insee - Estimations de population (résultats définitifs arrêtés fin 2023)
+2022;A1;Estimation de population au 1er janvier, par région, sexe et grande classe d'âge
+2022;A28;Source : Insee - Estimations de population (résultats définitifs arrêtés fin 2024)
+2023;A1;Estimation de population au 1er janvier, par région, sexe et grande classe d'âge
+2023;A28;Source : Insee - Estimations de population (résultats définitifs arrêtés fin 2025)
+2024;A1;Estimation de population au 1er janvier, par région, sexe et grande classe d'âge
+2024;A28;Source : Insee - Estimations de population (résultats provisoires arrêtés fin 2025)
+2025;A1;Estimation de population au 1er janvier, par région, sexe et grande classe d'âge
+2025;A28;Source : Insee - Estimations de population (résultats provisoires arrêtés fin 2025)

@@ -1,0 +1,10 @@
+﻿modele;type;source;description;apprentissage;utilisation_meteo
+B01_Moyenne_historique;baseline_interne;;Moyenne de la cible 2021-2023;True;False
+B02_Persistance_H1;baseline_interne;consommation_lag_1h;Consommation observee H-1;False;False
+B03_Persistance_H24;baseline_interne;consommation_lag_24h;Consommation observee H-24;False;False
+B04_Persistance_H48;baseline_interne;consommation_lag_48h;Consommation observee H-48;False;False
+B05_Persistance_H168;baseline_interne;consommation_lag_168h;Consommation observee H-168;False;False
+B06_Moyenne_mobile_24h;baseline_interne;consommation_moyenne_24h;Moyenne des 24 heures precedentes;False;False
+B07_Moyenne_mobile_168h;baseline_interne;consommation_moyenne_168h;Moyenne des 168 heures precedentes;False;False
+R08_RTE_J1;reference_externe;energie_Prévision J-1 (MW);Prevision RTE J-1;False;False
+R09_RTE_J;reference_externe;energie_Prévision J (MW);Prevision RTE J;False;False

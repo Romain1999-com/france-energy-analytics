@@ -1,0 +1,10 @@
+﻿variable_ds02;expression_ds01;unite;statut_correspondance;egalite_numerique_verifiee;validation_semantique_effectuee
+Consommation (MW);Consommation (MW);MW;CORRESPONDANCE_NOMINALE;False;False
+Thermique (MW);Fioul (MW) + Charbon (MW) + Gaz (MW);MW;HYPOTHESE_A_VALIDER;False;False
+Nucléaire (MW);Nucléaire (MW);MW;CORRESPONDANCE_NOMINALE;False;False
+Eolien (MW);Eolien (MW);MW;CORRESPONDANCE_NOMINALE;False;False
+Solaire (MW);Solaire (MW);MW;CORRESPONDANCE_NOMINALE;False;False
+Hydraulique (MW);Hydraulique (MW);MW;CORRESPONDANCE_NOMINALE;False;False
+Pompage (MW);Pompage (MW);MW;CORRESPONDANCE_NOMINALE;False;False
+Bioénergies (MW);Bioénergies (MW);MW;CORRESPONDANCE_NOMINALE;False;False
+Ech. physiques (MW);Ech. physiques (MW);MW;CORRESPONDANCE_NOMINALE;False;False

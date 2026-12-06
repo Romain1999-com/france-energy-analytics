@@ -1,0 +1,27 @@
+{
+  "statut": "VALIDATION_METIER_MYSQL_REUSSIE",
+  "indicateurs_reference": 260,
+  "indicateurs_recalcules": 260,
+  "indicateurs_valides": 260,
+  "indicateurs_non_conformes": 0,
+  "controles_elementaires_indicateurs": 1560,
+  "comparaisons_modes": 130,
+  "indicateurs_annee_complete": 0,
+  "indicateurs_annee_incomplete": 260,
+  "ratios_kwh_habitant_null": 20,
+  "ecart_max_energie_mwh": 0.0,
+  "ecart_max_kwh_habitant": 0.0,
+  "tolerance_relative": 1e-10,
+  "tolerance_absolue_mwh": 1e-05,
+  "tolerance_absolue_kwh": 1e-06,
+  "distribution": {
+    "national_principal": 10,
+    "national_strict": 10,
+    "regional_principal": 120,
+    "regional_strict": 120
+  },
+  "modification_mysql": false,
+  "modification_mongodb": false,
+  "modification_sources": false,
+  "duree_secondes": 8.12
+}

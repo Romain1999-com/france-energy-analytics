@@ -1,0 +1,78 @@
+﻿mode;controle;statut;detail
+commun;Presence de la configuration des features;OK;
+commun;Presence du bilan Feature Engineering;OK;
+commun;Validation de l'etape precedente;OK;
+commun;Nombre de variables explicatives;OK;33
+commun;Absence de cible parmi les features;OK;
+commun;Exclusion des previsions RTE;OK;
+principal;Presence du dataset ML;OK;dataset_ml_national_principal.csv
+principal;Structure du dataset;OK;38 colonnes
+principal;Nombre total de lignes;OK;42811
+principal;Unicite des identifiants;OK;
+principal;Unicite des dates;OK;
+principal;Ordre chronologique;OK;
+principal;Coherence des annees locales;OK;
+principal;Absence de valeurs manquantes ML;OK;
+principal;Valeurs ML numeriques et finies;OK;
+principal;Effectif train;OK;25605
+principal;Periode train;OK;[2021, 2022, 2023]
+principal;Effectif validation;OK;8615
+principal;Periode validation;OK;[2024]
+principal;Effectif test;OK;8591
+principal;Periode test;OK;[2025]
+principal;Train anterieur a validation;OK;
+principal;Validation anterieure au test;OK;
+principal;Absence de chevauchement des identifiants;OK;
+principal;Conservation de toutes les observations;OK;
+principal;Reconstitution exacte du dataset initial;OK;
+strict;Presence du dataset ML;OK;dataset_ml_national_strict.csv
+strict;Structure du dataset;OK;38 colonnes
+strict;Nombre total de lignes;OK;42642
+strict;Unicite des identifiants;OK;
+strict;Unicite des dates;OK;
+strict;Ordre chronologique;OK;
+strict;Coherence des annees locales;OK;
+strict;Absence de valeurs manquantes ML;OK;
+strict;Valeurs ML numeriques et finies;OK;
+strict;Effectif train;OK;25605
+strict;Periode train;OK;[2021, 2022, 2023]
+strict;Effectif validation;OK;8615
+strict;Periode validation;OK;[2024]
+strict;Effectif test;OK;8422
+strict;Periode test;OK;[2025]
+strict;Train anterieur a validation;OK;
+strict;Validation anterieure au test;OK;
+strict;Absence de chevauchement des identifiants;OK;
+strict;Conservation de toutes les observations;OK;
+strict;Reconstitution exacte du dataset initial;OK;
+commun;Identifiants identiques - train;OK;
+commun;Dates identiques - train;OK;
+commun;Cibles identiques - train;OK;
+commun;Features identiques - train;OK;
+commun;Identifiants identiques - validation;OK;
+commun;Dates identiques - validation;OK;
+commun;Cibles identiques - validation;OK;
+commun;Features identiques - validation;OK;
+commun;Test strict inclus dans le test principal;OK;
+commun;Nombre supplementaire d'exclusions strictes;OK;169
+commun;Identite des dates sur le test commun;OK;
+commun;Identite des cibles sur le test commun;OK;
+commun;Identite des features sur le test commun;OK;
+export;Effectif et structure - train_commun;OK;25605
+export;Integrite des valeurs - train_commun;OK;
+export;Effectif et structure - validation_commune;OK;8615
+export;Integrite des valeurs - validation_commune;OK;
+export;Effectif et structure - test_principal;OK;8591
+export;Integrite des valeurs - test_principal;OK;
+export;Effectif et structure - test_strict;OK;8422
+export;Integrite des valeurs - test_strict;OK;
+matrices;Dimensions X/y - train;OK;"X=(25605, 33) ; y=(25605,)"
+matrices;Absence de cible et references RTE - train;OK;
+matrices;Dimensions X/y - validation;OK;"X=(8615, 33) ; y=(8615,)"
+matrices;Absence de cible et references RTE - validation;OK;
+matrices;Dimensions X/y - test_principal;OK;"X=(8591, 33) ; y=(8591,)"
+matrices;Absence de cible et references RTE - test_principal;OK;
+matrices;Dimensions X/y - test_strict;OK;"X=(8422, 33) ; y=(8422,)"
+matrices;Absence de cible et references RTE - test_strict;OK;
+principal;Empreinte source inchangee;OK;
+strict;Empreinte source inchangee;OK;

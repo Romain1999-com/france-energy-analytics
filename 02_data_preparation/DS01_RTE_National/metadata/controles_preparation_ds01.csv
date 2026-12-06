@@ -1,0 +1,259 @@
+﻿controle;statut
+Source brute disponible;OK
+SHA256 historique de DS01 conforme;OK
+Referentiel disponible : calendrier;OK
+Referentiel disponible : bilan_commun;OK
+Referentiel disponible : politique;OK
+Referentiel disponible : bilan_ds01;OK
+Referentiel disponible : agregation;OK
+Referentiel disponible : previsions;OK
+Referentiel disponible : decisions;OK
+Referentiel disponible : manquants;OK
+Referentiel disponible : reserves;OK
+Referentiel disponible : bilan_temporel;OK
+Referentiel commun valide;OK
+Politique DS01 validee;OK
+Politique temporelle RTE validee;OK
+Huit regles DS01 disponibles;OK
+32 variables energetiques referencees;OK
+43824 heures uniques;OK
+175296 creneaux de 15 minutes;OK
+87648 creneaux de 30 minutes;OK
+514272 enregistrements bruts;OK
+37 colonnes sources;OK
+Colonnes d'identification disponibles;OK
+32 variables energetiques identifiees;OK
+175296 enregistrements sur la periode cible;OK
+Donnees cibles definitives;OK
+Tous les horodatages appartiennent a la grille;OK
+20 doublons excedentaires avant traitement;OK
+Conversion numerique : Consommation (MW);OK
+Conversion numerique : Prévision J-1 (MW);OK
+Conversion numerique : Prévision J (MW);OK
+Conversion numerique : Fioul (MW);OK
+Conversion numerique : Charbon (MW);OK
+Conversion numerique : Gaz (MW);OK
+Conversion numerique : Nucléaire (MW);OK
+Conversion numerique : Eolien (MW);OK
+Conversion numerique : Solaire (MW);OK
+Conversion numerique : Hydraulique (MW);OK
+Conversion numerique : Pompage (MW);OK
+Conversion numerique : Bioénergies (MW);OK
+Conversion numerique : Ech. physiques (MW);OK
+Conversion numerique : Taux de CO2 (g/kWh);OK
+Conversion numerique : Ech. comm. Angleterre (MW);OK
+Conversion numerique : Ech. comm. Espagne (MW);OK
+Conversion numerique : Ech. comm. Italie (MW);OK
+Conversion numerique : Ech. comm. Suisse (MW);OK
+Conversion numerique : Ech. comm. Allemagne-Belgique (MW);OK
+Conversion numerique : Fioul - TAC (MW);OK
+Conversion numerique : Fioul - Cogénération (MW);OK
+Conversion numerique : Fioul - Autres (MW);OK
+Conversion numerique : Gaz - TAC (MW);OK
+Conversion numerique : Gaz - Cogénération (MW);OK
+Conversion numerique : Gaz - CCG (MW);OK
+Conversion numerique : Gaz - Autres (MW);OK
+Conversion numerique : Hydraulique - Fil de l'eau + éclusée (MW);OK
+Conversion numerique : Hydraulique - Lacs (MW);OK
+Conversion numerique : Hydraulique - STEP turbinage (MW);OK
+Conversion numerique : Bioénergies - Déchets (MW);OK
+Conversion numerique : Bioénergies - Biomasse (MW);OK
+Conversion numerique : Bioénergies - Biogaz (MW);OK
+40 decisions individuelles DS01;OK
+Identifiants des decisions uniques;OK
+20 lignes a conserver;OK
+20 lignes a ecarter analytiquement;OK
+Decisions sans chevauchement;OK
+Toutes les decisions correspondent a la source;OK
+Horodatages des decisions conformes;OK
+175276 enregistrements conserves;OK
+Aucun doublon temporel restant;OK
+Toutes les lignes retenues sont presentes;OK
+Aucune incoherence locale restante;OK
+186 previsions referencees;OK
+186 identifiants de previsions uniques;OK
+186 previsions presentes apres traitement temporel;OK
+Les previsions referencees valent toutes zero;OK
+186 previsions converties en valeurs manquantes;OK
+95 reserves individuelles DS01;OK
+Colonnes du registre des reserves disponibles;OK
+Reserves individuelles sans doublon;OK
+Variables sous reserve identifiees;OK
+Reserves associees aux lignes conservees;OK
+95 indicateurs de reserve appliques;OK
+20 creneaux manquants identifies;OK
+Concordance avec le registre historique;OK
+Grille principale de 175296 lignes;OK
+Grille stricte de 175296 lignes;OK
+Aucune mesure inventee sur les creneaux absents;OK
+Cinq heures entierement absentes;OK
+43819 heures avec presence source;OK
+Deux variables a 15 minutes;OK
+Cinq variables a frequence mixte;OK
+25 variables a 30 minutes;OK
+Absence structurelle des mesures a 15 et 45 minutes;OK
+Couverture stricte <= principale : Consommation (MW);OK
+Agregation sans imputation : Consommation (MW);OK
+Agregation stricte sans imputation : Consommation (MW);OK
+Valeurs communes inchangees : Consommation (MW);OK
+Couverture stricte <= principale : Prévision J-1 (MW);OK
+Agregation sans imputation : Prévision J-1 (MW);OK
+Agregation stricte sans imputation : Prévision J-1 (MW);OK
+Valeurs communes inchangees : Prévision J-1 (MW);OK
+Couverture stricte <= principale : Prévision J (MW);OK
+Agregation sans imputation : Prévision J (MW);OK
+Agregation stricte sans imputation : Prévision J (MW);OK
+Valeurs communes inchangees : Prévision J (MW);OK
+Couverture stricte <= principale : Fioul (MW);OK
+Agregation sans imputation : Fioul (MW);OK
+Agregation stricte sans imputation : Fioul (MW);OK
+Valeurs communes inchangees : Fioul (MW);OK
+Couverture stricte <= principale : Charbon (MW);OK
+Agregation sans imputation : Charbon (MW);OK
+Agregation stricte sans imputation : Charbon (MW);OK
+Valeurs communes inchangees : Charbon (MW);OK
+Couverture stricte <= principale : Gaz (MW);OK
+Agregation sans imputation : Gaz (MW);OK
+Agregation stricte sans imputation : Gaz (MW);OK
+Valeurs communes inchangees : Gaz (MW);OK
+Couverture stricte <= principale : Nucléaire (MW);OK
+Agregation sans imputation : Nucléaire (MW);OK
+Agregation stricte sans imputation : Nucléaire (MW);OK
+Valeurs communes inchangees : Nucléaire (MW);OK
+Couverture stricte <= principale : Eolien (MW);OK
+Agregation sans imputation : Eolien (MW);OK
+Agregation stricte sans imputation : Eolien (MW);OK
+Valeurs communes inchangees : Eolien (MW);OK
+Couverture stricte <= principale : Solaire (MW);OK
+Agregation sans imputation : Solaire (MW);OK
+Agregation stricte sans imputation : Solaire (MW);OK
+Valeurs communes inchangees : Solaire (MW);OK
+Couverture stricte <= principale : Hydraulique (MW);OK
+Agregation sans imputation : Hydraulique (MW);OK
+Agregation stricte sans imputation : Hydraulique (MW);OK
+Valeurs communes inchangees : Hydraulique (MW);OK
+Couverture stricte <= principale : Pompage (MW);OK
+Agregation sans imputation : Pompage (MW);OK
+Agregation stricte sans imputation : Pompage (MW);OK
+Valeurs communes inchangees : Pompage (MW);OK
+Couverture stricte <= principale : Bioénergies (MW);OK
+Agregation sans imputation : Bioénergies (MW);OK
+Agregation stricte sans imputation : Bioénergies (MW);OK
+Valeurs communes inchangees : Bioénergies (MW);OK
+Couverture stricte <= principale : Ech. physiques (MW);OK
+Agregation sans imputation : Ech. physiques (MW);OK
+Agregation stricte sans imputation : Ech. physiques (MW);OK
+Valeurs communes inchangees : Ech. physiques (MW);OK
+Couverture stricte <= principale : Taux de CO2 (g/kWh);OK
+Agregation sans imputation : Taux de CO2 (g/kWh);OK
+Agregation stricte sans imputation : Taux de CO2 (g/kWh);OK
+Valeurs communes inchangees : Taux de CO2 (g/kWh);OK
+Couverture stricte <= principale : Ech. comm. Angleterre (MW);OK
+Agregation sans imputation : Ech. comm. Angleterre (MW);OK
+Agregation stricte sans imputation : Ech. comm. Angleterre (MW);OK
+Valeurs communes inchangees : Ech. comm. Angleterre (MW);OK
+Couverture stricte <= principale : Ech. comm. Espagne (MW);OK
+Agregation sans imputation : Ech. comm. Espagne (MW);OK
+Agregation stricte sans imputation : Ech. comm. Espagne (MW);OK
+Valeurs communes inchangees : Ech. comm. Espagne (MW);OK
+Couverture stricte <= principale : Ech. comm. Italie (MW);OK
+Agregation sans imputation : Ech. comm. Italie (MW);OK
+Agregation stricte sans imputation : Ech. comm. Italie (MW);OK
+Valeurs communes inchangees : Ech. comm. Italie (MW);OK
+Couverture stricte <= principale : Ech. comm. Suisse (MW);OK
+Agregation sans imputation : Ech. comm. Suisse (MW);OK
+Agregation stricte sans imputation : Ech. comm. Suisse (MW);OK
+Valeurs communes inchangees : Ech. comm. Suisse (MW);OK
+Couverture stricte <= principale : Ech. comm. Allemagne-Belgique (MW);OK
+Agregation sans imputation : Ech. comm. Allemagne-Belgique (MW);OK
+Agregation stricte sans imputation : Ech. comm. Allemagne-Belgique (MW);OK
+Valeurs communes inchangees : Ech. comm. Allemagne-Belgique (MW);OK
+Couverture stricte <= principale : Fioul - TAC (MW);OK
+Agregation sans imputation : Fioul - TAC (MW);OK
+Agregation stricte sans imputation : Fioul - TAC (MW);OK
+Valeurs communes inchangees : Fioul - TAC (MW);OK
+Couverture stricte <= principale : Fioul - Cogénération (MW);OK
+Agregation sans imputation : Fioul - Cogénération (MW);OK
+Agregation stricte sans imputation : Fioul - Cogénération (MW);OK
+Valeurs communes inchangees : Fioul - Cogénération (MW);OK
+Couverture stricte <= principale : Fioul - Autres (MW);OK
+Agregation sans imputation : Fioul - Autres (MW);OK
+Agregation stricte sans imputation : Fioul - Autres (MW);OK
+Valeurs communes inchangees : Fioul - Autres (MW);OK
+Couverture stricte <= principale : Gaz - TAC (MW);OK
+Agregation sans imputation : Gaz - TAC (MW);OK
+Agregation stricte sans imputation : Gaz - TAC (MW);OK
+Valeurs communes inchangees : Gaz - TAC (MW);OK
+Couverture stricte <= principale : Gaz - Cogénération (MW);OK
+Agregation sans imputation : Gaz - Cogénération (MW);OK
+Agregation stricte sans imputation : Gaz - Cogénération (MW);OK
+Valeurs communes inchangees : Gaz - Cogénération (MW);OK
+Couverture stricte <= principale : Gaz - CCG (MW);OK
+Agregation sans imputation : Gaz - CCG (MW);OK
+Agregation stricte sans imputation : Gaz - CCG (MW);OK
+Valeurs communes inchangees : Gaz - CCG (MW);OK
+Couverture stricte <= principale : Gaz - Autres (MW);OK
+Agregation sans imputation : Gaz - Autres (MW);OK
+Agregation stricte sans imputation : Gaz - Autres (MW);OK
+Valeurs communes inchangees : Gaz - Autres (MW);OK
+Couverture stricte <= principale : Hydraulique - Fil de l'eau + éclusée (MW);OK
+Agregation sans imputation : Hydraulique - Fil de l'eau + éclusée (MW);OK
+Agregation stricte sans imputation : Hydraulique - Fil de l'eau + éclusée (MW);OK
+Valeurs communes inchangees : Hydraulique - Fil de l'eau + éclusée (MW);OK
+Couverture stricte <= principale : Hydraulique - Lacs (MW);OK
+Agregation sans imputation : Hydraulique - Lacs (MW);OK
+Agregation stricte sans imputation : Hydraulique - Lacs (MW);OK
+Valeurs communes inchangees : Hydraulique - Lacs (MW);OK
+Couverture stricte <= principale : Hydraulique - STEP turbinage (MW);OK
+Agregation sans imputation : Hydraulique - STEP turbinage (MW);OK
+Agregation stricte sans imputation : Hydraulique - STEP turbinage (MW);OK
+Valeurs communes inchangees : Hydraulique - STEP turbinage (MW);OK
+Couverture stricte <= principale : Bioénergies - Déchets (MW);OK
+Agregation sans imputation : Bioénergies - Déchets (MW);OK
+Agregation stricte sans imputation : Bioénergies - Déchets (MW);OK
+Valeurs communes inchangees : Bioénergies - Déchets (MW);OK
+Couverture stricte <= principale : Bioénergies - Biomasse (MW);OK
+Agregation sans imputation : Bioénergies - Biomasse (MW);OK
+Agregation stricte sans imputation : Bioénergies - Biomasse (MW);OK
+Valeurs communes inchangees : Bioénergies - Biomasse (MW);OK
+Couverture stricte <= principale : Bioénergies - Biogaz (MW);OK
+Agregation sans imputation : Bioénergies - Biogaz (MW);OK
+Agregation stricte sans imputation : Bioénergies - Biogaz (MW);OK
+Valeurs communes inchangees : Bioénergies - Biogaz (MW);OK
+43824 lignes horaires : principale;OK
+Cle horaire unique : principale;OK
+Correspondance calendrier : principale;OK
+43824 lignes horaires : stricte;OK
+Cle horaire unique : stricte;OK
+Correspondance calendrier : stricte;OK
+43824 lignes horaires : qualite;OK
+Cle horaire unique : qualite;OK
+Correspondance calendrier : qualite;OK
+Dix syntheses annuelles;OK
+Entree intacte : eco2mix-national-cons-def.csv;OK
+Entree intacte : dim_calendrier_horaire.csv;OK
+Entree intacte : bilan_referentiels_communs.csv;OK
+Entree intacte : politique_qualite_ds01_v1.csv;OK
+Entree intacte : bilan_cloture_audit_ds01.csv;OK
+Entree intacte : referentiel_agregation_horaire_ds01.csv;OK
+Entree intacte : registre_traitement_previsions_nulles_ds01.csv;OK
+Entree intacte : registre_decisions_temporelles_rte_valide.csv;OK
+Entree intacte : registre_creneaux_manquants_rte_valide.csv;OK
+Entree intacte : registre_reserves_variables_rte.csv;OK
+Entree intacte : bilan_cloture_temporelle_rte.csv;OK
+Absence de conflit : ds01_national_horaire_principal.csv;OK
+Absence de conflit : ds01_national_horaire_strict.csv;OK
+Absence de conflit : ds01_qualite_horaire.csv;OK
+Absence de conflit : referentiel_variables_preparees_ds01.csv;OK
+Absence de conflit : journal_agregation_horaire_ds01.csv;OK
+Absence de conflit : synthese_annuelle_preparee_ds01.csv;OK
+Absence de conflit : conventions_preparation_ds01.csv;OK
+Absence de conflit : integrite_preparation_ds01.csv;OK
+Export conforme : ds01_national_horaire_principal.csv;OK
+Export conforme : ds01_national_horaire_strict.csv;OK
+Export conforme : ds01_qualite_horaire.csv;OK
+Export conforme : referentiel_variables_preparees_ds01.csv;OK
+Export conforme : journal_agregation_horaire_ds01.csv;OK
+Export conforme : synthese_annuelle_preparee_ds01.csv;OK
+Export conforme : conventions_preparation_ds01.csv;OK
+Export conforme : integrite_preparation_ds01.csv;OK

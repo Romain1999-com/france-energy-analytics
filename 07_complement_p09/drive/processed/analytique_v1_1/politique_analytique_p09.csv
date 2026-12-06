@@ -1,0 +1,11 @@
+﻿id_regle;situation;decision;justification
+P09_A01;Production solaire manquante;EXCLURE_DE_LA_PAIRE;Aucune imputation
+P09_A02;Production solaire nulle;CONSERVER;Valeur observee valide
+P09_A03;Mesure meteorologique manquante;EXCLURE_DE_LA_PAIRE;Aucune imputation
+P09_A04;Mesure meteorologique Q9;ANALYSE_COMPLEMENTAIRE_AVEC_RESERVES;Validation definitive non garantie
+P09_A05;TCH solaire superieur a 100 %;CONSERVER_ET_TESTER_SENSIBILITE;Anomalie potentielle du taux
+P09_A06;TCO solaire superieur a 100 %;CONSERVER;Production pouvant depasser consommation
+P09_A07;Rayonnement global positif;ANALYSE_DE_SENSIBILITE;Ne constitue pas un jour astronomique
+P09_A08;Ecart national et somme regionale;DOCUMENTER_SANS_CORRECTION_AUTOMATIQUE;Perimetres et methodes a examiner
+P09_A09;Faible effectif ou variance nulle;LIMITER_INTERPRETATION_STATISTIQUE;Calcul possible ne signifie pas robustesse
+P09_A10;Evolution du parc solaire et saisonnalite;STRATIFIER_ET_TESTER_SENSIBILITE;Facteurs de confusion potentiels

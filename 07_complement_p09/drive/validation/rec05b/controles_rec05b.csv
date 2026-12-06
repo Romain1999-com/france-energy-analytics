@@ -1,0 +1,46 @@
+controle;statut
+SHA256 - p09_regional_horaire_long.parquet;OK
+Taille - p09_regional_horaire_long.parquet;OK
+SHA256 - p09_national_horaire_long.parquet;OK
+Taille - p09_national_horaire_long.parquet;OK
+SHA256 - p09_couverture_regionale.parquet;OK
+Taille - p09_couverture_regionale.parquet;OK
+SHA256 - p09_couverture_nationale.parquet;OK
+Taille - p09_couverture_nationale.parquet;OK
+SHA256 - p09_bilan_regions.parquet;OK
+Taille - p09_bilan_regions.parquet;OK
+SHA256 - p09_controles_rec05a.parquet;OK
+Taille - p09_controles_rec05a.parquet;OK
+Volume regional;OK
+Volume national;OK
+Douze regions;OK
+Annees regionales;OK
+Annees nationales;OK
+DS03 regional - volume;OK
+DS03 national - volume;OK
+Qualite regionale - volume;OK
+Qualite nationale - volume;OK
+REGIONAL GLO - Concordance historique;OK
+REGIONAL INS - Concordance historique;OK
+REGIONAL N - Six contributions exclues;OK
+REGIONAL N - Aucune contribution ajoutee;OK
+NATIONAL GLO - Concordance historique;OK
+NATIONAL INS - Concordance historique;OK
+NATIONAL N - Six contributions exclues;OK
+NATIONAL N - Aucune contribution ajoutee;OK
+Conservation - Toutes les cles nationales;OK
+Conservation horaire - contributions;OK
+Conservation horaire - contributions_q9;OK
+Conservation horaire - Sommes;OK
+REGIONAL - Calendrier annuel;OK
+NATIONAL - Calendrier annuel;OK
+Synthese annuelle regionale - 360 lignes;OK
+Synthese annuelle nationale - 30 lignes;OK
+Synthese geographique regionale - 72 lignes;OK
+Synthese geographique nationale - 6 lignes;OK
+GLO - Couverture annuelle regionale 100 %;OK
+INS - Couverture annuelle regionale 100 %;OK
+REGIONAL - Mesures absentes non imputees;OK
+REGIONAL - Couverture geographique coherente;OK
+NATIONAL - Mesures absentes non imputees;OK
+NATIONAL - Couverture geographique coherente;OK

@@ -1,0 +1,8 @@
+A chaque donnée est associé un code qualité (ex: T;QT) :
+9 : donnée filtrée (la donnée a passé les filtres/contrôles de premiers niveaux)
+0 : donnée protégée (la donnée a été validée définitivement par le climatologue)
+1 : donnée validée (la donnée a été validée par contrôle automatique ou par le climatologue)
+2 : donnée douteuse en cours de vérification (la donnée a été mise en doute par contrôle automatique)
+D'une façon générale, les valeurs fournies sont données avec une précision qui correspond globalement à la résolution de l'appareil de mesure de la valeur.
+Toutefois, il peut arriver, pour des raisons techniques de stokage ou d'extraction des valeurs, que cette règle ne soit pas respectée.
+Du fait d'arrondis, il peut ponctuellement arriver que des valeurs de base à un pas de temps inférieur (par exemple données minutes) ne soient pas exactement cohérentes avec leurs correspondants sur un pas de temps supérieur (par exemple données horaires).

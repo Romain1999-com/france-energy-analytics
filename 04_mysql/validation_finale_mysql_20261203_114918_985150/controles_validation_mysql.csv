@@ -1,0 +1,85 @@
+﻿controle;statut
+Correspondances MongoDB SQL : 297;OK
+Collections du mapping : 11;OK
+Colonnes du referentiel : 193;OK
+Cles etrangeres du referentiel : 8;OK
+Connexions MongoDB et MySQL;OK
+Tables SQL : 10;OK
+Colonnes SQL : 193;OK
+Cles primaires : 10;OK
+Cles etrangeres : 8;OK
+Index SQL : 21;OK
+Vues SQL : 4;OK
+dim_calendrier : 43,824;OK
+dim_region : 12;OK
+dim_mode : 2;OK
+dim_population_nationale : 5;OK
+dim_population_regionale : 60;OK
+dictionnaire_donnees : 222;OK
+indicateurs_annuels : 260;OK
+reserves_methodologiques : 8;OK
+fait_energie_nationale : 87,648;OK
+fait_energie_regionale : 1,051,776;OK
+v_energie_nationale_principal : 43,824;OK
+v_energie_nationale_strict : 43,824;OK
+v_energie_regionale_principal : 525,888;OK
+v_energie_regionale_strict : 525,888;OK
+Collections MongoDB : 11;OK
+MongoDB dim_calendrier : 43,824;OK
+MongoDB dim_region : 12;OK
+MongoDB dim_population_nationale : 5;OK
+MongoDB dim_population_regionale : 60;OK
+MongoDB dictionnaire_donnees : 222;OK
+MongoDB indicateurs_annuels : 260;OK
+MongoDB reserves_methodologiques : 8;OK
+MongoDB energie_nationale_principal : 43,824;OK
+MongoDB energie_nationale_strict : 43,824;OK
+MongoDB energie_regionale_principal : 525,888;OK
+MongoDB energie_regionale_strict : 525,888;OK
+energie_nationale_principal - effectif;OK
+energie_nationale_principal - NULL : 125,137;OK
+energie_nationale_strict - effectif;OK
+energie_nationale_strict - NULL : 125,190;OK
+energie_regionale_principal - effectif;OK
+energie_regionale_principal - NULL : 2,422,483;OK
+energie_regionale_strict - effectif;OK
+energie_regionale_strict - NULL : 2,422,777;OK
+dim_calendrier - effectif;OK
+dim_calendrier - NULL : 0;OK
+dim_region - effectif;OK
+dim_region - NULL : 0;OK
+dim_population_regionale - effectif;OK
+dim_population_regionale - NULL : 0;OK
+dim_population_nationale - effectif;OK
+dim_population_nationale - NULL : 1;OK
+dictionnaire_donnees - effectif;OK
+dictionnaire_donnees - NULL : 0;OK
+indicateurs_annuels - effectif;OK
+indicateurs_annuels - NULL : 40;OK
+reserves_methodologiques - effectif;OK
+reserves_methodologiques - NULL : 0;OK
+Documents compares : 1,183,815;OK
+NULL conserves : 5,095,628;OK
+fk_01 : 0 orphelin;OK
+fk_02 : 0 orphelin;OK
+fk_03 : 0 orphelin;OK
+fk_04 : 0 orphelin;OK
+fk_05 : 0 orphelin;OK
+fk_06 : 0 orphelin;OK
+fk_07 : 0 orphelin;OK
+fk_08 : 0 orphelin;OK
+Calendrier UTC continu;OK
+Effectifs annuels;OK
+Coherence temporelle fait_energie_nationale;OK
+Coherence temporelle fait_energie_regionale;OK
+Sommes regionales et nationales;OK
+Modes principal et strict;OK
+Identifiants techniques des indicateurs;OK
+Codes regionaux techniques;OK
+Unicite metier des indicateurs;OK
+NULL supplementaires strict : 347;OK
+260 indicateurs compares et controles;OK
+SHA256 intact : mapping_mongodb_mysql.csv;OK
+SHA256 intact : referentiel_sql_definitif.csv;OK
+SHA256 intact : referentiel_cles_etrangeres.csv;OK
+SHA256 intact : creation_data_warehouse.sql;OK

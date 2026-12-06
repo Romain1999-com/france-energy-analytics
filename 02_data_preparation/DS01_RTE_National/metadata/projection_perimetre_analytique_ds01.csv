@@ -1,0 +1,2 @@
+﻿periode,fuseau_jointure,convention_calendaire,debut_utc,fin_utc_exclusive,enregistrements_bruts,lignes_a_ecarter,creneaux_uniques_apres_selection,creneaux_vides_a_creer,creneaux_finaux_attendus,heures_attendues,heures_entierement_absentes,heures_avec_creneaux_presents,statut
+2021-2025,UTC,EUROPE_PARIS,2020-12-31 23:00:00+00:00,2025-12-31 23:00:00+00:00,175296,20,175276,20,175296,43824,5,43819,PROJECTION_AVANT_TRANSFORMATION

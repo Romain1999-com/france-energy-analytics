@@ -1,0 +1,2 @@
+﻿departement_pilote,nombre_fichiers,nombre_variables,nombre_enregistrements,nombre_emplacements,nombre_regles,regles_testees_synthetiquement,regles_observees,regles_non_observees,controles_valides,nombre_controles,statut_validation,validation_nationale,modification_sources,suppression_enregistrements,imputation
+91,2,15,374048,5610720,8,8,5,3,20,20,VALIDEE_SUR_PERIMETRE_PILOTE,False,False,False,False

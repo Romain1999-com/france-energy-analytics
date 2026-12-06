@@ -1,0 +1,9 @@
+﻿parametre,valeur,nature
+fenetre_temporelle_heures,48,CHOIX_PROJET
+codes_qualite_reference,0|1,POLITIQUE_QUALITE_PROJET
+minimum_references,5,CHOIX_PROJET
+seuil_persistance_heures,6,SEUIL_EXPLORATOIRE
+seuil_score_robuste,3.5,SEUIL_STATISTIQUE_EXPLORATOIRE
+quantile_variations,0.95,SEUIL_STATISTIQUE_EXPLORATOIRE
+tolerance_temperature,0.1,TOLERANCE_PROJET
+tolerance_vent,0.1,TOLERANCE_PROJET

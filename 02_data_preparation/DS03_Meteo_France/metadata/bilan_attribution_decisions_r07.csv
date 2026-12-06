@@ -1,0 +1,2 @@
+﻿etape,version_politique,nombre_occurrences,nombre_decisions_conditionnelles,nombre_exclusions_analytiques,nombre_occurrences_conservees,nombre_suppressions,nombre_imputations,nombre_codes_qualite_modifies,nombre_controles,nombre_controles_valides,nombre_fichiers_entree_verifies,modification_sources,integration_politique_nationale,validation_finale_effectuee,statut
+7.8.4.3.3.2,R07_V1.0,49,11,38,49,0,0,0,32,32,11,False,False,False,DECISIONS_R07_ATTRIBUEES

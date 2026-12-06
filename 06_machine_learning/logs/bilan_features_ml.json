@@ -1,0 +1,18 @@
+{
+    "statut": "FEATURE_ENGINEERING_NATIONAL_VALIDE",
+    "date_execution": "2026-12-06T09:02:58.519092",
+    "nombre_modes": 2,
+    "nombre_features": 33,
+    "nombre_controles": 56,
+    "controles_valides": 56,
+    "controles_echoues": 0,
+    "lignes_principal": 42811,
+    "lignes_strict": 42642,
+    "observations_communes": 42642,
+    "modification_sources": false,
+    "duplication_integrale_tables_sources": false,
+    "creation_datasets_specialises_ml": true,
+    "imputation_valeurs_manquantes": false,
+    "entrainement_modele": false,
+    "duree_secondes": 10.74
+}

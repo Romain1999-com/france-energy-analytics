@@ -1,0 +1,56 @@
+﻿controle;statut
+Referentiel disponible : population;OK
+Referentiel disponible : synthese;OK
+Referentiel disponible : statuts;OK
+Referentiel disponible : politique;OK
+Referentiel disponible : bilan_ds04;OK
+Referentiel disponible : regions;OK
+Referentiel disponible : calendrier;OK
+Referentiel disponible : bilan_commun;OK
+Audit DS04 definitivement valide;OK
+Referentiel commun valide;OK
+8 regles de qualite DS04;OK
+Colonnes demographiques disponibles;OK
+Populations entieres;OK
+60 couples region-annee;OK
+12 regions distinctes;OK
+5 annees distinctes;OK
+Unicite des couples region-annee;OK
+12 regions pour chaque annee;OK
+5 annees pour chaque region;OK
+Toutes les populations sont positives;OK
+Population de reference au 1er janvier;OK
+12 codes region communs;OK
+Correspondance exacte des codes region;OK
+Correspondance des annees du calendrier;OK
+43824 heures dans le calendrier commun;OK
+Tous les libelles region harmonises;OK
+36 estimations definitives;OK
+24 estimations provisoires;OK
+Aucun statut ambigu;OK
+2021-2023 definitives;OK
+2024-2025 provisoires;OK
+60 identifiants region-annee uniques;OK
+5 lignes nationales;OK
+12 regions dans chaque total annuel;OK
+Statut homogene pour chaque annee;OK
+5 totaux historiques uniques;OK
+5 totaux nationaux identiques aux references;OK
+Population 2021 : 65157616;OK
+Population 2022 : 65494979;OK
+Population 2023 : 65810329;OK
+Population 2024 : 66021018;OK
+Population 2025 : 66216294;OK
+Referentiel intact : population;OK
+Referentiel intact : synthese;OK
+Referentiel intact : statuts;OK
+Referentiel intact : politique;OK
+Referentiel intact : bilan_ds04;OK
+Referentiel intact : regions;OK
+Referentiel intact : calendrier;OK
+Referentiel intact : bilan_commun;OK
+Export verifie : ds04_population_regionale.csv;OK
+Export verifie : ds04_population_nationale.csv;OK
+Export verifie : comparaison_population_preparee_ds04.csv;OK
+Export verifie : conventions_preparation_ds04.csv;OK
+Export verifie : integrite_preparation_ds04.csv;OK

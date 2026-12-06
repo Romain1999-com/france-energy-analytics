@@ -1,0 +1,16 @@
+﻿variable;definition_officielle;ligne_source;classification_finale;justification
+T;température sous abri instantanée (en °C et 1/10);25;PRIORITAIRE;Variable explicative de la consommation electrique
+TN;température minimale sous abri dans l’heure (en °C et 1/10);27;PRIORITAIRE;Analyse des besoins de chauffage
+TX;température maximale sous abri dans l’heure (en °C et 1/10);29;PRIORITAIRE;Analyse des besoins de climatisation
+RR1;quantité de précipitation tombée en 1 heure (en mm et 1/10);7;PRIORITAIRE;Contexte hydrometeorologique
+FF;force du vent moyenné sur 10 mn, mesurée à 10 m (en m/s et 1/10);9;PRIORITAIRE;Analyse de la production eolienne
+DD;direction de FF (en rose de 360);10;PRIORITAIRE;Caracterisation de la direction du vent
+GLO;rayonnement global horaire en heure UTC (en J/cm2);150;PRIORITAIRE;Analyse de la production photovoltaique
+INS;insolation horaire en heure UTC (en mn);161;PRIORITAIRE;Caracterisation de la duree d'insolation
+U;humidité relative (en %);40;COMPLEMENTAIRE;Enrichissement des analyses meteorologiques
+TD;température du point de rosée (en °C et 1/10);26;COMPLEMENTAIRE;Caracterisation de l'humidite atmospherique
+FXI;force maximale du vent instantané dans l’heure, mesurée à 10 m (en m/s et 1/10);14;COMPLEMENTAIRE;Analyse des rafales de vent
+FXY;valeur maximale de FF dans l’heure (en m/s et 1/10);11;COMPLEMENTAIRE;Caracterisation des vents forts
+PSTAT;pression station (en hPa et 1/10);49;COMPLEMENTAIRE;Contexte de pression atmospherique locale
+PMER;pression mer, seulement pour les postes dont l’altitude est inférieure ou égale à 750 m (en hPa et 1/10);48;COMPLEMENTAIRE;Contexte de pression atmospherique
+N;nébulosité totale (en octa), 9=ciel invisible par brouillard et/ou autre phénomène météorologique;52;COMPLEMENTAIRE;Caracterisation de la couverture nuageuse

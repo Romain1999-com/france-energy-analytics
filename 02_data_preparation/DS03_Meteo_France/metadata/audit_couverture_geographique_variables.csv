@@ -1,0 +1,22 @@
+﻿variable;departements_total;departements_avec_mesures;departements_sans_mesure;couverture_geographique_pct;departements_completude_90_pct;departements_completude_50_pct;departements_completude_10_pct;completude_moyenne_pct;completude_mediane_pct;completude_min_pct;completude_max_pct;departements_absents;valeurs_presentes;taux_completude_pct;taux_exploitable_pct;mesures_douteuses;definition_officielle;classification_provisoire
+T;95;95;0;100.0;93;95;95;98.7747;99.5656;81.6843;99.9983;;105243898;98.5314;98.5314;2;température sous abri instantanée (en °C et 1/10);PRIORITAIRE
+TX;95;95;0;100.0;84;95;95;95.7073;98.795;69.7975;99.9884;;101323567;94.8611;94.8611;0;température maximale sous abri dans l’heure (en °C et 1/10);PRIORITAIRE
+TN;95;95;0;100.0;84;95;95;95.698;98.7949;69.7994;99.9884;;101317385;94.8553;94.8553;0;température minimale sous abri dans l’heure (en °C et 1/10);PRIORITAIRE
+RR1;95;95;0;100.0;86;95;95;96.1184;98.5986;64.3469;99.7794;;101140743;94.69;94.69;0;quantité de précipitation tombée en 1 heure (en mm et 1/10);PRIORITAIRE
+U;95;92;3;96.8421;0;31;92;42.4003;41.5988;0.0;83.2693;92, 93, 94;45623355;42.7135;42.7135;1;humidité relative (en %);COMPLEMENTAIRE
+TD;95;92;3;96.8421;0;31;92;42.3746;41.585;0.0;83.2652;92, 93, 94;45593494;42.6855;42.6855;3;température du point de rosée (en °C et 1/10);COMPLEMENTAIRE
+FF;95;92;3;96.8421;0;28;92;41.0033;39.0435;0.0;79.5654;92, 93, 94;44319407;41.4927;41.4927;25;force du vent moyenné sur 10 mn, mesurée à 10 m (en m/s et 1/10);PRIORITAIRE
+FXI;95;92;3;96.8421;0;28;92;40.9359;39.0493;0.0;79.5662;92, 93, 94;44204963;41.3856;41.3856;13;force maximale du vent instantané dans l’heure, mesurée à 10 m (en m/s et 1/10);COMPLEMENTAIRE
+DD;95;92;3;96.8421;0;26;92;40.8465;38.9675;0.0;79.3314;92, 93, 94;44149238;41.3334;41.3334;0;direction de FF (en rose de 360);PRIORITAIRE
+FXY;95;92;3;96.8421;0;26;92;39.8236;38.1689;0.0;79.2529;92, 93, 94;42426858;39.7209;39.7209;0;valeur maximale de FF dans l’heure (en m/s et 1/10);COMPLEMENTAIRE
+GLO;95;91;4;95.7895;0;0;54;11.9581;10.7955;0.0;34.8429;90, 92, 93, 94;11988382;11.2238;11.2238;0;rayonnement global horaire en heure UTC (en J/cm2);PRIORITAIRE
+PSTAT;95;91;4;95.7895;0;0;44;10.8143;9.2558;0.0;49.9638;88, 92, 93, 94;10717959;10.0344;10.0344;0;pression station (en hPa et 1/10);COMPLEMENTAIRE
+INS;95;91;4;95.7895;0;0;44;10.1632;9.1086;0.0;33.4004;90, 92, 93, 94;10097106;9.4531;9.4531;0;insolation horaire en heure UTC (en mn);PRIORITAIRE
+GLO2;95;91;4;95.7895;0;0;44;10.1243;9.1043;0.0;33.3471;90, 92, 93, 94;10062511;9.4207;9.4207;0;rayonnement global horaire en heure TSV (en J/cm2);EXCLUSION_PROPOSEE
+INS2;95;91;4;95.7895;0;0;44;10.0989;9.0894;0.0;33.3311;90, 92, 93, 94;10035466;9.3954;9.3954;0;insolation horaire en heure TSV (en mn);EXCLUSION_PROPOSEE
+PMER;95;89;6;93.6842;0;0;42;10.5779;9.1754;0.0;49.9952;43, 48, 88, 92, 93, 94;10353438;9.6931;9.6931;5;pression mer, seulement pour les postes dont l’altitude est inférieure ou égale à 750 m (en hPa et 1/10);COMPLEMENTAIRE
+VV;95;89;6;93.6842;0;1;38;9.7027;7.9015;0.0;82.9745;25, 55, 88, 92, 93, 94;9024811;8.4492;8.4492;0;visibilité (en m);EXCLUSION_PROPOSEE
+DRR1;95;89;6;93.6842;0;1;33;8.8696;7.3639;0.0;66.1995;25, 55, 88, 92, 93, 94;8257480;7.7308;7.7308;0;durée des précipitations (en mn);EXCLUSION_PROPOSEE
+N;95;81;14;85.2632;0;0;5;4.598;3.3181;0.0;39.5282;01, 07, 23, 25, 32, 55, 75, 79, 81, 82, 88, 92, 93, 94;4335683;4.0592;4.0592;0;nébulosité totale (en octa), 9=ciel invisible par brouillard et/ou autre phénomène météorologique;COMPLEMENTAIRE
+DIR;95;7;88;7.3684;0;0;0;0.32;0.0;0.0;9.352;01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14, 15, 16, 17, 18, 19, 22, 23, 24, 25, 26, 27, 28, 30, 31, 32, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95;392773;0.3677;0.3677;0;rayonnement direct horaire en heure UTC (en J/cm2);EXCLUSION_PROPOSEE
+DIF;95;1;94;1.0526;0;0;0;0.0;0.0;0.0;0.0;01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95;1;0.0;0.0;0;rayonnement diffus horaire en heure UTC (en J/cm2);EXCLUSION_PROPOSEE

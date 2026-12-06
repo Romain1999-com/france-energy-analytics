@@ -1,0 +1,8 @@
+﻿fichier,departement,periode,variable,nombre_attendu,nombre_observe,ecart,statut
+HOR_departement_09_periode_2025-2026.csv.gz,09,2025-2026,PMER,5,5,0,OK
+HOR_departement_34_periode_2025-2026.csv.gz,34,2025-2026,T,2,2,0,OK
+HOR_departement_34_periode_2025-2026.csv.gz,34,2025-2026,TD,2,2,0,OK
+HOR_departement_64_periode_2025-2026.csv.gz,64,2025-2026,FF,25,25,0,OK
+HOR_departement_73_periode_2025-2026.csv.gz,73,2025-2026,FXI,13,13,0,OK
+HOR_departement_73_periode_2025-2026.csv.gz,73,2025-2026,TD,1,1,0,OK
+HOR_departement_73_periode_2025-2026.csv.gz,73,2025-2026,U,1,1,0,OK

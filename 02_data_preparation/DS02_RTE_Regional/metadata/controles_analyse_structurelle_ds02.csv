@@ -1,0 +1,31 @@
+﻿controle,statut
+Fichier DS02 accessible,OK
+Fichier DS02 non vide,OK
+Dossier metadata accessible,OK
+Bilan DS01 accessible,OK
+Audit DS01 valide,OK
+Colonnes d'identification disponibles,OK
+Noms de colonnes distincts,OK
+Variables complementaires disponibles,OK
+Lecture source non vide,OK
+Perimetre cible non vide,OK
+Comptage des blocs conforme,OK
+Comptage cible conforme,OK
+Dates sources valides,OK
+Codes regionaux bien formes,OK
+Horodatages cibles interpretables,OK
+Identifiants sources uniques,OK
+Effectif des identifiants conforme,OK
+Grille theorique de 87648 demi-heures,OK
+Effectifs regionaux reconciliables,OK
+Couverture temporelle reconciliable,OK
+Comptage presence et absence conforme,OK
+Comptage numerique conforme,OK
+Repartition des signes conforme,OK
+Effectifs annuels conformes,OK
+Effectifs des natures conformes,OK
+Profil structurel conforme,OK
+Taille source DS02 inchangee,OK
+Date de modification DS02 inchangee,OK
+Empreinte SHA256 DS02 inchangee,OK
+Bilan historique DS01 intact,OK

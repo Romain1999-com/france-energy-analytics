@@ -1,0 +1,9 @@
+﻿contrainte;table_enfant;colonnes_enfant;table_parent;colonnes_parent
+fk_01;dim_population_regionale;code_region;dim_region;code_region
+fk_02;fait_energie_nationale;id_heure;dim_calendrier;id_heure
+fk_03;fait_energie_nationale;id_mode;dim_mode;id_mode
+fk_04;fait_energie_nationale;annee;dim_population_nationale;annee
+fk_05;fait_energie_regionale;id_heure;dim_calendrier;id_heure
+fk_06;fait_energie_regionale;id_mode;dim_mode;id_mode
+fk_07;fait_energie_regionale;code_region;dim_region;code_region
+fk_08;fait_energie_regionale;code_region,annee;dim_population_regionale;code_region,annee

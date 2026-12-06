@@ -1,0 +1,9 @@
+﻿theme;reserve
+Effectif;"Douze regions seulement ; classification exploratoire."
+Temporalite;"Profils synthetiques 2021-2025 ; les evolutions annuelles peuvent etre masquees."
+Energie;MWh observes estimes sur les heures communes valides, sans extrapolation des heures absentes.
+Mix energetique;Les six parts de production totalisent 100 %. Elles sont structurellement dependantes et donnent un poids important au mix energetique.
+PCA;"Projection bidimensionnelle descriptive ; le clustering utilise huit variables."
+Robustesse;"Le mode strict est projete sur le modele principal ; il ne constitue pas un echantillon independant."
+Stabilite;La stabilite ARI mesure la sensibilite aux initialisations, pas la generalisation a de nouvelles regions.
+Population;Les consommations et productions par habitant incluent les activites economiques et ne representent pas les seuls usages residentiels.

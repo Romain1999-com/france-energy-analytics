@@ -1,0 +1,6 @@
+﻿annee;statut_estimation;date_reference;mention_provisoire_detectee;mention_definitive_detectee;source
+2021;NON_CONFIRME;2021-01-01;False;True;INSEE
+2022;NON_CONFIRME;2022-01-01;False;True;INSEE
+2023;NON_CONFIRME;2023-01-01;False;True;INSEE
+2024;NON_CONFIRME;2024-01-01;True;False;INSEE
+2025;NON_CONFIRME;2025-01-01;True;False;INSEE

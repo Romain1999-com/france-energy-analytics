@@ -1,0 +1,41 @@
+﻿mode;controle;statut;detail
+principal;Presence du fichier;OK;energie_meteo_population_national_principal.csv
+principal;Nombre de lignes;OK;43824
+principal;Nombre de colonnes;OK;59
+principal;Unicite des noms de colonnes;OK;
+principal;Presence des colonnes obligatoires;OK;[]
+principal;Presence de la variable cible;OK;energie_Consommation (MW)
+strict;Presence du fichier;OK;energie_meteo_population_national_strict.csv
+strict;Nombre de lignes;OK;43824
+strict;Nombre de colonnes;OK;59
+strict;Unicite des noms de colonnes;OK;
+strict;Presence des colonnes obligatoires;OK;[]
+strict;Presence de la variable cible;OK;energie_Consommation (MW)
+principal;Absence de dates manquantes;OK;
+principal;Unicite des identifiants horaires;OK;
+principal;Unicite des dates horaires;OK;
+principal;Ordre chronologique;OK;
+principal;Conformite du calendrier horaire;OK;43824 heures attendues
+principal;Periode analytique;OK;[2021, 2022, 2023, 2024, 2025]
+principal;Coherence des annees locales;OK;
+strict;Absence de dates manquantes;OK;
+strict;Unicite des identifiants horaires;OK;
+strict;Unicite des dates horaires;OK;
+strict;Ordre chronologique;OK;
+strict;Conformite du calendrier horaire;OK;43824 heures attendues
+strict;Periode analytique;OK;[2021, 2022, 2023, 2024, 2025]
+strict;Coherence des annees locales;OK;
+commun;Structures identiques;OK;
+commun;Alignement de id_heure;OK;
+commun;Alignement de date_heure_utc;OK;
+commun;Alignement de annee;OK;
+principal;Type numerique de la cible;OK;float64
+principal;Presence de valeurs cibles;OK;43819
+principal;Absence de valeurs infinies dans la cible;OK;
+principal;Positivite de la consommation;OK;
+strict;Type numerique de la cible;OK;float64
+strict;Presence de valeurs cibles;OK;43818
+strict;Absence de valeurs infinies dans la cible;OK;
+strict;Positivite de la consommation;OK;
+commun;Absence de valeurs reintroduites en strict;OK;
+commun;Absence de modification des valeurs communes;OK;

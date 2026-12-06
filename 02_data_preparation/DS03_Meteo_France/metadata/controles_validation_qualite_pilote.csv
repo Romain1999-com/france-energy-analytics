@@ -1,0 +1,21 @@
+﻿controle,statut
+Nombre de fichiers pilotes,OK
+Nombre de variables,OK
+Nombre de regles operationnelles,OK
+Nombre total d'enregistrements,OK
+Nombre total d'emplacements,OK
+Concordance des enregistrements par fichier,OK
+Concordance des emplacements par fichier,OK
+Concordance des resultats detailles,OK
+Concordance des resultats par variable,OK
+Nombre de controles experimentaux,OK
+Validation des controles experimentaux,OK
+Concordance globale avec l'audit initial,OK
+Coherence des effectifs par code officiel,OK
+Concordance des mesures absentes avec code,OK
+Nombre de tests synthetiques,OK
+Validation des tests synthetiques,OK
+Couverture synthetique des huit regles,OK
+Absence d'effectifs negatifs,OK
+Concordance de la synthese analytique,OK
+Concordance des taux analytiques,OK

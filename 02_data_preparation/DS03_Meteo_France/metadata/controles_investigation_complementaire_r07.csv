@@ -1,0 +1,26 @@
+﻿controle,statut
+Analyse precedente validee,OK
+Nombre occurrences sources,OK
+Nombre lignes contexte,OK
+Nombre occurrences centrales,OK
+Investigations thermodynamiques,OK
+Investigations pressions,OK
+Occurrences vent,OK
+Nombre episodes vent,OK
+Durees episodes attendues,OK
+Nombre occurrences episodes,OK
+Valeurs vent nulles,OK
+Correspondances episodes uniques,OK
+Correspondances episodes exhaustives,OK
+Contexte episodes sans doublon,OK
+Nombre syntheses vent,OK
+Investigations exhaustives,OK
+Investigations sans chevauchement,OK
+Nombre syntheses individuelles,OK
+Unicite syntheses individuelles,OK
+Aucune occurrence non classee,OK
+Valeurs originales conservees,OK
+Codes qualite conserves,OK
+Aucun diagnostic capteur anticipe,OK
+Aucune decision finale anticipee,OK
+Entrees inalterees SHA256,OK

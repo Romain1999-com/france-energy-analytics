@@ -1,0 +1,5 @@
+﻿code_qualite,libelle,definition,niveau_validation,code_officiel,source,reference_documentaire,decision_traitement
+0,DONNEE_PROTEGEE,Validation definitive par le climatologue,VALIDATION_DEFINITIVE,True,Meteo-France,https://confluence-meteofrance.atlassian.net/wiki/spaces/OpenDataMeteoFrance/pages/669188141,A_DEFINIR
+1,DONNEE_VALIDEE,Validation automatique ou par le climatologue,VALIDATION_EFFECTUEE,True,Meteo-France,https://confluence-meteofrance.atlassian.net/wiki/spaces/OpenDataMeteoFrance/pages/669188141,A_DEFINIR
+2,DONNEE_DOUTEUSE,"Donnee mise en doute automatiquement, en cours de verification",VERIFICATION_EN_COURS,True,Meteo-France,https://confluence-meteofrance.atlassian.net/wiki/spaces/OpenDataMeteoFrance/pages/669188141,A_DEFINIR
+9,DONNEE_FILTREE,Donnee ayant passe les premiers niveaux de filtrage et de controle,CONTROLES_PRELIMINAIRES,True,Meteo-France,https://confluence-meteofrance.atlassian.net/wiki/spaces/OpenDataMeteoFrance/pages/669188141,A_DEFINIR

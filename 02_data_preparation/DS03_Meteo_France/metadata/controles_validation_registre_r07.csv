@@ -1,0 +1,67 @@
+﻿controle,statut
+Presence des dix fichiers principaux,OK
+Conformite des effectifs des fichiers,OK
+Statut de l'attribution precedente,OK
+Validation des 32 controles precedents,OK
+Concordance du bilan precedent,OK
+Nombre de decisions individuelles,OK
+Unicite des identifiants,OK
+Concordance des identifiants originaux,OK
+Conservation des 49 occurrences,OK
+Conservation du champ fichier,OK
+Conservation du champ departement,OK
+Conservation du champ periode,OK
+Conservation du champ numero_enregistrement_source,OK
+Conservation du champ NUM_POSTE,OK
+Conservation du champ NOM_USUEL,OK
+Conservation du champ date_heure,OK
+Conservation du champ variable,OK
+Conservation du champ unite,OK
+Conservation du champ valeur_originale,OK
+Conservation du champ code_qualite_original,OK
+Conservation du champ id_regle_original,OK
+Concordance globale des occurrences,OK
+Conservation du code qualite 2,OK
+Conservation de la regle R07,OK
+Nombre de variables,OK
+Nombre de stations,OK
+Nombre de departements,OK
+Concordance des effectifs par variable,OK
+Conformite du referentiel des decisions,OK
+Reproductibilite des 49 decisions,OK
+Concordance des effectifs par decision,OK
+Conformite des criteres de pression,OK
+Conformite des criteres thermodynamiques,OK
+Conformite des criteres de persistance du vent,OK
+Nombre d'episodes de vent,OK
+Effectifs des episodes de vent,OK
+Nombre d'utilisations conditionnelles,OK
+Nombre d'exclusions analytiques principales,OK
+Conservation de l'effectif total,OK
+Concordance de la synthese des decisions,OK
+Concordance des pourcentages de synthese,OK
+Somme des pourcentages,OK
+Concordance de la synthese par variable,OK
+Concordance de la synthese par station,OK
+Conformite individuelle des autorisations,OK
+Concordance de la synthese des autorisations,OK
+Aucune autorisation en analyse principale stricte,OK
+Onze autorisations en analyse complementaire,OK
+Autorisations complementaires limitees aux decisions 01 et 02,OK
+Conservation des 49 occurrences pour audit,OK
+Conservation des sources declaree,OK
+Absence de suppression physique,OK
+Absence d'imputation,OK
+Absence de modification des codes qualite,OK
+Absence de certification meteorologique,OK
+Justifications individuelles renseignees,OK
+Restrictions individuelles renseignees,OK
+Niveaux de reserve renseignes,OK
+Version de politique R07_V1.0,OK
+Decisions en attente de validation,OK
+Absence de modification des sources declaree,OK
+Integration nationale non encore effectuee,OK
+Validation finale non encore effectuee,OK
+Presence des onze empreintes historiques,OK
+Concordance SHA256 historique,OK
+Integrite des fichiers pendant la validation,OK

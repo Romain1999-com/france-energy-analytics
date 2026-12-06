@@ -1,0 +1,189 @@
+﻿perimetre;colonne;type_pandas;description;unite;source;mode;valeurs_presentes;valeurs_manquantes;reserve
+NATIONAL;id_heure;int64;Identifiant horaire commun;;REFERENTIEL_COMMUN;;43824;0;
+NATIONAL;date_heure_utc;datetime64[ns, UTC];Horodatage UTC;;REFERENTIEL_COMMUN;;43824;0;
+NATIONAL;date_heure_paris;object;Horodatage Europe/Paris;;REFERENTIEL_COMMUN;;43824;0;
+NATIONAL;date_locale;object;Date civile locale;;REFERENTIEL_COMMUN;;43824;0;
+NATIONAL;annee;int64;Annee civile locale;;REFERENTIEL_COMMUN;;43824;0;
+NATIONAL;trimestre;int64;Trimestre civil;;REFERENTIEL_COMMUN;;43824;0;
+NATIONAL;mois;int64;Mois civil;;REFERENTIEL_COMMUN;;43824;0;
+NATIONAL;jour;int64;Jour du mois;;REFERENTIEL_COMMUN;;43824;0;
+NATIONAL;heure_locale;int64;Heure locale;;REFERENTIEL_COMMUN;;43824;0;
+NATIONAL;jour_semaine;int64;Jour de la semaine;;REFERENTIEL_COMMUN;;43824;0;
+NATIONAL;semaine_iso;int64;Numero de semaine ISO;;REFERENTIEL_COMMUN;;43824;0;
+NATIONAL;annee_iso;int64;Annee ISO;;REFERENTIEL_COMMUN;;43824;0;
+NATIONAL;decalage_utc_minutes;int64;Decalage UTC en minutes;;REFERENTIEL_COMMUN;;43824;0;
+NATIONAL;heure_ete;bool;Indicateur heure ete;;REFERENTIEL_COMMUN;;43824;0;
+NATIONAL;weekend;bool;Indicateur weekend;;REFERENTIEL_COMMUN;;43824;0;
+NATIONAL;saison;object;Saison;;REFERENTIEL_COMMUN;;43824;0;
+NATIONAL;energie_solaire_mw;float64;Production solaire observee;MW;RTE;COMMUN_PRINCIPAL_STRICT;43819;5;
+NATIONAL;glo_reference_somme;float64;Rayonnement global horaire - Somme technique des contributions;J/cm2;METEO_FRANCE_P09;Q0_Q1;3641;40183;Couverture temporelle faible
+NATIONAL;glo_reference_contributions;int64;Rayonnement global horaire - Nombre de mesures retenues;nombre;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;glo_reference_contributions_q9;int64;Rayonnement global horaire - Nombre de mesures Q9 retenues;nombre;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;glo_reference_minimum;float64;Rayonnement global horaire - Minimum des mesures retenues;J/cm2;METEO_FRANCE_P09;Q0_Q1;3641;40183;Couverture temporelle faible
+NATIONAL;glo_reference_maximum;float64;Rayonnement global horaire - Maximum des mesures retenues;J/cm2;METEO_FRANCE_P09;Q0_Q1;3641;40183;Couverture temporelle faible
+NATIONAL;glo_reference_departements_contributeurs;int64;Rayonnement global horaire - Departements contributeurs;nombre;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;glo_reference_regions_contributrices;int64;Rayonnement global horaire - Regions contributrices;nombre;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;glo_reference_departements_attendus;int64;Rayonnement global horaire - Departements attendus;nombre;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;glo_reference_regions_attendues;int64;Rayonnement global horaire - Regions attendues;nombre;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;glo_reference_couverture_geographique_pct;float64;Rayonnement global horaire - Couverture departementale;%;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;glo_reference_couverture_regions_pct;float64;Rayonnement global horaire - Couverture regionale;%;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;glo_reference;float64;Rayonnement global horaire - Moyenne des contributions retenues;J/cm2;METEO_FRANCE_P09;Q0_Q1;3641;40183;Couverture temporelle faible
+NATIONAL;glo_reference_part_q9_pct;float64;Rayonnement global horaire - Part des contributions Q9;%;METEO_FRANCE_P09;Q0_Q1;3641;40183;Couverture temporelle faible
+NATIONAL;glo_reference_mesure_disponible;bool;Rayonnement global horaire - Indicateur de disponibilite;;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;glo_complementaire_somme;float64;Rayonnement global horaire - Somme technique des contributions;J/cm2;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;glo_complementaire_contributions;int64;Rayonnement global horaire - Nombre de mesures retenues;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;glo_complementaire_contributions_q9;int64;Rayonnement global horaire - Nombre de mesures Q9 retenues;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;glo_complementaire_minimum;float64;Rayonnement global horaire - Minimum des mesures retenues;J/cm2;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;glo_complementaire_maximum;float64;Rayonnement global horaire - Maximum des mesures retenues;J/cm2;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;glo_complementaire_departements_contributeurs;int64;Rayonnement global horaire - Departements contributeurs;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;glo_complementaire_regions_contributrices;int64;Rayonnement global horaire - Regions contributrices;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;glo_complementaire_departements_attendus;int64;Rayonnement global horaire - Departements attendus;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;glo_complementaire_regions_attendues;int64;Rayonnement global horaire - Regions attendues;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;glo_complementaire_couverture_geographique_pct;float64;Rayonnement global horaire - Couverture departementale;%;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;glo_complementaire_couverture_regions_pct;float64;Rayonnement global horaire - Couverture regionale;%;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;glo_complementaire;float64;Rayonnement global horaire - Moyenne des contributions retenues;J/cm2;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;glo_complementaire_part_q9_pct;float64;Rayonnement global horaire - Part des contributions Q9;%;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;glo_complementaire_mesure_disponible;bool;Rayonnement global horaire - Indicateur de disponibilite;;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;ins_reference_somme;float64;Duree horaire d'insolation - Somme technique des contributions;minutes;METEO_FRANCE_P09;Q0_Q1;2687;41137;Couverture temporelle faible
+NATIONAL;ins_reference_contributions;int64;Duree horaire d'insolation - Nombre de mesures retenues;nombre;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;ins_reference_contributions_q9;int64;Duree horaire d'insolation - Nombre de mesures Q9 retenues;nombre;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;ins_reference_minimum;float64;Duree horaire d'insolation - Minimum des mesures retenues;minutes;METEO_FRANCE_P09;Q0_Q1;2687;41137;Couverture temporelle faible
+NATIONAL;ins_reference_maximum;float64;Duree horaire d'insolation - Maximum des mesures retenues;minutes;METEO_FRANCE_P09;Q0_Q1;2687;41137;Couverture temporelle faible
+NATIONAL;ins_reference_departements_contributeurs;int64;Duree horaire d'insolation - Departements contributeurs;nombre;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;ins_reference_regions_contributrices;int64;Duree horaire d'insolation - Regions contributrices;nombre;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;ins_reference_departements_attendus;int64;Duree horaire d'insolation - Departements attendus;nombre;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;ins_reference_regions_attendues;int64;Duree horaire d'insolation - Regions attendues;nombre;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;ins_reference_couverture_geographique_pct;float64;Duree horaire d'insolation - Couverture departementale;%;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;ins_reference_couverture_regions_pct;float64;Duree horaire d'insolation - Couverture regionale;%;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;ins_reference;float64;Duree horaire d'insolation - Moyenne des contributions retenues;minutes;METEO_FRANCE_P09;Q0_Q1;2687;41137;Couverture temporelle faible
+NATIONAL;ins_reference_part_q9_pct;float64;Duree horaire d'insolation - Part des contributions Q9;%;METEO_FRANCE_P09;Q0_Q1;2687;41137;Couverture temporelle faible
+NATIONAL;ins_reference_mesure_disponible;bool;Duree horaire d'insolation - Indicateur de disponibilite;;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;ins_complementaire_somme;float64;Duree horaire d'insolation - Somme technique des contributions;minutes;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;ins_complementaire_contributions;int64;Duree horaire d'insolation - Nombre de mesures retenues;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;ins_complementaire_contributions_q9;int64;Duree horaire d'insolation - Nombre de mesures Q9 retenues;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;ins_complementaire_minimum;float64;Duree horaire d'insolation - Minimum des mesures retenues;minutes;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;ins_complementaire_maximum;float64;Duree horaire d'insolation - Maximum des mesures retenues;minutes;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;ins_complementaire_departements_contributeurs;int64;Duree horaire d'insolation - Departements contributeurs;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;ins_complementaire_regions_contributrices;int64;Duree horaire d'insolation - Regions contributrices;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;ins_complementaire_departements_attendus;int64;Duree horaire d'insolation - Departements attendus;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;ins_complementaire_regions_attendues;int64;Duree horaire d'insolation - Regions attendues;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;ins_complementaire_couverture_geographique_pct;float64;Duree horaire d'insolation - Couverture departementale;%;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;ins_complementaire_couverture_regions_pct;float64;Duree horaire d'insolation - Couverture regionale;%;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;ins_complementaire;float64;Duree horaire d'insolation - Moyenne des contributions retenues;minutes;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;ins_complementaire_part_q9_pct;float64;Duree horaire d'insolation - Part des contributions Q9;%;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;ins_complementaire_mesure_disponible;bool;Duree horaire d'insolation - Indicateur de disponibilite;;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;n_reference_somme;float64;Nebulosite - Somme technique des contributions;octas;METEO_FRANCE_P09;Q0_Q1;244;43580;Couverture temporelle faible
+NATIONAL;n_reference_contributions;int64;Nebulosite - Nombre de mesures retenues;nombre;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;n_reference_contributions_q9;int64;Nebulosite - Nombre de mesures Q9 retenues;nombre;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;n_reference_minimum;float64;Nebulosite - Minimum des mesures retenues;octas;METEO_FRANCE_P09;Q0_Q1;244;43580;Couverture temporelle faible
+NATIONAL;n_reference_maximum;float64;Nebulosite - Maximum des mesures retenues;octas;METEO_FRANCE_P09;Q0_Q1;244;43580;Couverture temporelle faible
+NATIONAL;n_reference_departements_contributeurs;int64;Nebulosite - Departements contributeurs;nombre;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;n_reference_regions_contributrices;int64;Nebulosite - Regions contributrices;nombre;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;n_reference_departements_attendus;int64;Nebulosite - Departements attendus;nombre;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;n_reference_regions_attendues;int64;Nebulosite - Regions attendues;nombre;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;n_reference_couverture_geographique_pct;float64;Nebulosite - Couverture departementale;%;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;n_reference_couverture_regions_pct;float64;Nebulosite - Couverture regionale;%;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;n_reference;float64;Nebulosite - Moyenne des contributions retenues;octas;METEO_FRANCE_P09;Q0_Q1;244;43580;Couverture temporelle faible
+NATIONAL;n_reference_part_q9_pct;float64;Nebulosite - Part des contributions Q9;%;METEO_FRANCE_P09;Q0_Q1;244;43580;Couverture temporelle faible
+NATIONAL;n_reference_mesure_disponible;bool;Nebulosite - Indicateur de disponibilite;;METEO_FRANCE_P09;Q0_Q1;43824;0;Couverture temporelle faible
+NATIONAL;n_complementaire_somme;float64;Nebulosite - Somme technique des contributions;octas;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;n_complementaire_contributions;int64;Nebulosite - Nombre de mesures retenues;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;n_complementaire_contributions_q9;int64;Nebulosite - Nombre de mesures Q9 retenues;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;n_complementaire_minimum;float64;Nebulosite - Minimum des mesures retenues;octas;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;n_complementaire_maximum;float64;Nebulosite - Maximum des mesures retenues;octas;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;n_complementaire_departements_contributeurs;int64;Nebulosite - Departements contributeurs;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;n_complementaire_regions_contributrices;int64;Nebulosite - Regions contributrices;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;n_complementaire_departements_attendus;int64;Nebulosite - Departements attendus;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;n_complementaire_regions_attendues;int64;Nebulosite - Regions attendues;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;n_complementaire_couverture_geographique_pct;float64;Nebulosite - Couverture departementale;%;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;n_complementaire_couverture_regions_pct;float64;Nebulosite - Couverture regionale;%;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;n_complementaire;float64;Nebulosite - Moyenne des contributions retenues;octas;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;n_complementaire_part_q9_pct;float64;Nebulosite - Part des contributions Q9;%;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+NATIONAL;n_complementaire_mesure_disponible;bool;Nebulosite - Indicateur de disponibilite;;METEO_FRANCE_P09;Q0_Q1_Q9;43824;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;code_region;string;Code INSEE de la region;;REFERENTIEL_COMMUN;;525888;0;
+REGIONAL;id_heure;int64;Identifiant horaire commun;;REFERENTIEL_COMMUN;;525888;0;
+REGIONAL;date_heure_utc;datetime64[ns, UTC];Horodatage UTC;;REFERENTIEL_COMMUN;;525888;0;
+REGIONAL;date_heure_paris;object;Horodatage Europe/Paris;;REFERENTIEL_COMMUN;;525888;0;
+REGIONAL;date_locale;object;Date civile locale;;REFERENTIEL_COMMUN;;525888;0;
+REGIONAL;annee;int64;Annee civile locale;;REFERENTIEL_COMMUN;;525888;0;
+REGIONAL;trimestre;int64;Trimestre civil;;REFERENTIEL_COMMUN;;525888;0;
+REGIONAL;mois;int64;Mois civil;;REFERENTIEL_COMMUN;;525888;0;
+REGIONAL;jour;int64;Jour du mois;;REFERENTIEL_COMMUN;;525888;0;
+REGIONAL;heure_locale;int64;Heure locale;;REFERENTIEL_COMMUN;;525888;0;
+REGIONAL;jour_semaine;int64;Jour de la semaine;;REFERENTIEL_COMMUN;;525888;0;
+REGIONAL;semaine_iso;int64;Numero de semaine ISO;;REFERENTIEL_COMMUN;;525888;0;
+REGIONAL;annee_iso;int64;Annee ISO;;REFERENTIEL_COMMUN;;525888;0;
+REGIONAL;decalage_utc_minutes;int64;Decalage UTC en minutes;;REFERENTIEL_COMMUN;;525888;0;
+REGIONAL;heure_ete;bool;Indicateur heure ete;;REFERENTIEL_COMMUN;;525888;0;
+REGIONAL;weekend;bool;Indicateur weekend;;REFERENTIEL_COMMUN;;525888;0;
+REGIONAL;saison;object;Saison;;REFERENTIEL_COMMUN;;525888;0;
+REGIONAL;energie_solaire_mw;float64;Production solaire observee;MW;RTE;COMMUN_PRINCIPAL_STRICT;525828;60;
+REGIONAL;energie_tch_solaire;float64;Taux de charge solaire RTE;%;RTE;COMMUN_PRINCIPAL_STRICT;525828;60;25 occurrences superieures a 100 %
+REGIONAL;energie_tco_solaire_principal;float64;Taux de couverture solaire principal;%;RTE;PRINCIPAL;525828;60;
+REGIONAL;energie_tco_solaire_strict;float64;Taux de couverture solaire strict;%;RTE;STRICT;525816;72;
+REGIONAL;glo_reference_somme;float64;Rayonnement global horaire - Somme technique des contributions;J/cm2;METEO_FRANCE_P09;Q0_Q1;3725;522163;Couverture temporelle faible
+REGIONAL;glo_reference_contributions;int64;Rayonnement global horaire - Nombre de mesures retenues;nombre;METEO_FRANCE_P09;Q0_Q1;525888;0;Couverture temporelle faible
+REGIONAL;glo_reference_contributions_q9;int64;Rayonnement global horaire - Nombre de mesures Q9 retenues;nombre;METEO_FRANCE_P09;Q0_Q1;525888;0;Couverture temporelle faible
+REGIONAL;glo_reference_minimum;float64;Rayonnement global horaire - Minimum des mesures retenues;J/cm2;METEO_FRANCE_P09;Q0_Q1;3725;522163;Couverture temporelle faible
+REGIONAL;glo_reference_maximum;float64;Rayonnement global horaire - Maximum des mesures retenues;J/cm2;METEO_FRANCE_P09;Q0_Q1;3725;522163;Couverture temporelle faible
+REGIONAL;glo_reference_departements_contributeurs;int64;Rayonnement global horaire - Departements contributeurs;nombre;METEO_FRANCE_P09;Q0_Q1;525888;0;Couverture temporelle faible
+REGIONAL;glo_reference_departements_attendus;int64;Rayonnement global horaire - Departements attendus;nombre;METEO_FRANCE_P09;Q0_Q1;525888;0;Couverture temporelle faible
+REGIONAL;glo_reference_couverture_geographique_pct;float64;Rayonnement global horaire - Couverture departementale;%;METEO_FRANCE_P09;Q0_Q1;525888;0;Couverture temporelle faible
+REGIONAL;glo_reference;float64;Rayonnement global horaire - Moyenne des contributions retenues;J/cm2;METEO_FRANCE_P09;Q0_Q1;3725;522163;Couverture temporelle faible
+REGIONAL;glo_reference_part_q9_pct;float64;Rayonnement global horaire - Part des contributions Q9;%;METEO_FRANCE_P09;Q0_Q1;3725;522163;Couverture temporelle faible
+REGIONAL;glo_reference_mesure_disponible;bool;Rayonnement global horaire - Indicateur de disponibilite;;METEO_FRANCE_P09;Q0_Q1;525888;0;Couverture temporelle faible
+REGIONAL;glo_complementaire_somme;float64;Rayonnement global horaire - Somme technique des contributions;J/cm2;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;glo_complementaire_contributions;int64;Rayonnement global horaire - Nombre de mesures retenues;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;glo_complementaire_contributions_q9;int64;Rayonnement global horaire - Nombre de mesures Q9 retenues;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;glo_complementaire_minimum;float64;Rayonnement global horaire - Minimum des mesures retenues;J/cm2;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;glo_complementaire_maximum;float64;Rayonnement global horaire - Maximum des mesures retenues;J/cm2;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;glo_complementaire_departements_contributeurs;int64;Rayonnement global horaire - Departements contributeurs;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;glo_complementaire_departements_attendus;int64;Rayonnement global horaire - Departements attendus;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;glo_complementaire_couverture_geographique_pct;float64;Rayonnement global horaire - Couverture departementale;%;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;glo_complementaire;float64;Rayonnement global horaire - Moyenne des contributions retenues;J/cm2;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;glo_complementaire_part_q9_pct;float64;Rayonnement global horaire - Part des contributions Q9;%;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;glo_complementaire_mesure_disponible;bool;Rayonnement global horaire - Indicateur de disponibilite;;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;ins_reference_somme;float64;Duree horaire d'insolation - Somme technique des contributions;minutes;METEO_FRANCE_P09;Q0_Q1;2808;523080;Couverture temporelle faible
+REGIONAL;ins_reference_contributions;int64;Duree horaire d'insolation - Nombre de mesures retenues;nombre;METEO_FRANCE_P09;Q0_Q1;525888;0;Couverture temporelle faible
+REGIONAL;ins_reference_contributions_q9;int64;Duree horaire d'insolation - Nombre de mesures Q9 retenues;nombre;METEO_FRANCE_P09;Q0_Q1;525888;0;Couverture temporelle faible
+REGIONAL;ins_reference_minimum;float64;Duree horaire d'insolation - Minimum des mesures retenues;minutes;METEO_FRANCE_P09;Q0_Q1;2808;523080;Couverture temporelle faible
+REGIONAL;ins_reference_maximum;float64;Duree horaire d'insolation - Maximum des mesures retenues;minutes;METEO_FRANCE_P09;Q0_Q1;2808;523080;Couverture temporelle faible
+REGIONAL;ins_reference_departements_contributeurs;int64;Duree horaire d'insolation - Departements contributeurs;nombre;METEO_FRANCE_P09;Q0_Q1;525888;0;Couverture temporelle faible
+REGIONAL;ins_reference_departements_attendus;int64;Duree horaire d'insolation - Departements attendus;nombre;METEO_FRANCE_P09;Q0_Q1;525888;0;Couverture temporelle faible
+REGIONAL;ins_reference_couverture_geographique_pct;float64;Duree horaire d'insolation - Couverture departementale;%;METEO_FRANCE_P09;Q0_Q1;525888;0;Couverture temporelle faible
+REGIONAL;ins_reference;float64;Duree horaire d'insolation - Moyenne des contributions retenues;minutes;METEO_FRANCE_P09;Q0_Q1;2808;523080;Couverture temporelle faible
+REGIONAL;ins_reference_part_q9_pct;float64;Duree horaire d'insolation - Part des contributions Q9;%;METEO_FRANCE_P09;Q0_Q1;2808;523080;Couverture temporelle faible
+REGIONAL;ins_reference_mesure_disponible;bool;Duree horaire d'insolation - Indicateur de disponibilite;;METEO_FRANCE_P09;Q0_Q1;525888;0;Couverture temporelle faible
+REGIONAL;ins_complementaire_somme;float64;Duree horaire d'insolation - Somme technique des contributions;minutes;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;ins_complementaire_contributions;int64;Duree horaire d'insolation - Nombre de mesures retenues;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;ins_complementaire_contributions_q9;int64;Duree horaire d'insolation - Nombre de mesures Q9 retenues;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;ins_complementaire_minimum;float64;Duree horaire d'insolation - Minimum des mesures retenues;minutes;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;ins_complementaire_maximum;float64;Duree horaire d'insolation - Maximum des mesures retenues;minutes;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;ins_complementaire_departements_contributeurs;int64;Duree horaire d'insolation - Departements contributeurs;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;ins_complementaire_departements_attendus;int64;Duree horaire d'insolation - Departements attendus;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;ins_complementaire_couverture_geographique_pct;float64;Duree horaire d'insolation - Couverture departementale;%;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;ins_complementaire;float64;Duree horaire d'insolation - Moyenne des contributions retenues;minutes;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;ins_complementaire_part_q9_pct;float64;Duree horaire d'insolation - Part des contributions Q9;%;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;ins_complementaire_mesure_disponible;bool;Duree horaire d'insolation - Indicateur de disponibilite;;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;n_reference_somme;float64;Nebulosite - Somme technique des contributions;octas;METEO_FRANCE_P09;Q0_Q1;245;525643;Couverture temporelle faible
+REGIONAL;n_reference_contributions;int64;Nebulosite - Nombre de mesures retenues;nombre;METEO_FRANCE_P09;Q0_Q1;525888;0;Couverture temporelle faible
+REGIONAL;n_reference_contributions_q9;int64;Nebulosite - Nombre de mesures Q9 retenues;nombre;METEO_FRANCE_P09;Q0_Q1;525888;0;Couverture temporelle faible
+REGIONAL;n_reference_minimum;float64;Nebulosite - Minimum des mesures retenues;octas;METEO_FRANCE_P09;Q0_Q1;245;525643;Couverture temporelle faible
+REGIONAL;n_reference_maximum;float64;Nebulosite - Maximum des mesures retenues;octas;METEO_FRANCE_P09;Q0_Q1;245;525643;Couverture temporelle faible
+REGIONAL;n_reference_departements_contributeurs;int64;Nebulosite - Departements contributeurs;nombre;METEO_FRANCE_P09;Q0_Q1;525888;0;Couverture temporelle faible
+REGIONAL;n_reference_departements_attendus;int64;Nebulosite - Departements attendus;nombre;METEO_FRANCE_P09;Q0_Q1;525888;0;Couverture temporelle faible
+REGIONAL;n_reference_couverture_geographique_pct;float64;Nebulosite - Couverture departementale;%;METEO_FRANCE_P09;Q0_Q1;525888;0;Couverture temporelle faible
+REGIONAL;n_reference;float64;Nebulosite - Moyenne des contributions retenues;octas;METEO_FRANCE_P09;Q0_Q1;245;525643;Couverture temporelle faible
+REGIONAL;n_reference_part_q9_pct;float64;Nebulosite - Part des contributions Q9;%;METEO_FRANCE_P09;Q0_Q1;245;525643;Couverture temporelle faible
+REGIONAL;n_reference_mesure_disponible;bool;Nebulosite - Indicateur de disponibilite;;METEO_FRANCE_P09;Q0_Q1;525888;0;Couverture temporelle faible
+REGIONAL;n_complementaire_somme;float64;Nebulosite - Somme technique des contributions;octas;METEO_FRANCE_P09;Q0_Q1_Q9;473474;52414;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;n_complementaire_contributions;int64;Nebulosite - Nombre de mesures retenues;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;n_complementaire_contributions_q9;int64;Nebulosite - Nombre de mesures Q9 retenues;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;n_complementaire_minimum;float64;Nebulosite - Minimum des mesures retenues;octas;METEO_FRANCE_P09;Q0_Q1_Q9;473474;52414;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;n_complementaire_maximum;float64;Nebulosite - Maximum des mesures retenues;octas;METEO_FRANCE_P09;Q0_Q1_Q9;473474;52414;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;n_complementaire_departements_contributeurs;int64;Nebulosite - Departements contributeurs;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;n_complementaire_departements_attendus;int64;Nebulosite - Departements attendus;nombre;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;n_complementaire_couverture_geographique_pct;float64;Nebulosite - Couverture departementale;%;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;n_complementaire;float64;Nebulosite - Moyenne des contributions retenues;octas;METEO_FRANCE_P09;Q0_Q1_Q9;473474;52414;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;n_complementaire_part_q9_pct;float64;Nebulosite - Part des contributions Q9;%;METEO_FRANCE_P09;Q0_Q1_Q9;473474;52414;"Predominance Q9 ; analyse avec reserves"
+REGIONAL;n_complementaire_mesure_disponible;bool;Nebulosite - Indicateur de disponibilite;;METEO_FRANCE_P09;Q0_Q1_Q9;525888;0;"Predominance Q9 ; analyse avec reserves"

@@ -1,0 +1,7 @@
+date_heure_utc;n_historique;somme_historique;maximum_historique;n_p09;somme_p09;ecart_n;ecart_somme;variable;justifie;fichier_source;code_departement;code_region;decision;justification;suppression_enregistrement;imputation
+2021-06-17 18:00:00+00:00;1;9.0;9.0;0.0;0.0;1.0;9.0;N;True;HOR_departement_14_periode_2020-2024.csv.gz;14;28;EXCLUSION_MOYENNE_NUMERIQUE;N=9 signifie ciel invisible et non neuf octas;False;False
+2023-05-14 03:00:00+00:00;1;9.0;9.0;0.0;0.0;1.0;9.0;N;True;HOR_departement_29_periode_2020-2024.csv.gz;29;53;EXCLUSION_MOYENNE_NUMERIQUE;N=9 signifie ciel invisible et non neuf octas;False;False
+2023-09-14 01:00:00+00:00;1;9.0;9.0;0.0;0.0;1.0;9.0;N;True;HOR_departement_29_periode_2020-2024.csv.gz;29;53;EXCLUSION_MOYENNE_NUMERIQUE;N=9 signifie ciel invisible et non neuf octas;False;False
+2021-02-25 07:00:00+00:00;1;9.0;9.0;0.0;0.0;1.0;9.0;N;True;HOR_departement_40_periode_2020-2024.csv.gz;40;75;EXCLUSION_MOYENNE_NUMERIQUE;N=9 signifie ciel invisible et non neuf octas;False;False
+2021-09-05 12:00:00+00:00;1;9.0;9.0;0.0;0.0;1.0;9.0;N;True;HOR_departement_50_periode_2020-2024.csv.gz;50;28;EXCLUSION_MOYENNE_NUMERIQUE;N=9 signifie ciel invisible et non neuf octas;False;False
+2022-03-29 18:00:00+00:00;1;9.0;9.0;0.0;0.0;1.0;9.0;N;True;HOR_departement_50_periode_2020-2024.csv.gz;50;28;EXCLUSION_MOYENNE_NUMERIQUE;N=9 signifie ciel invisible et non neuf octas;False;False

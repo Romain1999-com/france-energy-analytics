@@ -1,0 +1,19 @@
+﻿controle,valide,statut
+Extraction R07 prealablement validee,True,OK
+Nombre de fichiers sources,True,OK
+Nombre de stations,True,OK
+Nombre de lignes sources parcourues,True,OK
+Nombre de blocs traites,True,OK
+Presence des 49 occurrences,True,OK
+Presence des 49 mesures centrales,True,OK
+Unicite des mesures centrales,True,OK
+Concordance des valeurs originales,True,OK
+Concordance des codes qualite,True,OK
+Concordance des stations,True,OK
+Respect de la fenetre temporelle,True,OK
+Decalages horaires entiers,True,OK
+Unicite occurrence-horodatage,True,OK
+Presence des 15 variables,True,OK
+Presence des 15 codes qualite,True,OK
+Couverture calculee pour les 49 occurrences,True,OK
+Sources inchangees pendant le traitement,True,OK

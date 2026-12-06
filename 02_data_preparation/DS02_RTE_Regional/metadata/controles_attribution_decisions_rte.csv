@@ -1,0 +1,51 @@
+﻿controle;statut
+DataFrame disponible : df_comparaison_paires_rte_validee;OK
+DataFrame disponible : df_detail_energetique_rte_valide;OK
+DataFrame disponible : df_conflits_rte_valides;OK
+DataFrame disponible : df_controles_complement_rte;OK
+Etape precedente validee;OK
+140 paires disponibles;OK
+3640 comparaisons energetiques disponibles;OK
+274 contradictions disponibles;OK
+32 paires conflictuelles;OK
+108 paires identiques;OK
+Aucune valeur complementaire;OK
+DS01 - source accessible;OK
+DS01 - SHA256 historique conforme;OK
+DS01 - contexte disponible;OK
+DS01 - horodatages du contexte valides;OK
+DS01 - contexte coherent sans doublon;OK
+DS01 - taille source inchangee;OK
+DS01 - date de modification inchangee;OK
+DS01 - SHA256 source inchange;OK
+DS02 - source accessible;OK
+DS02 - SHA256 historique conforme;OK
+DS02 - contexte disponible;OK
+DS02 - horodatages du contexte valides;OK
+DS02 - contexte coherent sans doublon;OK
+DS02 - taille source inchangee;OK
+DS02 - date de modification inchangee;OK
+DS02 - SHA256 source inchange;OK
+274 contradictions investiguees;OK
+32 paires conflictuelles investiguees;OK
+Aucune investigation dupliquee;OK
+Toutes les contradictions initiales retrouvees;OK
+280 decisions individuelles;OK
+140 paires couvertes par les decisions;OK
+Identifiants sources uniques;OK
+Deux decisions par paire;OK
+140 lignes retenues;OK
+140 lignes ecartees analytiquement;OK
+Une ligne retenue par paire;OK
+Toutes les lignes retenues sont coherentes;OK
+108 paires identiques sous regle RTE_D01;OK
+32 paires conflictuelles sous reserve;OK
+108 lignes retenues sans reserve liee au doublon;OK
+Conservation integrale des sources;OK
+Conservation integrale pour audit;OK
+Aucune operation : suppression_physique;OK
+Aucune operation : correction_horodatage;OK
+Aucune operation : imputation;OK
+Aucune operation : certification_mesure;OK
+Comparaisons exhaustives precedentes intactes;OK
+Classification precedente intacte;OK

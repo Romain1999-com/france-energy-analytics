@@ -1,0 +1,13 @@
+{
+  "statut": "ETL_MONGODB_MYSQL_REUSSI",
+  "collections": 11,
+  "documents_extraits": 1183815,
+  "tables": 10,
+  "lignes_finales": 1183817,
+  "vues": 4,
+  "nulls_conserves": 5095628,
+  "duree_secondes": 190.43,
+  "modification_mongodb": false,
+  "modification_sources": false,
+  "commit": true
+}

@@ -1,0 +1,11 @@
+﻿id_convention;theme;convention
+DEM01;Granularite;Region-annee ou annee nationale
+DEM02;Date de reference;Population au 1er janvier
+DEM03;Jointure regionale;code_region + annee civile Europe/Paris
+DEM04;Jointure nationale;annee civile Europe/Paris
+DEM05;Additivite;Population non additive dans le temps
+DEM06;Indicateurs par habitant;Energie annuelle / population au 1er janvier
+DEM07;Statuts;Conserver les estimations provisoires
+DEM08;Perimetre national;Somme des 12 regions continentales
+DEM09;Machine Learning;Verifier la disponibilite historique des estimations
+DEM10;Imputation;Aucune imputation demographique

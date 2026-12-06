@@ -1,0 +1,3 @@
+﻿mode;variable_cible;heures_attendues;heures_valides;heures_manquantes;couverture_pct;minimum_mw;maximum_mw;moyenne_mw;mediane_mw;ecart_type_mw
+principal;energie_Consommation (MW);43824;43819;5;99.98859072654254;29916.5;87864.5;51074.775713731484;49278.0;10913.519475525374
+strict;energie_Consommation (MW);43824;43818;6;99.98630887185104;29916.5;87864.5;51074.84327217125;49278.0;10913.634847154926

@@ -1,0 +1,8 @@
+﻿fichier,variable,occurrences_attendues,occurrences_extraites,ecart,statut
+HOR_departement_09_periode_2025-2026.csv.gz,PMER,5,5,0,OK
+HOR_departement_34_periode_2025-2026.csv.gz,T,2,2,0,OK
+HOR_departement_34_periode_2025-2026.csv.gz,TD,2,2,0,OK
+HOR_departement_64_periode_2025-2026.csv.gz,FF,25,25,0,OK
+HOR_departement_73_periode_2025-2026.csv.gz,FXI,13,13,0,OK
+HOR_departement_73_periode_2025-2026.csv.gz,TD,1,1,0,OK
+HOR_departement_73_periode_2025-2026.csv.gz,U,1,1,0,OK

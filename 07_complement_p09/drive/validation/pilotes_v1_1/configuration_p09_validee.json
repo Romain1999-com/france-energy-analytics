@@ -1,0 +1,76 @@
+{
+    "projet": "France Energy Analytics",
+    "problematique": "P09",
+    "version": "P09_SOLAIRE_V1.1",
+    "perimetre": "FRANCE_CONTINENTALE",
+    "date_debut_utc": "2020-12-31T23:00:00Z",
+    "date_fin_exclue_utc": "2025-12-31T23:00:00Z",
+    "nombre_regions": 12,
+    "nombre_departements": 94,
+    "nombre_fichiers_sources": 188,
+    "departements_exclus": [
+        "20"
+    ],
+    "heures_nationales_attendues": 43824,
+    "lignes_regionales_attendues": 525888,
+    "colonnes_sources": [
+        "NUM_POSTE",
+        "AAAAMMJJHH",
+        "GLO",
+        "QGLO",
+        "INS",
+        "QINS",
+        "N",
+        "QN"
+    ],
+    "modes": {
+        "REFERENCE": {
+            "codes_qualite_acceptes": [
+                0,
+                1
+            ]
+        },
+        "COMPLEMENTAIRE": {
+            "codes_qualite_acceptes": [
+                0,
+                1,
+                9
+            ]
+        }
+    },
+    "variables": {
+        "GLO": {
+            "unite": "J/cm2",
+            "minimum": 0,
+            "maximum": 500,
+            "colonne_qualite": "QGLO"
+        },
+        "INS": {
+            "unite": "minutes",
+            "minimum": 0,
+            "maximum": 60,
+            "colonne_qualite": "QINS"
+        },
+        "N": {
+            "unite": "octas",
+            "minimum": 0,
+            "maximum": 8,
+            "code_special_ciel_invisible": 9,
+            "colonne_qualite": "QN"
+        }
+    },
+    "imputation": false,
+    "ponderation_stations": false,
+    "agregation": "MOYENNE",
+    "taille_bloc_lecture": 100000,
+    "format_checkpoint": "parquet",
+    "granularite_checkpoint": "FICHIER_SOURCE",
+    "validation_reference_obligatoire": true,
+    "statut_methodologie": "PILOTES_VALIDES_RECONSTRUCTION_AUTORISEE",
+    "reference_calendrier": "00_Referentiels_Communs/dim_calendrier_horaire.csv",
+    "decalage_horaire_applique": 0,
+    "convention_periode": "ANNEES_CIVILES_FRANCAISES_CONVERTIES_UTC",
+    "reserve_qualite_q9": "UTILISATION_CONDITIONNELLE_NON_DEFINITIVE",
+    "reserve_nebulosite": "N9_CIEL_INVISIBLE_EXCLU_DES_MOYENNES",
+    "convention_utc_source": "ALIGNEMENT_DS03_CONFIRME_DOCUMENTATION_A_CONFIRMER"
+}

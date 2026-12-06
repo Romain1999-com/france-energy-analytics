@@ -1,0 +1,13 @@
+﻿code_region,Région,nombre_enregistrements,region_reference,region_attendue
+11,Île-de-France,87648,Ile-de-France,True
+24,Centre-Val de Loire,87648,Centre-Val de Loire,True
+27,Bourgogne-Franche-Comté,87648,Bourgogne-Franche-Comte,True
+28,Normandie,87648,Normandie,True
+32,Hauts-de-France,87648,Hauts-de-France,True
+44,Grand Est,87648,Grand Est,True
+52,Pays de la Loire,87648,Pays de la Loire,True
+53,Bretagne,87648,Bretagne,True
+75,Nouvelle-Aquitaine,87648,Nouvelle-Aquitaine,True
+76,Occitanie,87648,Occitanie,True
+84,Auvergne-Rhône-Alpes,87648,Auvergne-Rhone-Alpes,True
+93,Provence-Alpes-Côte d'Azur,87648,Provence-Alpes-Cote d'Azur,True

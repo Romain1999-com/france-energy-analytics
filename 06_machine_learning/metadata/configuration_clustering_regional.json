@@ -1,0 +1,54 @@
+{
+    "algorithme": "KMeans",
+    "objectif": "Analyse exploratoire des profils energetiques",
+    "periode": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+    ],
+    "nombre_regions": 12,
+    "nombre_profils_annuels_par_mode": 60,
+    "nombre_profils_regionaux_par_mode": 12,
+    "features": [
+        "consommation_kwh_habitant",
+        "production_kwh_habitant",
+        "part_nucleaire_pct",
+        "part_eolien_pct",
+        "part_solaire_pct",
+        "part_hydraulique_pct",
+        "part_thermique_pct",
+        "part_bioenergies_pct"
+    ],
+    "nombre_features": 8,
+    "normalisation": "StandardScaler",
+    "mode_entrainement": "principal",
+    "mode_sensibilite": "strict",
+    "k_candidats": [
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "k_final": 2,
+    "politique_selection": "Silhouette maximale parmi les partitions comportant au moins deux regions par cluster.",
+    "silhouette": 0.366227287628839,
+    "stabilite_ari_moyenne": 1.0,
+    "n_init": 50,
+    "random_state": 42,
+    "couverture_minimale_pct": 99.0,
+    "pca_utilisee_pour_entrainement": false,
+    "variance_pca_cumulee_pct": 73.88846786993805,
+    "imputation": false,
+    "extrapolation": false,
+    "empreintes_sources": {
+        "principal": "384404f74960ec8ed4d54bb9be8773e0870b761a7f06f7e143dfbaf6c1bc0000",
+        "strict": "d59d7facc058c55250da921dbdfdf76f3afeb8ee2afb5a89d6ef942ab8879aab"
+    },
+    "mapping_clusters": {
+        "1": 1,
+        "0": 2
+    }
+}

@@ -1,0 +1,70 @@
+{
+    "projet": "France Energy Analytics",
+    "problematique": "P09",
+    "version": "P09_SOLAIRE_V1.0",
+    "perimetre": "FRANCE_CONTINENTALE",
+    "date_debut_utc": "2021-01-01T00:00:00Z",
+    "date_fin_exclue_utc": "2026-01-01T00:00:00Z",
+    "nombre_regions": 12,
+    "nombre_departements": 94,
+    "nombre_fichiers_sources": 188,
+    "departements_exclus": [
+        "20"
+    ],
+    "heures_nationales_attendues": 43824,
+    "lignes_regionales_attendues": 525888,
+    "colonnes_sources": [
+        "NUM_POSTE",
+        "AAAAMMJJHH",
+        "GLO",
+        "QGLO",
+        "INS",
+        "QINS",
+        "N",
+        "QN"
+    ],
+    "modes": {
+        "REFERENCE": {
+            "codes_qualite_acceptes": [
+                0,
+                1
+            ]
+        },
+        "COMPLEMENTAIRE": {
+            "codes_qualite_acceptes": [
+                0,
+                1,
+                9
+            ]
+        }
+    },
+    "variables": {
+        "GLO": {
+            "unite": "J/cm2",
+            "minimum": 0,
+            "maximum": 500,
+            "colonne_qualite": "QGLO"
+        },
+        "INS": {
+            "unite": "minutes",
+            "minimum": 0,
+            "maximum": 60,
+            "colonne_qualite": "QINS"
+        },
+        "N": {
+            "unite": "octas",
+            "minimum": 0,
+            "maximum": 8,
+            "code_special_ciel_invisible": 9,
+            "colonne_qualite": "QN"
+        }
+    },
+    "imputation": false,
+    "ponderation_stations": false,
+    "agregation": "MOYENNE",
+    "taille_bloc_lecture": 100000,
+    "format_checkpoint": "parquet",
+    "granularite_checkpoint": "FICHIER_SOURCE",
+    "validation_reference_obligatoire": true,
+    "statut_methodologie": "A_VALIDER_PAR_TEST_PILOTE"
+}

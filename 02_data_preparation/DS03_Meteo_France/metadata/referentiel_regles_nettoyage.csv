@@ -1,0 +1,5 @@
+﻿id_regle,categorie,condition,variables_concernees,action,statut,application_automatique,suppression_ligne,justification,nombre_anomalies,mesures_a_neutraliser,mesures_neutralisation_conditionnelle
+NET_001,GLO_SOUS_MINIMUM,GLO < 0,GLO,REMPLACER_PAR_NULL,VALIDEE,True,False,"Rayonnement global negatif, hors seuil physique retenu",1,1,0
+NET_002,RELATION_TN_TX,TN > TX,TN;TX,NULL_SI_PERIODE_CONFIRMEE,CONDITIONNELLE,False,False,Temperature minimale superieure a la temperature maximale. Verifier la periode de reference.,1,0,2
+NET_003,RELATION_FF_FXY,FF > FXY,FF;FXY,CONSERVER_ET_SIGNALER,VALIDEE,True,False,Incoherence potentielle du vent. Conservation prudente des mesures.,243,0,0
+NET_004,RELATION_FXY_FXI,FXY > FXI,FXY;FXI,CONSERVER_ET_SIGNALER,VALIDEE,True,False,Comparaison de deux maxima obtenus a partir de mesures differentes. Origine exacte des ecarts non confirmee.,33956,0,0

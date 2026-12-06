@@ -1,0 +1,33 @@
+﻿controle,statut
+Investigation precedente validee,OK
+Controles precedents valides,OK
+Nombre decisions,OK
+Unicite des decisions,OK
+Exhaustivite des decisions,OK
+Nombre decisions conditionnelles,OK
+Nombre exclusions analytiques,OK
+Total des decisions,OK
+Repartition par variable,OK
+Nombre stations,OK
+Nombre departements,OK
+Identite et valeurs originales preservees,OK
+Codes qualite 2 conserves,OK
+Regle R07 conservee,OK
+Referentiel des decisions complet,OK
+Justifications renseignees,OK
+Restrictions renseignees,OK
+Exclusions limitees aux variables vent,OK
+Episodes vent references,OK
+Nombre episodes vent,OK
+Aucune autorisation principale stricte,OK
+Autorisations complementaires coherentes,OK
+Analyses de sensibilite autorisees,OK
+Audit qualite autorise,OK
+Conservation integrale,OK
+Aucune suppression,OK
+Aucune imputation,OK
+Aucune modification code qualite,OK
+Aucune certification meteorologique anticipee,OK
+Version politique uniforme,OK
+Decisions en attente de validation finale,OK
+Integrite SHA256 des entrees,OK

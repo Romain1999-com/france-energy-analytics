@@ -1,0 +1,83 @@
+﻿controle;statut
+Classeur source disponible;OK
+Referentiel disponible : documentation_ds04.csv;OK
+Referentiel disponible : statuts_estimations_ds04.csv;OK
+Referentiel disponible : extraction_population_ds04.csv;OK
+Referentiel disponible : hors_perimetre_ds04.csv;OK
+Referentiel disponible : correspondance_geographique_ds04.csv;OK
+Referentiel disponible : dimension_population_ds04.csv;OK
+Referentiel disponible : synthese_population_annuelle_ds04.csv;OK
+Referentiel disponible : politique_qualite_ds04_v1.csv;OK
+Referentiel disponible : integrite_sources_ds04.csv;OK
+Referentiel disponible : controles_validation_ds04.csv;OK
+Referentiel disponible : bilan_audit_ds04.csv;OK
+Audit DS04 precedent valide;OK
+Les 98 controles historiques sont valides;OK
+Empreinte historique du classeur identifiee;OK
+Classeur identique a celui de l'audit precedent;OK
+Dimension historique contenant 60 observations;OK
+Extraction historique contenant 60 observations;OK
+Cinq statuts historiques non confirmes;OK
+2021 - Mention officielle A28 unique;OK
+2021 - Statut officiel identifiable;OK
+2022 - Mention officielle A28 unique;OK
+2022 - Statut officiel identifiable;OK
+2023 - Mention officielle A28 unique;OK
+2023 - Statut officiel identifiable;OK
+2024 - Mention officielle A28 unique;OK
+2024 - Statut officiel identifiable;OK
+2025 - Mention officielle A28 unique;OK
+2025 - Statut officiel identifiable;OK
+Correspondance exacte des cinq statuts officiels;OK
+Correspondance exacte des annees d'arrete;OK
+Trois annees definitives;OK
+Deux annees provisoires;OK
+60 observations dans la dimension V2;OK
+60 observations dans l'extraction V2;OK
+Unicite des couples region-annee;OK
+36 observations definitives;OK
+24 observations provisoires;OK
+Aucun statut non confirme ou manquant;OK
+Dimension - Toutes les anciennes valeurs hors statut sont conservees;OK
+Extraction - Toutes les anciennes valeurs hors statut sont conservees;OK
+60 comparaisons individuelles;OK
+Aucune variation de population entre V1 et V2;OK
+Les cinq populations annuelles sont inchangees;OK
+Synthese annuelle historique conservee;OK
+Huit regles historiques disponibles;OK
+Regle documentaire R05 identifiee;OK
+Les huit identifiants de regles sont conserves;OK
+Seule la decision documentaire R05 est actualisee;OK
+Referentiel historique intact : documentation_ds04.csv;OK
+Referentiel historique intact : statuts_estimations_ds04.csv;OK
+Referentiel historique intact : extraction_population_ds04.csv;OK
+Referentiel historique intact : hors_perimetre_ds04.csv;OK
+Referentiel historique intact : correspondance_geographique_ds04.csv;OK
+Referentiel historique intact : dimension_population_ds04.csv;OK
+Referentiel historique intact : synthese_population_annuelle_ds04.csv;OK
+Referentiel historique intact : politique_qualite_ds04_v1.csv;OK
+Referentiel historique intact : integrite_sources_ds04.csv;OK
+Referentiel historique intact : controles_validation_ds04.csv;OK
+Referentiel historique intact : bilan_audit_ds04.csv;OK
+Classeur INSEE strictement inchange;OK
+Absence de conflit avec un export existant : statuts_estimations_ds04_v2.csv;OK
+Absence de conflit avec un export existant : extraction_population_ds04_v2.csv;OK
+Absence de conflit avec un export existant : dimension_population_ds04_v2.csv;OK
+Absence de conflit avec un export existant : synthese_population_annuelle_ds04_v2.csv;OK
+Absence de conflit avec un export existant : comparaison_population_ds04_v1_v2.csv;OK
+Absence de conflit avec un export existant : politique_qualite_ds04_v2.csv;OK
+Absence de conflit avec un export existant : integrite_cloture_ds04.csv;OK
+Integrite de l'export : statuts_estimations_ds04_v2.csv;OK
+Structure de l'export : statuts_estimations_ds04_v2.csv;OK
+Integrite de l'export : extraction_population_ds04_v2.csv;OK
+Structure de l'export : extraction_population_ds04_v2.csv;OK
+Integrite de l'export : dimension_population_ds04_v2.csv;OK
+Structure de l'export : dimension_population_ds04_v2.csv;OK
+Integrite de l'export : synthese_population_annuelle_ds04_v2.csv;OK
+Structure de l'export : synthese_population_annuelle_ds04_v2.csv;OK
+Integrite de l'export : comparaison_population_ds04_v1_v2.csv;OK
+Structure de l'export : comparaison_population_ds04_v1_v2.csv;OK
+Integrite de l'export : politique_qualite_ds04_v2.csv;OK
+Structure de l'export : politique_qualite_ds04_v2.csv;OK
+Integrite de l'export : integrite_cloture_ds04.csv;OK
+Structure de l'export : integrite_cloture_ds04.csv;OK

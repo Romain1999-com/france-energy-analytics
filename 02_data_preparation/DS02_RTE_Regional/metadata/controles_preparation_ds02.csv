@@ -1,0 +1,850 @@
+﻿controle;statut
+Source brute disponible;OK
+SHA256 historique DS02 conforme;OK
+Referentiel disponible : calendrier;OK
+Referentiel disponible : regions;OK
+Referentiel disponible : bilan_commun;OK
+Referentiel disponible : politique;OK
+Referentiel disponible : qualification;OK
+Referentiel disponible : bilan_ds02;OK
+Referentiel disponible : decisions;OK
+Referentiel disponible : manquants;OK
+Referentiel disponible : reserves;OK
+Referentiel disponible : bilan_temporel;OK
+Referentiel disponible : bilan_ds01;OK
+Statut valide : bilan_commun;OK
+Statut valide : bilan_ds02;OK
+Statut valide : bilan_temporel;OK
+Statut valide : bilan_ds01;OK
+14 regles DS02 disponibles;OK
+26 variables qualifiees;OK
+43824 heures uniques et ordonnees;OK
+87648 creneaux de 30 minutes;OK
+Calendrier horaire continu;OK
+12 regions communes uniques;OK
+32 colonnes sources;OK
+Colonnes d'identification disponibles;OK
+26 variables sources;OK
+Correspondance avec la qualification validee;OK
+9 variables principales disponibles;OK
+6 TCO et 6 TCH;OK
+Variables complementaires disponibles;OK
+25 variables numeriques et une colonne vide;OK
+23 variables analytiques sources;OK
+2874816 enregistrements bruts;OK
+1051776 enregistrements cibles;OK
+Identifiants sources uniques;OK
+12 regions cibles exactes;OK
+87648 lignes initiales par region;OK
+Tous les horodatages sur la grille;OK
+120 doublons excedentaires;OK
+120 incoherences horaires locales;OK
+240 decisions individuelles DS02;OK
+Identifiants des decisions uniques;OK
+120 lignes a conserver;OK
+120 lignes a ecarter analytiquement;OK
+Decisions sans chevauchement;OK
+Toutes les decisions correspondent a la source;OK
+Horodatages des decisions conformes;OK
+Lignes ecartees effectivement incoherentes;OK
+1051656 enregistrements conserves;OK
+Aucun doublon region-horodatage restant;OK
+Aucune incoherence locale restante;OK
+Toutes les lignes retenues sont presentes;OK
+179 reserves individuelles DS02;OK
+Reserves individuelles sans doublon;OK
+Variables sous reserve identifiees;OK
+Reserves associees aux lignes conservees;OK
+120 creneaux manquants references;OK
+10 creneaux manquants par region;OK
+Aucune valeur non nulle : Stockage batterie;OK
+Aucune valeur non nulle : Déstockage batterie;OK
+Correspondances TCO completes;OK
+11 : 87638 lignes conservees;OK
+11 : 10 creneaux manquants;OK
+11 : concordance registre manquants;OK
+11 : grille sans imputation;OK
+11 : 5 heures entierement absentes;OK
+11 : aucune heure partiellement presente;OK
+11 : couverture stricte <= principale;OK
+11 : agregation complete principale;OK
+11 : agregation complete stricte;OK
+11 : valeurs communes Consommation (MW);OK
+11 : aucune valeur stricte supplementaire Consommation (MW);OK
+11 : valeurs communes Thermique (MW);OK
+11 : aucune valeur stricte supplementaire Thermique (MW);OK
+11 : valeurs communes Nucléaire (MW);OK
+11 : aucune valeur stricte supplementaire Nucléaire (MW);OK
+11 : valeurs communes Eolien (MW);OK
+11 : aucune valeur stricte supplementaire Eolien (MW);OK
+11 : valeurs communes Solaire (MW);OK
+11 : aucune valeur stricte supplementaire Solaire (MW);OK
+11 : valeurs communes Hydraulique (MW);OK
+11 : aucune valeur stricte supplementaire Hydraulique (MW);OK
+11 : valeurs communes Pompage (MW);OK
+11 : aucune valeur stricte supplementaire Pompage (MW);OK
+11 : valeurs communes Bioénergies (MW);OK
+11 : aucune valeur stricte supplementaire Bioénergies (MW);OK
+11 : valeurs communes Ech. physiques (MW);OK
+11 : aucune valeur stricte supplementaire Ech. physiques (MW);OK
+11 : valeurs communes Eolien terrestre;OK
+11 : aucune valeur stricte supplementaire Eolien terrestre;OK
+11 : valeurs communes Eolien offshore;OK
+11 : aucune valeur stricte supplementaire Eolien offshore;OK
+11 : valeurs communes TCO Thermique (%);OK
+11 : aucune valeur stricte supplementaire TCO Thermique (%);OK
+11 : valeurs communes TCO Nucléaire (%);OK
+11 : aucune valeur stricte supplementaire TCO Nucléaire (%);OK
+11 : valeurs communes TCO Eolien (%);OK
+11 : aucune valeur stricte supplementaire TCO Eolien (%);OK
+11 : valeurs communes TCO Solaire (%);OK
+11 : aucune valeur stricte supplementaire TCO Solaire (%);OK
+11 : valeurs communes TCO Hydraulique (%);OK
+11 : aucune valeur stricte supplementaire TCO Hydraulique (%);OK
+11 : valeurs communes TCO Bioénergies (%);OK
+11 : aucune valeur stricte supplementaire TCO Bioénergies (%);OK
+11 : valeurs communes TCH Thermique (%);OK
+11 : aucune valeur stricte supplementaire TCH Thermique (%);OK
+11 : valeurs communes TCH Nucléaire (%);OK
+11 : aucune valeur stricte supplementaire TCH Nucléaire (%);OK
+11 : valeurs communes TCH Eolien (%);OK
+11 : aucune valeur stricte supplementaire TCH Eolien (%);OK
+11 : valeurs communes TCH Solaire (%);OK
+11 : aucune valeur stricte supplementaire TCH Solaire (%);OK
+11 : valeurs communes TCH Hydraulique (%);OK
+11 : aucune valeur stricte supplementaire TCH Hydraulique (%);OK
+11 : valeurs communes TCH Bioénergies (%);OK
+11 : aucune valeur stricte supplementaire TCH Bioénergies (%);OK
+11 : aucune mesure sur heures absentes;OK
+11 : eolien detaille absent avant 2024;OK
+24 : 87638 lignes conservees;OK
+24 : 10 creneaux manquants;OK
+24 : concordance registre manquants;OK
+24 : grille sans imputation;OK
+24 : 5 heures entierement absentes;OK
+24 : aucune heure partiellement presente;OK
+24 : couverture stricte <= principale;OK
+24 : agregation complete principale;OK
+24 : agregation complete stricte;OK
+24 : valeurs communes Consommation (MW);OK
+24 : aucune valeur stricte supplementaire Consommation (MW);OK
+24 : valeurs communes Thermique (MW);OK
+24 : aucune valeur stricte supplementaire Thermique (MW);OK
+24 : valeurs communes Nucléaire (MW);OK
+24 : aucune valeur stricte supplementaire Nucléaire (MW);OK
+24 : valeurs communes Eolien (MW);OK
+24 : aucune valeur stricte supplementaire Eolien (MW);OK
+24 : valeurs communes Solaire (MW);OK
+24 : aucune valeur stricte supplementaire Solaire (MW);OK
+24 : valeurs communes Hydraulique (MW);OK
+24 : aucune valeur stricte supplementaire Hydraulique (MW);OK
+24 : valeurs communes Pompage (MW);OK
+24 : aucune valeur stricte supplementaire Pompage (MW);OK
+24 : valeurs communes Bioénergies (MW);OK
+24 : aucune valeur stricte supplementaire Bioénergies (MW);OK
+24 : valeurs communes Ech. physiques (MW);OK
+24 : aucune valeur stricte supplementaire Ech. physiques (MW);OK
+24 : valeurs communes Eolien terrestre;OK
+24 : aucune valeur stricte supplementaire Eolien terrestre;OK
+24 : valeurs communes Eolien offshore;OK
+24 : aucune valeur stricte supplementaire Eolien offshore;OK
+24 : valeurs communes TCO Thermique (%);OK
+24 : aucune valeur stricte supplementaire TCO Thermique (%);OK
+24 : valeurs communes TCO Nucléaire (%);OK
+24 : aucune valeur stricte supplementaire TCO Nucléaire (%);OK
+24 : valeurs communes TCO Eolien (%);OK
+24 : aucune valeur stricte supplementaire TCO Eolien (%);OK
+24 : valeurs communes TCO Solaire (%);OK
+24 : aucune valeur stricte supplementaire TCO Solaire (%);OK
+24 : valeurs communes TCO Hydraulique (%);OK
+24 : aucune valeur stricte supplementaire TCO Hydraulique (%);OK
+24 : valeurs communes TCO Bioénergies (%);OK
+24 : aucune valeur stricte supplementaire TCO Bioénergies (%);OK
+24 : valeurs communes TCH Thermique (%);OK
+24 : aucune valeur stricte supplementaire TCH Thermique (%);OK
+24 : valeurs communes TCH Nucléaire (%);OK
+24 : aucune valeur stricte supplementaire TCH Nucléaire (%);OK
+24 : valeurs communes TCH Eolien (%);OK
+24 : aucune valeur stricte supplementaire TCH Eolien (%);OK
+24 : valeurs communes TCH Solaire (%);OK
+24 : aucune valeur stricte supplementaire TCH Solaire (%);OK
+24 : valeurs communes TCH Hydraulique (%);OK
+24 : aucune valeur stricte supplementaire TCH Hydraulique (%);OK
+24 : valeurs communes TCH Bioénergies (%);OK
+24 : aucune valeur stricte supplementaire TCH Bioénergies (%);OK
+24 : aucune mesure sur heures absentes;OK
+24 : eolien detaille absent avant 2024;OK
+27 : 87638 lignes conservees;OK
+27 : 10 creneaux manquants;OK
+27 : concordance registre manquants;OK
+27 : grille sans imputation;OK
+27 : 5 heures entierement absentes;OK
+27 : aucune heure partiellement presente;OK
+27 : couverture stricte <= principale;OK
+27 : agregation complete principale;OK
+27 : agregation complete stricte;OK
+27 : valeurs communes Consommation (MW);OK
+27 : aucune valeur stricte supplementaire Consommation (MW);OK
+27 : valeurs communes Thermique (MW);OK
+27 : aucune valeur stricte supplementaire Thermique (MW);OK
+27 : valeurs communes Nucléaire (MW);OK
+27 : aucune valeur stricte supplementaire Nucléaire (MW);OK
+27 : valeurs communes Eolien (MW);OK
+27 : aucune valeur stricte supplementaire Eolien (MW);OK
+27 : valeurs communes Solaire (MW);OK
+27 : aucune valeur stricte supplementaire Solaire (MW);OK
+27 : valeurs communes Hydraulique (MW);OK
+27 : aucune valeur stricte supplementaire Hydraulique (MW);OK
+27 : valeurs communes Pompage (MW);OK
+27 : aucune valeur stricte supplementaire Pompage (MW);OK
+27 : valeurs communes Bioénergies (MW);OK
+27 : aucune valeur stricte supplementaire Bioénergies (MW);OK
+27 : valeurs communes Ech. physiques (MW);OK
+27 : aucune valeur stricte supplementaire Ech. physiques (MW);OK
+27 : valeurs communes Eolien terrestre;OK
+27 : aucune valeur stricte supplementaire Eolien terrestre;OK
+27 : valeurs communes Eolien offshore;OK
+27 : aucune valeur stricte supplementaire Eolien offshore;OK
+27 : valeurs communes TCO Thermique (%);OK
+27 : aucune valeur stricte supplementaire TCO Thermique (%);OK
+27 : valeurs communes TCO Nucléaire (%);OK
+27 : aucune valeur stricte supplementaire TCO Nucléaire (%);OK
+27 : valeurs communes TCO Eolien (%);OK
+27 : aucune valeur stricte supplementaire TCO Eolien (%);OK
+27 : valeurs communes TCO Solaire (%);OK
+27 : aucune valeur stricte supplementaire TCO Solaire (%);OK
+27 : valeurs communes TCO Hydraulique (%);OK
+27 : aucune valeur stricte supplementaire TCO Hydraulique (%);OK
+27 : valeurs communes TCO Bioénergies (%);OK
+27 : aucune valeur stricte supplementaire TCO Bioénergies (%);OK
+27 : valeurs communes TCH Thermique (%);OK
+27 : aucune valeur stricte supplementaire TCH Thermique (%);OK
+27 : valeurs communes TCH Nucléaire (%);OK
+27 : aucune valeur stricte supplementaire TCH Nucléaire (%);OK
+27 : valeurs communes TCH Eolien (%);OK
+27 : aucune valeur stricte supplementaire TCH Eolien (%);OK
+27 : valeurs communes TCH Solaire (%);OK
+27 : aucune valeur stricte supplementaire TCH Solaire (%);OK
+27 : valeurs communes TCH Hydraulique (%);OK
+27 : aucune valeur stricte supplementaire TCH Hydraulique (%);OK
+27 : valeurs communes TCH Bioénergies (%);OK
+27 : aucune valeur stricte supplementaire TCH Bioénergies (%);OK
+27 : aucune mesure sur heures absentes;OK
+27 : eolien detaille absent avant 2024;OK
+28 : 87638 lignes conservees;OK
+28 : 10 creneaux manquants;OK
+28 : concordance registre manquants;OK
+28 : grille sans imputation;OK
+28 : 5 heures entierement absentes;OK
+28 : aucune heure partiellement presente;OK
+28 : couverture stricte <= principale;OK
+28 : agregation complete principale;OK
+28 : agregation complete stricte;OK
+28 : valeurs communes Consommation (MW);OK
+28 : aucune valeur stricte supplementaire Consommation (MW);OK
+28 : valeurs communes Thermique (MW);OK
+28 : aucune valeur stricte supplementaire Thermique (MW);OK
+28 : valeurs communes Nucléaire (MW);OK
+28 : aucune valeur stricte supplementaire Nucléaire (MW);OK
+28 : valeurs communes Eolien (MW);OK
+28 : aucune valeur stricte supplementaire Eolien (MW);OK
+28 : valeurs communes Solaire (MW);OK
+28 : aucune valeur stricte supplementaire Solaire (MW);OK
+28 : valeurs communes Hydraulique (MW);OK
+28 : aucune valeur stricte supplementaire Hydraulique (MW);OK
+28 : valeurs communes Pompage (MW);OK
+28 : aucune valeur stricte supplementaire Pompage (MW);OK
+28 : valeurs communes Bioénergies (MW);OK
+28 : aucune valeur stricte supplementaire Bioénergies (MW);OK
+28 : valeurs communes Ech. physiques (MW);OK
+28 : aucune valeur stricte supplementaire Ech. physiques (MW);OK
+28 : valeurs communes Eolien terrestre;OK
+28 : aucune valeur stricte supplementaire Eolien terrestre;OK
+28 : valeurs communes Eolien offshore;OK
+28 : aucune valeur stricte supplementaire Eolien offshore;OK
+28 : valeurs communes TCO Thermique (%);OK
+28 : aucune valeur stricte supplementaire TCO Thermique (%);OK
+28 : valeurs communes TCO Nucléaire (%);OK
+28 : aucune valeur stricte supplementaire TCO Nucléaire (%);OK
+28 : valeurs communes TCO Eolien (%);OK
+28 : aucune valeur stricte supplementaire TCO Eolien (%);OK
+28 : valeurs communes TCO Solaire (%);OK
+28 : aucune valeur stricte supplementaire TCO Solaire (%);OK
+28 : valeurs communes TCO Hydraulique (%);OK
+28 : aucune valeur stricte supplementaire TCO Hydraulique (%);OK
+28 : valeurs communes TCO Bioénergies (%);OK
+28 : aucune valeur stricte supplementaire TCO Bioénergies (%);OK
+28 : valeurs communes TCH Thermique (%);OK
+28 : aucune valeur stricte supplementaire TCH Thermique (%);OK
+28 : valeurs communes TCH Nucléaire (%);OK
+28 : aucune valeur stricte supplementaire TCH Nucléaire (%);OK
+28 : valeurs communes TCH Eolien (%);OK
+28 : aucune valeur stricte supplementaire TCH Eolien (%);OK
+28 : valeurs communes TCH Solaire (%);OK
+28 : aucune valeur stricte supplementaire TCH Solaire (%);OK
+28 : valeurs communes TCH Hydraulique (%);OK
+28 : aucune valeur stricte supplementaire TCH Hydraulique (%);OK
+28 : valeurs communes TCH Bioénergies (%);OK
+28 : aucune valeur stricte supplementaire TCH Bioénergies (%);OK
+28 : aucune mesure sur heures absentes;OK
+28 : eolien detaille absent avant 2024;OK
+32 : 87638 lignes conservees;OK
+32 : 10 creneaux manquants;OK
+32 : concordance registre manquants;OK
+32 : grille sans imputation;OK
+32 : 5 heures entierement absentes;OK
+32 : aucune heure partiellement presente;OK
+32 : couverture stricte <= principale;OK
+32 : agregation complete principale;OK
+32 : agregation complete stricte;OK
+32 : valeurs communes Consommation (MW);OK
+32 : aucune valeur stricte supplementaire Consommation (MW);OK
+32 : valeurs communes Thermique (MW);OK
+32 : aucune valeur stricte supplementaire Thermique (MW);OK
+32 : valeurs communes Nucléaire (MW);OK
+32 : aucune valeur stricte supplementaire Nucléaire (MW);OK
+32 : valeurs communes Eolien (MW);OK
+32 : aucune valeur stricte supplementaire Eolien (MW);OK
+32 : valeurs communes Solaire (MW);OK
+32 : aucune valeur stricte supplementaire Solaire (MW);OK
+32 : valeurs communes Hydraulique (MW);OK
+32 : aucune valeur stricte supplementaire Hydraulique (MW);OK
+32 : valeurs communes Pompage (MW);OK
+32 : aucune valeur stricte supplementaire Pompage (MW);OK
+32 : valeurs communes Bioénergies (MW);OK
+32 : aucune valeur stricte supplementaire Bioénergies (MW);OK
+32 : valeurs communes Ech. physiques (MW);OK
+32 : aucune valeur stricte supplementaire Ech. physiques (MW);OK
+32 : valeurs communes Eolien terrestre;OK
+32 : aucune valeur stricte supplementaire Eolien terrestre;OK
+32 : valeurs communes Eolien offshore;OK
+32 : aucune valeur stricte supplementaire Eolien offshore;OK
+32 : valeurs communes TCO Thermique (%);OK
+32 : aucune valeur stricte supplementaire TCO Thermique (%);OK
+32 : valeurs communes TCO Nucléaire (%);OK
+32 : aucune valeur stricte supplementaire TCO Nucléaire (%);OK
+32 : valeurs communes TCO Eolien (%);OK
+32 : aucune valeur stricte supplementaire TCO Eolien (%);OK
+32 : valeurs communes TCO Solaire (%);OK
+32 : aucune valeur stricte supplementaire TCO Solaire (%);OK
+32 : valeurs communes TCO Hydraulique (%);OK
+32 : aucune valeur stricte supplementaire TCO Hydraulique (%);OK
+32 : valeurs communes TCO Bioénergies (%);OK
+32 : aucune valeur stricte supplementaire TCO Bioénergies (%);OK
+32 : valeurs communes TCH Thermique (%);OK
+32 : aucune valeur stricte supplementaire TCH Thermique (%);OK
+32 : valeurs communes TCH Nucléaire (%);OK
+32 : aucune valeur stricte supplementaire TCH Nucléaire (%);OK
+32 : valeurs communes TCH Eolien (%);OK
+32 : aucune valeur stricte supplementaire TCH Eolien (%);OK
+32 : valeurs communes TCH Solaire (%);OK
+32 : aucune valeur stricte supplementaire TCH Solaire (%);OK
+32 : valeurs communes TCH Hydraulique (%);OK
+32 : aucune valeur stricte supplementaire TCH Hydraulique (%);OK
+32 : valeurs communes TCH Bioénergies (%);OK
+32 : aucune valeur stricte supplementaire TCH Bioénergies (%);OK
+32 : aucune mesure sur heures absentes;OK
+32 : eolien detaille absent avant 2024;OK
+44 : 87638 lignes conservees;OK
+44 : 10 creneaux manquants;OK
+44 : concordance registre manquants;OK
+44 : grille sans imputation;OK
+44 : 5 heures entierement absentes;OK
+44 : aucune heure partiellement presente;OK
+44 : couverture stricte <= principale;OK
+44 : agregation complete principale;OK
+44 : agregation complete stricte;OK
+44 : valeurs communes Consommation (MW);OK
+44 : aucune valeur stricte supplementaire Consommation (MW);OK
+44 : valeurs communes Thermique (MW);OK
+44 : aucune valeur stricte supplementaire Thermique (MW);OK
+44 : valeurs communes Nucléaire (MW);OK
+44 : aucune valeur stricte supplementaire Nucléaire (MW);OK
+44 : valeurs communes Eolien (MW);OK
+44 : aucune valeur stricte supplementaire Eolien (MW);OK
+44 : valeurs communes Solaire (MW);OK
+44 : aucune valeur stricte supplementaire Solaire (MW);OK
+44 : valeurs communes Hydraulique (MW);OK
+44 : aucune valeur stricte supplementaire Hydraulique (MW);OK
+44 : valeurs communes Pompage (MW);OK
+44 : aucune valeur stricte supplementaire Pompage (MW);OK
+44 : valeurs communes Bioénergies (MW);OK
+44 : aucune valeur stricte supplementaire Bioénergies (MW);OK
+44 : valeurs communes Ech. physiques (MW);OK
+44 : aucune valeur stricte supplementaire Ech. physiques (MW);OK
+44 : valeurs communes Eolien terrestre;OK
+44 : aucune valeur stricte supplementaire Eolien terrestre;OK
+44 : valeurs communes Eolien offshore;OK
+44 : aucune valeur stricte supplementaire Eolien offshore;OK
+44 : valeurs communes TCO Thermique (%);OK
+44 : aucune valeur stricte supplementaire TCO Thermique (%);OK
+44 : valeurs communes TCO Nucléaire (%);OK
+44 : aucune valeur stricte supplementaire TCO Nucléaire (%);OK
+44 : valeurs communes TCO Eolien (%);OK
+44 : aucune valeur stricte supplementaire TCO Eolien (%);OK
+44 : valeurs communes TCO Solaire (%);OK
+44 : aucune valeur stricte supplementaire TCO Solaire (%);OK
+44 : valeurs communes TCO Hydraulique (%);OK
+44 : aucune valeur stricte supplementaire TCO Hydraulique (%);OK
+44 : valeurs communes TCO Bioénergies (%);OK
+44 : aucune valeur stricte supplementaire TCO Bioénergies (%);OK
+44 : valeurs communes TCH Thermique (%);OK
+44 : aucune valeur stricte supplementaire TCH Thermique (%);OK
+44 : valeurs communes TCH Nucléaire (%);OK
+44 : aucune valeur stricte supplementaire TCH Nucléaire (%);OK
+44 : valeurs communes TCH Eolien (%);OK
+44 : aucune valeur stricte supplementaire TCH Eolien (%);OK
+44 : valeurs communes TCH Solaire (%);OK
+44 : aucune valeur stricte supplementaire TCH Solaire (%);OK
+44 : valeurs communes TCH Hydraulique (%);OK
+44 : aucune valeur stricte supplementaire TCH Hydraulique (%);OK
+44 : valeurs communes TCH Bioénergies (%);OK
+44 : aucune valeur stricte supplementaire TCH Bioénergies (%);OK
+44 : aucune mesure sur heures absentes;OK
+44 : eolien detaille absent avant 2024;OK
+52 : 87638 lignes conservees;OK
+52 : 10 creneaux manquants;OK
+52 : concordance registre manquants;OK
+52 : grille sans imputation;OK
+52 : 5 heures entierement absentes;OK
+52 : aucune heure partiellement presente;OK
+52 : couverture stricte <= principale;OK
+52 : agregation complete principale;OK
+52 : agregation complete stricte;OK
+52 : valeurs communes Consommation (MW);OK
+52 : aucune valeur stricte supplementaire Consommation (MW);OK
+52 : valeurs communes Thermique (MW);OK
+52 : aucune valeur stricte supplementaire Thermique (MW);OK
+52 : valeurs communes Nucléaire (MW);OK
+52 : aucune valeur stricte supplementaire Nucléaire (MW);OK
+52 : valeurs communes Eolien (MW);OK
+52 : aucune valeur stricte supplementaire Eolien (MW);OK
+52 : valeurs communes Solaire (MW);OK
+52 : aucune valeur stricte supplementaire Solaire (MW);OK
+52 : valeurs communes Hydraulique (MW);OK
+52 : aucune valeur stricte supplementaire Hydraulique (MW);OK
+52 : valeurs communes Pompage (MW);OK
+52 : aucune valeur stricte supplementaire Pompage (MW);OK
+52 : valeurs communes Bioénergies (MW);OK
+52 : aucune valeur stricte supplementaire Bioénergies (MW);OK
+52 : valeurs communes Ech. physiques (MW);OK
+52 : aucune valeur stricte supplementaire Ech. physiques (MW);OK
+52 : valeurs communes Eolien terrestre;OK
+52 : aucune valeur stricte supplementaire Eolien terrestre;OK
+52 : valeurs communes Eolien offshore;OK
+52 : aucune valeur stricte supplementaire Eolien offshore;OK
+52 : valeurs communes TCO Thermique (%);OK
+52 : aucune valeur stricte supplementaire TCO Thermique (%);OK
+52 : valeurs communes TCO Nucléaire (%);OK
+52 : aucune valeur stricte supplementaire TCO Nucléaire (%);OK
+52 : valeurs communes TCO Eolien (%);OK
+52 : aucune valeur stricte supplementaire TCO Eolien (%);OK
+52 : valeurs communes TCO Solaire (%);OK
+52 : aucune valeur stricte supplementaire TCO Solaire (%);OK
+52 : valeurs communes TCO Hydraulique (%);OK
+52 : aucune valeur stricte supplementaire TCO Hydraulique (%);OK
+52 : valeurs communes TCO Bioénergies (%);OK
+52 : aucune valeur stricte supplementaire TCO Bioénergies (%);OK
+52 : valeurs communes TCH Thermique (%);OK
+52 : aucune valeur stricte supplementaire TCH Thermique (%);OK
+52 : valeurs communes TCH Nucléaire (%);OK
+52 : aucune valeur stricte supplementaire TCH Nucléaire (%);OK
+52 : valeurs communes TCH Eolien (%);OK
+52 : aucune valeur stricte supplementaire TCH Eolien (%);OK
+52 : valeurs communes TCH Solaire (%);OK
+52 : aucune valeur stricte supplementaire TCH Solaire (%);OK
+52 : valeurs communes TCH Hydraulique (%);OK
+52 : aucune valeur stricte supplementaire TCH Hydraulique (%);OK
+52 : valeurs communes TCH Bioénergies (%);OK
+52 : aucune valeur stricte supplementaire TCH Bioénergies (%);OK
+52 : aucune mesure sur heures absentes;OK
+52 : eolien detaille absent avant 2024;OK
+53 : 87638 lignes conservees;OK
+53 : 10 creneaux manquants;OK
+53 : concordance registre manquants;OK
+53 : grille sans imputation;OK
+53 : 5 heures entierement absentes;OK
+53 : aucune heure partiellement presente;OK
+53 : couverture stricte <= principale;OK
+53 : agregation complete principale;OK
+53 : agregation complete stricte;OK
+53 : valeurs communes Consommation (MW);OK
+53 : aucune valeur stricte supplementaire Consommation (MW);OK
+53 : valeurs communes Thermique (MW);OK
+53 : aucune valeur stricte supplementaire Thermique (MW);OK
+53 : valeurs communes Nucléaire (MW);OK
+53 : aucune valeur stricte supplementaire Nucléaire (MW);OK
+53 : valeurs communes Eolien (MW);OK
+53 : aucune valeur stricte supplementaire Eolien (MW);OK
+53 : valeurs communes Solaire (MW);OK
+53 : aucune valeur stricte supplementaire Solaire (MW);OK
+53 : valeurs communes Hydraulique (MW);OK
+53 : aucune valeur stricte supplementaire Hydraulique (MW);OK
+53 : valeurs communes Pompage (MW);OK
+53 : aucune valeur stricte supplementaire Pompage (MW);OK
+53 : valeurs communes Bioénergies (MW);OK
+53 : aucune valeur stricte supplementaire Bioénergies (MW);OK
+53 : valeurs communes Ech. physiques (MW);OK
+53 : aucune valeur stricte supplementaire Ech. physiques (MW);OK
+53 : valeurs communes Eolien terrestre;OK
+53 : aucune valeur stricte supplementaire Eolien terrestre;OK
+53 : valeurs communes Eolien offshore;OK
+53 : aucune valeur stricte supplementaire Eolien offshore;OK
+53 : valeurs communes TCO Thermique (%);OK
+53 : aucune valeur stricte supplementaire TCO Thermique (%);OK
+53 : valeurs communes TCO Nucléaire (%);OK
+53 : aucune valeur stricte supplementaire TCO Nucléaire (%);OK
+53 : valeurs communes TCO Eolien (%);OK
+53 : aucune valeur stricte supplementaire TCO Eolien (%);OK
+53 : valeurs communes TCO Solaire (%);OK
+53 : aucune valeur stricte supplementaire TCO Solaire (%);OK
+53 : valeurs communes TCO Hydraulique (%);OK
+53 : aucune valeur stricte supplementaire TCO Hydraulique (%);OK
+53 : valeurs communes TCO Bioénergies (%);OK
+53 : aucune valeur stricte supplementaire TCO Bioénergies (%);OK
+53 : valeurs communes TCH Thermique (%);OK
+53 : aucune valeur stricte supplementaire TCH Thermique (%);OK
+53 : valeurs communes TCH Nucléaire (%);OK
+53 : aucune valeur stricte supplementaire TCH Nucléaire (%);OK
+53 : valeurs communes TCH Eolien (%);OK
+53 : aucune valeur stricte supplementaire TCH Eolien (%);OK
+53 : valeurs communes TCH Solaire (%);OK
+53 : aucune valeur stricte supplementaire TCH Solaire (%);OK
+53 : valeurs communes TCH Hydraulique (%);OK
+53 : aucune valeur stricte supplementaire TCH Hydraulique (%);OK
+53 : valeurs communes TCH Bioénergies (%);OK
+53 : aucune valeur stricte supplementaire TCH Bioénergies (%);OK
+53 : aucune mesure sur heures absentes;OK
+53 : eolien detaille absent avant 2024;OK
+75 : 87638 lignes conservees;OK
+75 : 10 creneaux manquants;OK
+75 : concordance registre manquants;OK
+75 : grille sans imputation;OK
+75 : 5 heures entierement absentes;OK
+75 : aucune heure partiellement presente;OK
+75 : couverture stricte <= principale;OK
+75 : agregation complete principale;OK
+75 : agregation complete stricte;OK
+75 : valeurs communes Consommation (MW);OK
+75 : aucune valeur stricte supplementaire Consommation (MW);OK
+75 : valeurs communes Thermique (MW);OK
+75 : aucune valeur stricte supplementaire Thermique (MW);OK
+75 : valeurs communes Nucléaire (MW);OK
+75 : aucune valeur stricte supplementaire Nucléaire (MW);OK
+75 : valeurs communes Eolien (MW);OK
+75 : aucune valeur stricte supplementaire Eolien (MW);OK
+75 : valeurs communes Solaire (MW);OK
+75 : aucune valeur stricte supplementaire Solaire (MW);OK
+75 : valeurs communes Hydraulique (MW);OK
+75 : aucune valeur stricte supplementaire Hydraulique (MW);OK
+75 : valeurs communes Pompage (MW);OK
+75 : aucune valeur stricte supplementaire Pompage (MW);OK
+75 : valeurs communes Bioénergies (MW);OK
+75 : aucune valeur stricte supplementaire Bioénergies (MW);OK
+75 : valeurs communes Ech. physiques (MW);OK
+75 : aucune valeur stricte supplementaire Ech. physiques (MW);OK
+75 : valeurs communes Eolien terrestre;OK
+75 : aucune valeur stricte supplementaire Eolien terrestre;OK
+75 : valeurs communes Eolien offshore;OK
+75 : aucune valeur stricte supplementaire Eolien offshore;OK
+75 : valeurs communes TCO Thermique (%);OK
+75 : aucune valeur stricte supplementaire TCO Thermique (%);OK
+75 : valeurs communes TCO Nucléaire (%);OK
+75 : aucune valeur stricte supplementaire TCO Nucléaire (%);OK
+75 : valeurs communes TCO Eolien (%);OK
+75 : aucune valeur stricte supplementaire TCO Eolien (%);OK
+75 : valeurs communes TCO Solaire (%);OK
+75 : aucune valeur stricte supplementaire TCO Solaire (%);OK
+75 : valeurs communes TCO Hydraulique (%);OK
+75 : aucune valeur stricte supplementaire TCO Hydraulique (%);OK
+75 : valeurs communes TCO Bioénergies (%);OK
+75 : aucune valeur stricte supplementaire TCO Bioénergies (%);OK
+75 : valeurs communes TCH Thermique (%);OK
+75 : aucune valeur stricte supplementaire TCH Thermique (%);OK
+75 : valeurs communes TCH Nucléaire (%);OK
+75 : aucune valeur stricte supplementaire TCH Nucléaire (%);OK
+75 : valeurs communes TCH Eolien (%);OK
+75 : aucune valeur stricte supplementaire TCH Eolien (%);OK
+75 : valeurs communes TCH Solaire (%);OK
+75 : aucune valeur stricte supplementaire TCH Solaire (%);OK
+75 : valeurs communes TCH Hydraulique (%);OK
+75 : aucune valeur stricte supplementaire TCH Hydraulique (%);OK
+75 : valeurs communes TCH Bioénergies (%);OK
+75 : aucune valeur stricte supplementaire TCH Bioénergies (%);OK
+75 : aucune mesure sur heures absentes;OK
+75 : eolien detaille absent avant 2024;OK
+76 : 87638 lignes conservees;OK
+76 : 10 creneaux manquants;OK
+76 : concordance registre manquants;OK
+76 : grille sans imputation;OK
+76 : 5 heures entierement absentes;OK
+76 : aucune heure partiellement presente;OK
+76 : couverture stricte <= principale;OK
+76 : agregation complete principale;OK
+76 : agregation complete stricte;OK
+76 : valeurs communes Consommation (MW);OK
+76 : aucune valeur stricte supplementaire Consommation (MW);OK
+76 : valeurs communes Thermique (MW);OK
+76 : aucune valeur stricte supplementaire Thermique (MW);OK
+76 : valeurs communes Nucléaire (MW);OK
+76 : aucune valeur stricte supplementaire Nucléaire (MW);OK
+76 : valeurs communes Eolien (MW);OK
+76 : aucune valeur stricte supplementaire Eolien (MW);OK
+76 : valeurs communes Solaire (MW);OK
+76 : aucune valeur stricte supplementaire Solaire (MW);OK
+76 : valeurs communes Hydraulique (MW);OK
+76 : aucune valeur stricte supplementaire Hydraulique (MW);OK
+76 : valeurs communes Pompage (MW);OK
+76 : aucune valeur stricte supplementaire Pompage (MW);OK
+76 : valeurs communes Bioénergies (MW);OK
+76 : aucune valeur stricte supplementaire Bioénergies (MW);OK
+76 : valeurs communes Ech. physiques (MW);OK
+76 : aucune valeur stricte supplementaire Ech. physiques (MW);OK
+76 : valeurs communes Eolien terrestre;OK
+76 : aucune valeur stricte supplementaire Eolien terrestre;OK
+76 : valeurs communes Eolien offshore;OK
+76 : aucune valeur stricte supplementaire Eolien offshore;OK
+76 : valeurs communes TCO Thermique (%);OK
+76 : aucune valeur stricte supplementaire TCO Thermique (%);OK
+76 : valeurs communes TCO Nucléaire (%);OK
+76 : aucune valeur stricte supplementaire TCO Nucléaire (%);OK
+76 : valeurs communes TCO Eolien (%);OK
+76 : aucune valeur stricte supplementaire TCO Eolien (%);OK
+76 : valeurs communes TCO Solaire (%);OK
+76 : aucune valeur stricte supplementaire TCO Solaire (%);OK
+76 : valeurs communes TCO Hydraulique (%);OK
+76 : aucune valeur stricte supplementaire TCO Hydraulique (%);OK
+76 : valeurs communes TCO Bioénergies (%);OK
+76 : aucune valeur stricte supplementaire TCO Bioénergies (%);OK
+76 : valeurs communes TCH Thermique (%);OK
+76 : aucune valeur stricte supplementaire TCH Thermique (%);OK
+76 : valeurs communes TCH Nucléaire (%);OK
+76 : aucune valeur stricte supplementaire TCH Nucléaire (%);OK
+76 : valeurs communes TCH Eolien (%);OK
+76 : aucune valeur stricte supplementaire TCH Eolien (%);OK
+76 : valeurs communes TCH Solaire (%);OK
+76 : aucune valeur stricte supplementaire TCH Solaire (%);OK
+76 : valeurs communes TCH Hydraulique (%);OK
+76 : aucune valeur stricte supplementaire TCH Hydraulique (%);OK
+76 : valeurs communes TCH Bioénergies (%);OK
+76 : aucune valeur stricte supplementaire TCH Bioénergies (%);OK
+76 : aucune mesure sur heures absentes;OK
+76 : eolien detaille absent avant 2024;OK
+84 : 87638 lignes conservees;OK
+84 : 10 creneaux manquants;OK
+84 : concordance registre manquants;OK
+84 : grille sans imputation;OK
+84 : 5 heures entierement absentes;OK
+84 : aucune heure partiellement presente;OK
+84 : couverture stricte <= principale;OK
+84 : agregation complete principale;OK
+84 : agregation complete stricte;OK
+84 : valeurs communes Consommation (MW);OK
+84 : aucune valeur stricte supplementaire Consommation (MW);OK
+84 : valeurs communes Thermique (MW);OK
+84 : aucune valeur stricte supplementaire Thermique (MW);OK
+84 : valeurs communes Nucléaire (MW);OK
+84 : aucune valeur stricte supplementaire Nucléaire (MW);OK
+84 : valeurs communes Eolien (MW);OK
+84 : aucune valeur stricte supplementaire Eolien (MW);OK
+84 : valeurs communes Solaire (MW);OK
+84 : aucune valeur stricte supplementaire Solaire (MW);OK
+84 : valeurs communes Hydraulique (MW);OK
+84 : aucune valeur stricte supplementaire Hydraulique (MW);OK
+84 : valeurs communes Pompage (MW);OK
+84 : aucune valeur stricte supplementaire Pompage (MW);OK
+84 : valeurs communes Bioénergies (MW);OK
+84 : aucune valeur stricte supplementaire Bioénergies (MW);OK
+84 : valeurs communes Ech. physiques (MW);OK
+84 : aucune valeur stricte supplementaire Ech. physiques (MW);OK
+84 : valeurs communes Eolien terrestre;OK
+84 : aucune valeur stricte supplementaire Eolien terrestre;OK
+84 : valeurs communes Eolien offshore;OK
+84 : aucune valeur stricte supplementaire Eolien offshore;OK
+84 : valeurs communes TCO Thermique (%);OK
+84 : aucune valeur stricte supplementaire TCO Thermique (%);OK
+84 : valeurs communes TCO Nucléaire (%);OK
+84 : aucune valeur stricte supplementaire TCO Nucléaire (%);OK
+84 : valeurs communes TCO Eolien (%);OK
+84 : aucune valeur stricte supplementaire TCO Eolien (%);OK
+84 : valeurs communes TCO Solaire (%);OK
+84 : aucune valeur stricte supplementaire TCO Solaire (%);OK
+84 : valeurs communes TCO Hydraulique (%);OK
+84 : aucune valeur stricte supplementaire TCO Hydraulique (%);OK
+84 : valeurs communes TCO Bioénergies (%);OK
+84 : aucune valeur stricte supplementaire TCO Bioénergies (%);OK
+84 : valeurs communes TCH Thermique (%);OK
+84 : aucune valeur stricte supplementaire TCH Thermique (%);OK
+84 : valeurs communes TCH Nucléaire (%);OK
+84 : aucune valeur stricte supplementaire TCH Nucléaire (%);OK
+84 : valeurs communes TCH Eolien (%);OK
+84 : aucune valeur stricte supplementaire TCH Eolien (%);OK
+84 : valeurs communes TCH Solaire (%);OK
+84 : aucune valeur stricte supplementaire TCH Solaire (%);OK
+84 : valeurs communes TCH Hydraulique (%);OK
+84 : aucune valeur stricte supplementaire TCH Hydraulique (%);OK
+84 : valeurs communes TCH Bioénergies (%);OK
+84 : aucune valeur stricte supplementaire TCH Bioénergies (%);OK
+84 : aucune mesure sur heures absentes;OK
+84 : eolien detaille absent avant 2024;OK
+93 : 87638 lignes conservees;OK
+93 : 10 creneaux manquants;OK
+93 : concordance registre manquants;OK
+93 : grille sans imputation;OK
+93 : 5 heures entierement absentes;OK
+93 : aucune heure partiellement presente;OK
+93 : couverture stricte <= principale;OK
+93 : agregation complete principale;OK
+93 : agregation complete stricte;OK
+93 : valeurs communes Consommation (MW);OK
+93 : aucune valeur stricte supplementaire Consommation (MW);OK
+93 : valeurs communes Thermique (MW);OK
+93 : aucune valeur stricte supplementaire Thermique (MW);OK
+93 : valeurs communes Nucléaire (MW);OK
+93 : aucune valeur stricte supplementaire Nucléaire (MW);OK
+93 : valeurs communes Eolien (MW);OK
+93 : aucune valeur stricte supplementaire Eolien (MW);OK
+93 : valeurs communes Solaire (MW);OK
+93 : aucune valeur stricte supplementaire Solaire (MW);OK
+93 : valeurs communes Hydraulique (MW);OK
+93 : aucune valeur stricte supplementaire Hydraulique (MW);OK
+93 : valeurs communes Pompage (MW);OK
+93 : aucune valeur stricte supplementaire Pompage (MW);OK
+93 : valeurs communes Bioénergies (MW);OK
+93 : aucune valeur stricte supplementaire Bioénergies (MW);OK
+93 : valeurs communes Ech. physiques (MW);OK
+93 : aucune valeur stricte supplementaire Ech. physiques (MW);OK
+93 : valeurs communes Eolien terrestre;OK
+93 : aucune valeur stricte supplementaire Eolien terrestre;OK
+93 : valeurs communes Eolien offshore;OK
+93 : aucune valeur stricte supplementaire Eolien offshore;OK
+93 : valeurs communes TCO Thermique (%);OK
+93 : aucune valeur stricte supplementaire TCO Thermique (%);OK
+93 : valeurs communes TCO Nucléaire (%);OK
+93 : aucune valeur stricte supplementaire TCO Nucléaire (%);OK
+93 : valeurs communes TCO Eolien (%);OK
+93 : aucune valeur stricte supplementaire TCO Eolien (%);OK
+93 : valeurs communes TCO Solaire (%);OK
+93 : aucune valeur stricte supplementaire TCO Solaire (%);OK
+93 : valeurs communes TCO Hydraulique (%);OK
+93 : aucune valeur stricte supplementaire TCO Hydraulique (%);OK
+93 : valeurs communes TCO Bioénergies (%);OK
+93 : aucune valeur stricte supplementaire TCO Bioénergies (%);OK
+93 : valeurs communes TCH Thermique (%);OK
+93 : aucune valeur stricte supplementaire TCH Thermique (%);OK
+93 : valeurs communes TCH Nucléaire (%);OK
+93 : aucune valeur stricte supplementaire TCH Nucléaire (%);OK
+93 : valeurs communes TCH Eolien (%);OK
+93 : aucune valeur stricte supplementaire TCH Eolien (%);OK
+93 : valeurs communes TCH Solaire (%);OK
+93 : aucune valeur stricte supplementaire TCH Solaire (%);OK
+93 : valeurs communes TCH Hydraulique (%);OK
+93 : aucune valeur stricte supplementaire TCH Hydraulique (%);OK
+93 : valeurs communes TCH Bioénergies (%);OK
+93 : aucune valeur stricte supplementaire TCH Bioénergies (%);OK
+93 : aucune mesure sur heures absentes;OK
+93 : eolien detaille absent avant 2024;OK
+179 reserves effectivement appliquees;OK
+120 creneaux manquants conserves;OK
+60 couples region-heure entierement absents;OK
+276 syntheses region-variable;OK
+525888 lignes : principale;OK
+Cle region-heure unique : principale;OK
+43824 heures par region : principale;OK
+12 regions exactes : principale;OK
+Correspondance des horodatages : principale;OK
+Correspondance des identifiants horaires : principale;OK
+525888 lignes : stricte;OK
+Cle region-heure unique : stricte;OK
+43824 heures par region : stricte;OK
+12 regions exactes : stricte;OK
+Correspondance des horodatages : stricte;OK
+Correspondance des identifiants horaires : stricte;OK
+525888 lignes : qualite;OK
+Cle region-heure unique : qualite;OK
+43824 heures par region : qualite;OK
+12 regions exactes : qualite;OK
+Correspondance des horodatages : qualite;OK
+Correspondance des identifiants horaires : qualite;OK
+Cles principale et stricte identiques;OK
+Cles principale et qualite identiques;OK
+29 variables et indicateurs analytiques;OK
+Coherence finale principale-stricte : Consommation (MW);OK
+Coherence finale principale-stricte : Thermique (MW);OK
+Coherence finale principale-stricte : Nucléaire (MW);OK
+Coherence finale principale-stricte : Eolien (MW);OK
+Coherence finale principale-stricte : Solaire (MW);OK
+Coherence finale principale-stricte : Hydraulique (MW);OK
+Coherence finale principale-stricte : Pompage (MW);OK
+Coherence finale principale-stricte : Bioénergies (MW);OK
+Coherence finale principale-stricte : Ech. physiques (MW);OK
+Coherence finale principale-stricte : Eolien terrestre;OK
+Coherence finale principale-stricte : Eolien offshore;OK
+Coherence finale principale-stricte : TCO Thermique (%);OK
+Coherence finale principale-stricte : TCO Nucléaire (%);OK
+Coherence finale principale-stricte : TCO Eolien (%);OK
+Coherence finale principale-stricte : TCO Solaire (%);OK
+Coherence finale principale-stricte : TCO Hydraulique (%);OK
+Coherence finale principale-stricte : TCO Bioénergies (%);OK
+Coherence finale principale-stricte : TCH Thermique (%);OK
+Coherence finale principale-stricte : TCH Nucléaire (%);OK
+Coherence finale principale-stricte : TCH Eolien (%);OK
+Coherence finale principale-stricte : TCH Solaire (%);OK
+Coherence finale principale-stricte : TCH Hydraulique (%);OK
+Coherence finale principale-stricte : TCH Bioénergies (%);OK
+Coherence finale principale-stricte : Production_totale_calculee (MW);OK
+Coherence finale principale-stricte : Production_renouvelable_calculee (MW);OK
+Coherence finale principale-stricte : Consommation_estimee (MWh);OK
+Coherence finale principale-stricte : Production_estimee (MWh);OK
+Coherence finale principale-stricte : Production_renouvelable_estimee (MWh);OK
+Coherence finale principale-stricte : Part_renouvelable_calculee (%);OK
+120 syntheses annuelles regionales;OK
+60 syntheses annuelles par version;OK
+Entree intacte : eco2mix-regional-cons-def.csv;OK
+Entree intacte : dim_calendrier_horaire.csv;OK
+Entree intacte : dim_region.csv;OK
+Entree intacte : bilan_referentiels_communs.csv;OK
+Entree intacte : politique_qualite_ds02_v1.csv;OK
+Entree intacte : qualification_finale_variables_ds02.csv;OK
+Entree intacte : bilan_cloture_audit_ds02.csv;OK
+Entree intacte : registre_decisions_temporelles_rte_valide.csv;OK
+Entree intacte : registre_creneaux_manquants_rte_valide.csv;OK
+Entree intacte : registre_reserves_variables_rte.csv;OK
+Entree intacte : bilan_cloture_temporelle_rte.csv;OK
+Entree intacte : bilan_preparation_ds01.csv;OK
+Absence de conflit : ds02_regional_horaire_principal.csv;OK
+Absence de conflit : ds02_regional_horaire_strict.csv;OK
+Absence de conflit : ds02_qualite_horaire.csv;OK
+Absence de conflit : referentiel_variables_preparees_ds02.csv;OK
+Absence de conflit : journal_lecture_preparation_ds02.csv;OK
+Absence de conflit : journal_agregation_horaire_ds02.csv;OK
+Absence de conflit : journal_application_reserves_ds02.csv;OK
+Absence de conflit : couverture_horaire_preparee_ds02.csv;OK
+Absence de conflit : variables_exclues_preparation_ds02.csv;OK
+Absence de conflit : synthese_annuelle_preparee_ds02.csv;OK
+Absence de conflit : conventions_preparation_ds02.csv;OK
+Absence de conflit : integrite_preparation_ds02.csv;OK
+Export conforme : ds02_regional_horaire_principal.csv;OK
+Nombre de lignes exportees : ds02_regional_horaire_principal.csv;OK
+Export conforme : ds02_regional_horaire_strict.csv;OK
+Nombre de lignes exportees : ds02_regional_horaire_strict.csv;OK
+Export conforme : ds02_qualite_horaire.csv;OK
+Nombre de lignes exportees : ds02_qualite_horaire.csv;OK
+Export conforme : referentiel_variables_preparees_ds02.csv;OK
+Nombre de lignes exportees : referentiel_variables_preparees_ds02.csv;OK
+Export conforme : journal_lecture_preparation_ds02.csv;OK
+Nombre de lignes exportees : journal_lecture_preparation_ds02.csv;OK
+Export conforme : journal_agregation_horaire_ds02.csv;OK
+Nombre de lignes exportees : journal_agregation_horaire_ds02.csv;OK
+Export conforme : journal_application_reserves_ds02.csv;OK
+Nombre de lignes exportees : journal_application_reserves_ds02.csv;OK
+Export conforme : couverture_horaire_preparee_ds02.csv;OK
+Nombre de lignes exportees : couverture_horaire_preparee_ds02.csv;OK
+Export conforme : variables_exclues_preparation_ds02.csv;OK
+Nombre de lignes exportees : variables_exclues_preparation_ds02.csv;OK
+Export conforme : synthese_annuelle_preparee_ds02.csv;OK
+Nombre de lignes exportees : synthese_annuelle_preparee_ds02.csv;OK
+Export conforme : conventions_preparation_ds02.csv;OK
+Nombre de lignes exportees : conventions_preparation_ds02.csv;OK
+Export conforme : integrite_preparation_ds02.csv;OK
+Nombre de lignes exportees : integrite_preparation_ds02.csv;OK

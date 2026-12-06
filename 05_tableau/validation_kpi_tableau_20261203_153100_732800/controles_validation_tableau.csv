@@ -1,0 +1,17 @@
+﻿controle;statut;detail
+Structure Excel national;OK;10 lignes, 12 KPI
+Structure Excel regional;OK;120 lignes, 14 KPI
+Transaction MySQL en lecture seule;OK;Connexion et transaction ouvertes
+Referentiel des regions;OK;12 regions
+Recalcul SQL national;OK;10 combinaisons
+Recalcul SQL regional;OK;120 combinaisons
+Exhaustivite des cles Excel national;OK;10 cles
+Exhaustivite des cles MySQL national;OK;10 cles
+Correspondance des cles national;OK;Excel=10, MySQL=10
+Comparaison numerique national;OK;120 valeurs, 0 ecarts
+Exhaustivite des cles Excel regional;OK;120 cles
+Exhaustivite des cles MySQL regional;OK;120 cles
+Correspondance des cles regional;OK;Excel=120, MySQL=120
+Comparaison numerique regional;OK;1680 valeurs, 0 ecarts
+Nombre total de valeurs comparees;OK;1800
+Exhaustivite des 26 KPI;OK;26 KPI

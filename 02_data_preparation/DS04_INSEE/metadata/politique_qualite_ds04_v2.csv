@@ -1,0 +1,9 @@
+﻿id_regle;regle;decision;version;decision_historique;regle_historique;statut_politique;modification_source;imputation_autorisee
+INSEE_R01;Conserver les populations totales officielles;RETENIR_COLONNE_G;DS04_QUALITE_V2.0;RETENIR_COLONNE_G;Conserver les populations totales officielles;VALIDEE;False;False
+INSEE_R02;Limiter le perimetre analytique a 2021-2025;FILTRER_ANNEES;DS04_QUALITE_V2.0;FILTRER_ANNEES;Limiter le perimetre analytique a 2021-2025;VALIDEE;False;False
+INSEE_R03;Harmoniser les regions avec DS02;RETENIR_12_REGIONS;DS04_QUALITE_V2.0;RETENIR_12_REGIONS;Harmoniser les regions avec DS02;VALIDEE;False;False
+INSEE_R04;Controler les totaux par age et sexe;VERIFIER_SANS_CORRIGER;DS04_QUALITE_V2.0;VERIFIER_SANS_CORRIGER;Controler les totaux par age et sexe;VALIDEE;False;False
+INSEE_R05;Qualifier les estimations selon les mentions officielles des cellules A28;DEFINITIF_2021_2023_PROVISOIRE_2024_2025;DS04_QUALITE_V2.0;NON_CONFIRME_SANS_PREUVE;Ne pas inventer le statut des estimations;VALIDEE;False;False
+INSEE_R06;Population annuelle non additive dans le temps;INTERDIRE_SOMME_SUR_LES_HEURES;DS04_QUALITE_V2.0;INTERDIRE_SOMME_SUR_LES_HEURES;Population annuelle non additive dans le temps;VALIDEE;False;False
+INSEE_R07;Conserver les donnees sources;AUCUNE_MODIFICATION_NI_IMPUTATION;DS04_QUALITE_V2.0;AUCUNE_MODIFICATION_NI_IMPUTATION;Conserver les donnees sources;VALIDEE;False;False
+INSEE_R08;Incoherence documentaire 60-69 contre 60-74 ans;CONSIGNER_SANS_MODIFIER_SOURCE;DS04_QUALITE_V2.0;CONSIGNER_SANS_MODIFIER_SOURCE;Incoherence documentaire 60-69 contre 60-74 ans;VALIDEE;False;False

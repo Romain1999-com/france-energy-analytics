@@ -1,0 +1,298 @@
+﻿collection_source;champ_csv;champ_bson;type_bson;table_sql;colonne_sql;type_sql_propose;nullable_source;nombre_null;nombre_non_null;cle_metier_source;id_mode
+energie_nationale_principal;id_heure;id_heure;int32;fait_energie_nationale;id_heure;INT;False;0;43824;True;1
+energie_nationale_principal;date_heure_utc;date_heure_utc;date;fait_energie_nationale;date_heure_utc;DATETIME(3);False;0;43824;False;1
+energie_nationale_principal;annee;annee;int32;fait_energie_nationale;annee;INT;False;0;43824;False;1
+energie_nationale_principal;energie_Consommation (MW);energie_consommation_mw;double;fait_energie_nationale;energie_consommation_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Prévision J-1 (MW);energie_prevision_j_1_mw;double;fait_energie_nationale;energie_prevision_j_1_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Prévision J (MW);energie_prevision_j_mw;double;fait_energie_nationale;energie_prevision_j_mw;DOUBLE;True;53;43771;False;1
+energie_nationale_principal;energie_Fioul (MW);energie_fioul_mw;double;fait_energie_nationale;energie_fioul_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Charbon (MW);energie_charbon_mw;double;fait_energie_nationale;energie_charbon_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Gaz (MW);energie_gaz_mw;double;fait_energie_nationale;energie_gaz_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Nucléaire (MW);energie_nucleaire_mw;double;fait_energie_nationale;energie_nucleaire_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Eolien (MW);energie_eolien_mw;double;fait_energie_nationale;energie_eolien_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Solaire (MW);energie_solaire_mw;double;fait_energie_nationale;energie_solaire_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Hydraulique (MW);energie_hydraulique_mw;double;fait_energie_nationale;energie_hydraulique_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Pompage (MW);energie_pompage_mw;double;fait_energie_nationale;energie_pompage_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Bioénergies (MW);energie_bioenergies_mw;double;fait_energie_nationale;energie_bioenergies_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Ech. physiques (MW);energie_ech_physiques_mw;double;fait_energie_nationale;energie_ech_physiques_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Taux de CO2 (g/kWh);energie_taux_de_co2_g_kwh;double;fait_energie_nationale;energie_taux_de_co2_g_kwh;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Ech. comm. Angleterre (MW);energie_ech_comm_angleterre_mw;double;fait_energie_nationale;energie_ech_comm_angleterre_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Ech. comm. Espagne (MW);energie_ech_comm_espagne_mw;double;fait_energie_nationale;energie_ech_comm_espagne_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Ech. comm. Italie (MW);energie_ech_comm_italie_mw;double;fait_energie_nationale;energie_ech_comm_italie_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Ech. comm. Suisse (MW);energie_ech_comm_suisse_mw;double;fait_energie_nationale;energie_ech_comm_suisse_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Ech. comm. Allemagne-Belgique (MW);energie_ech_comm_allemagne_belgique_mw;double;fait_energie_nationale;energie_ech_comm_allemagne_belgique_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Fioul - TAC (MW);energie_fioul_tac_mw;double;fait_energie_nationale;energie_fioul_tac_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Fioul - Cogénération (MW);energie_fioul_cogeneration_mw;double;fait_energie_nationale;energie_fioul_cogeneration_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Fioul - Autres (MW);energie_fioul_autres_mw;double;fait_energie_nationale;energie_fioul_autres_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Gaz - TAC (MW);energie_gaz_tac_mw;double;fait_energie_nationale;energie_gaz_tac_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Gaz - Cogénération (MW);energie_gaz_cogeneration_mw;double;fait_energie_nationale;energie_gaz_cogeneration_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Gaz - CCG (MW);energie_gaz_ccg_mw;double;fait_energie_nationale;energie_gaz_ccg_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Gaz - Autres (MW);energie_gaz_autres_mw;double;fait_energie_nationale;energie_gaz_autres_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Hydraulique - Fil de l'eau + éclusée (MW);energie_hydraulique_fil_de_l_eau_eclusee_mw;double;fait_energie_nationale;energie_hydraulique_fil_de_l_eau_eclusee_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Hydraulique - Lacs (MW);energie_hydraulique_lacs_mw;double;fait_energie_nationale;energie_hydraulique_lacs_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Hydraulique - STEP turbinage (MW);energie_hydraulique_step_turbinage_mw;double;fait_energie_nationale;energie_hydraulique_step_turbinage_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Bioénergies - Déchets (MW);energie_bioenergies_dechets_mw;double;fait_energie_nationale;energie_bioenergies_dechets_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Bioénergies - Biomasse (MW);energie_bioenergies_biomasse_mw;double;fait_energie_nationale;energie_bioenergies_biomasse_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Bioénergies - Biogaz (MW);energie_bioenergies_biogaz_mw;double;fait_energie_nationale;energie_bioenergies_biogaz_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Thermique_calcule (MW);energie_thermique_calcule_mw;double;fait_energie_nationale;energie_thermique_calcule_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Production_totale_calculee (MW);energie_production_totale_calculee_mw;double;fait_energie_nationale;energie_production_totale_calculee_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Production_renouvelable_calculee (MW);energie_production_renouvelable_calculee_mw;double;fait_energie_nationale;energie_production_renouvelable_calculee_mw;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Consommation_estimee (MWh);energie_consommation_estimee_mwh;double;fait_energie_nationale;energie_consommation_estimee_mwh;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Production_estimee (MWh);energie_production_estimee_mwh;double;fait_energie_nationale;energie_production_estimee_mwh;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Production_renouvelable_estimee (MWh);energie_production_renouvelable_estimee_mwh;double;fait_energie_nationale;energie_production_renouvelable_estimee_mwh;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;energie_Part_renouvelable_calculee (%);energie_part_renouvelable_calculee;double;fait_energie_nationale;energie_part_renouvelable_calculee;DOUBLE;True;5;43819;False;1
+energie_nationale_principal;meteo_T;meteo_t;double;fait_energie_nationale;meteo_t;DOUBLE;False;0;43824;False;1
+energie_nationale_principal;meteo_TN;meteo_tn;double;fait_energie_nationale;meteo_tn;DOUBLE;False;0;43824;False;1
+energie_nationale_principal;meteo_TX;meteo_tx;double;fait_energie_nationale;meteo_tx;DOUBLE;False;0;43824;False;1
+energie_nationale_principal;meteo_RR1;meteo_rr1;double;fait_energie_nationale;meteo_rr1;DOUBLE;False;0;43824;False;1
+energie_nationale_principal;meteo_FF;meteo_ff;double;fait_energie_nationale;meteo_ff;DOUBLE;False;0;43824;False;1
+energie_nationale_principal;meteo_DD;meteo_dd;double;fait_energie_nationale;meteo_dd;DOUBLE;False;0;43824;False;1
+energie_nationale_principal;meteo_GLO;meteo_glo;double;fait_energie_nationale;meteo_glo;DOUBLE;True;40183;3641;False;1
+energie_nationale_principal;meteo_INS;meteo_ins;double;fait_energie_nationale;meteo_ins;DOUBLE;True;41137;2687;False;1
+energie_nationale_principal;meteo_U;meteo_u;double;fait_energie_nationale;meteo_u;DOUBLE;False;0;43824;False;1
+energie_nationale_principal;meteo_TD;meteo_td;double;fait_energie_nationale;meteo_td;DOUBLE;False;0;43824;False;1
+energie_nationale_principal;meteo_FXI;meteo_fxi;double;fait_energie_nationale;meteo_fxi;DOUBLE;False;0;43824;False;1
+energie_nationale_principal;meteo_FXY;meteo_fxy;double;fait_energie_nationale;meteo_fxy;DOUBLE;False;0;43824;False;1
+energie_nationale_principal;meteo_PSTAT;meteo_pstat;double;fait_energie_nationale;meteo_pstat;DOUBLE;False;0;43824;False;1
+energie_nationale_principal;meteo_PMER;meteo_pmer;double;fait_energie_nationale;meteo_pmer;DOUBLE;False;0;43824;False;1
+energie_nationale_principal;meteo_N;meteo_n;double;fait_energie_nationale;meteo_n;DOUBLE;True;43574;250;False;1
+energie_nationale_principal;population_totale;population_totale;int64;fait_energie_nationale;population_totale;BIGINT;False;0;43824;False;1
+energie_nationale_principal;statut_population;statut_population;string;fait_energie_nationale;statut_population;TEXT;False;0;43824;False;1
+energie_nationale_strict;id_heure;id_heure;int32;fait_energie_nationale;id_heure;INT;False;0;43824;True;2
+energie_nationale_strict;date_heure_utc;date_heure_utc;date;fait_energie_nationale;date_heure_utc;DATETIME(3);False;0;43824;False;2
+energie_nationale_strict;annee;annee;int32;fait_energie_nationale;annee;INT;False;0;43824;False;2
+energie_nationale_strict;energie_Consommation (MW);energie_consommation_mw;double;fait_energie_nationale;energie_consommation_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Prévision J-1 (MW);energie_prevision_j_1_mw;double;fait_energie_nationale;energie_prevision_j_1_mw;DOUBLE;True;10;43814;False;2
+energie_nationale_strict;energie_Prévision J (MW);energie_prevision_j_mw;double;fait_energie_nationale;energie_prevision_j_mw;DOUBLE;True;58;43766;False;2
+energie_nationale_strict;energie_Fioul (MW);energie_fioul_mw;double;fait_energie_nationale;energie_fioul_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Charbon (MW);energie_charbon_mw;double;fait_energie_nationale;energie_charbon_mw;DOUBLE;True;5;43819;False;2
+energie_nationale_strict;energie_Gaz (MW);energie_gaz_mw;double;fait_energie_nationale;energie_gaz_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Nucléaire (MW);energie_nucleaire_mw;double;fait_energie_nationale;energie_nucleaire_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Eolien (MW);energie_eolien_mw;double;fait_energie_nationale;energie_eolien_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Solaire (MW);energie_solaire_mw;double;fait_energie_nationale;energie_solaire_mw;DOUBLE;True;5;43819;False;2
+energie_nationale_strict;energie_Hydraulique (MW);energie_hydraulique_mw;double;fait_energie_nationale;energie_hydraulique_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Pompage (MW);energie_pompage_mw;double;fait_energie_nationale;energie_pompage_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Bioénergies (MW);energie_bioenergies_mw;double;fait_energie_nationale;energie_bioenergies_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Ech. physiques (MW);energie_ech_physiques_mw;double;fait_energie_nationale;energie_ech_physiques_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Taux de CO2 (g/kWh);energie_taux_de_co2_g_kwh;double;fait_energie_nationale;energie_taux_de_co2_g_kwh;DOUBLE;True;5;43819;False;2
+energie_nationale_strict;energie_Ech. comm. Angleterre (MW);energie_ech_comm_angleterre_mw;double;fait_energie_nationale;energie_ech_comm_angleterre_mw;DOUBLE;True;8;43816;False;2
+energie_nationale_strict;energie_Ech. comm. Espagne (MW);energie_ech_comm_espagne_mw;double;fait_energie_nationale;energie_ech_comm_espagne_mw;DOUBLE;True;7;43817;False;2
+energie_nationale_strict;energie_Ech. comm. Italie (MW);energie_ech_comm_italie_mw;double;fait_energie_nationale;energie_ech_comm_italie_mw;DOUBLE;True;9;43815;False;2
+energie_nationale_strict;energie_Ech. comm. Suisse (MW);energie_ech_comm_suisse_mw;double;fait_energie_nationale;energie_ech_comm_suisse_mw;DOUBLE;True;9;43815;False;2
+energie_nationale_strict;energie_Ech. comm. Allemagne-Belgique (MW);energie_ech_comm_allemagne_belgique_mw;double;fait_energie_nationale;energie_ech_comm_allemagne_belgique_mw;DOUBLE;True;10;43814;False;2
+energie_nationale_strict;energie_Fioul - TAC (MW);energie_fioul_tac_mw;double;fait_energie_nationale;energie_fioul_tac_mw;DOUBLE;True;5;43819;False;2
+energie_nationale_strict;energie_Fioul - Cogénération (MW);energie_fioul_cogeneration_mw;double;fait_energie_nationale;energie_fioul_cogeneration_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Fioul - Autres (MW);energie_fioul_autres_mw;double;fait_energie_nationale;energie_fioul_autres_mw;DOUBLE;True;5;43819;False;2
+energie_nationale_strict;energie_Gaz - TAC (MW);energie_gaz_tac_mw;double;fait_energie_nationale;energie_gaz_tac_mw;DOUBLE;True;5;43819;False;2
+energie_nationale_strict;energie_Gaz - Cogénération (MW);energie_gaz_cogeneration_mw;double;fait_energie_nationale;energie_gaz_cogeneration_mw;DOUBLE;True;5;43819;False;2
+energie_nationale_strict;energie_Gaz - CCG (MW);energie_gaz_ccg_mw;double;fait_energie_nationale;energie_gaz_ccg_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Gaz - Autres (MW);energie_gaz_autres_mw;double;fait_energie_nationale;energie_gaz_autres_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Hydraulique - Fil de l'eau + éclusée (MW);energie_hydraulique_fil_de_l_eau_eclusee_mw;double;fait_energie_nationale;energie_hydraulique_fil_de_l_eau_eclusee_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Hydraulique - Lacs (MW);energie_hydraulique_lacs_mw;double;fait_energie_nationale;energie_hydraulique_lacs_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Hydraulique - STEP turbinage (MW);energie_hydraulique_step_turbinage_mw;double;fait_energie_nationale;energie_hydraulique_step_turbinage_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Bioénergies - Déchets (MW);energie_bioenergies_dechets_mw;double;fait_energie_nationale;energie_bioenergies_dechets_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Bioénergies - Biomasse (MW);energie_bioenergies_biomasse_mw;double;fait_energie_nationale;energie_bioenergies_biomasse_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Bioénergies - Biogaz (MW);energie_bioenergies_biogaz_mw;double;fait_energie_nationale;energie_bioenergies_biogaz_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Thermique_calcule (MW);energie_thermique_calcule_mw;double;fait_energie_nationale;energie_thermique_calcule_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Production_totale_calculee (MW);energie_production_totale_calculee_mw;double;fait_energie_nationale;energie_production_totale_calculee_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Production_renouvelable_calculee (MW);energie_production_renouvelable_calculee_mw;double;fait_energie_nationale;energie_production_renouvelable_calculee_mw;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Consommation_estimee (MWh);energie_consommation_estimee_mwh;double;fait_energie_nationale;energie_consommation_estimee_mwh;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Production_estimee (MWh);energie_production_estimee_mwh;double;fait_energie_nationale;energie_production_estimee_mwh;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Production_renouvelable_estimee (MWh);energie_production_renouvelable_estimee_mwh;double;fait_energie_nationale;energie_production_renouvelable_estimee_mwh;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;energie_Part_renouvelable_calculee (%);energie_part_renouvelable_calculee;double;fait_energie_nationale;energie_part_renouvelable_calculee;DOUBLE;True;6;43818;False;2
+energie_nationale_strict;meteo_T;meteo_t;double;fait_energie_nationale;meteo_t;DOUBLE;False;0;43824;False;2
+energie_nationale_strict;meteo_TN;meteo_tn;double;fait_energie_nationale;meteo_tn;DOUBLE;False;0;43824;False;2
+energie_nationale_strict;meteo_TX;meteo_tx;double;fait_energie_nationale;meteo_tx;DOUBLE;False;0;43824;False;2
+energie_nationale_strict;meteo_RR1;meteo_rr1;double;fait_energie_nationale;meteo_rr1;DOUBLE;False;0;43824;False;2
+energie_nationale_strict;meteo_FF;meteo_ff;double;fait_energie_nationale;meteo_ff;DOUBLE;False;0;43824;False;2
+energie_nationale_strict;meteo_DD;meteo_dd;double;fait_energie_nationale;meteo_dd;DOUBLE;False;0;43824;False;2
+energie_nationale_strict;meteo_GLO;meteo_glo;double;fait_energie_nationale;meteo_glo;DOUBLE;True;40183;3641;False;2
+energie_nationale_strict;meteo_INS;meteo_ins;double;fait_energie_nationale;meteo_ins;DOUBLE;True;41137;2687;False;2
+energie_nationale_strict;meteo_U;meteo_u;double;fait_energie_nationale;meteo_u;DOUBLE;False;0;43824;False;2
+energie_nationale_strict;meteo_TD;meteo_td;double;fait_energie_nationale;meteo_td;DOUBLE;False;0;43824;False;2
+energie_nationale_strict;meteo_FXI;meteo_fxi;double;fait_energie_nationale;meteo_fxi;DOUBLE;False;0;43824;False;2
+energie_nationale_strict;meteo_FXY;meteo_fxy;double;fait_energie_nationale;meteo_fxy;DOUBLE;False;0;43824;False;2
+energie_nationale_strict;meteo_PSTAT;meteo_pstat;double;fait_energie_nationale;meteo_pstat;DOUBLE;False;0;43824;False;2
+energie_nationale_strict;meteo_PMER;meteo_pmer;double;fait_energie_nationale;meteo_pmer;DOUBLE;False;0;43824;False;2
+energie_nationale_strict;meteo_N;meteo_n;double;fait_energie_nationale;meteo_n;DOUBLE;True;43574;250;False;2
+energie_nationale_strict;population_totale;population_totale;int64;fait_energie_nationale;population_totale;BIGINT;False;0;43824;False;2
+energie_nationale_strict;statut_population;statut_population;string;fait_energie_nationale;statut_population;TEXT;False;0;43824;False;2
+energie_regionale_principal;code_region;code_region;string;fait_energie_regionale;code_region;CHAR(2);False;0;525888;True;1
+energie_regionale_principal;id_heure;id_heure;int32;fait_energie_regionale;id_heure;INT;False;0;525888;True;1
+energie_regionale_principal;date_heure_utc;date_heure_utc;date;fait_energie_regionale;date_heure_utc;DATETIME(3);False;0;525888;False;1
+energie_regionale_principal;annee;annee;int32;fait_energie_regionale;annee;INT;False;0;525888;False;1
+energie_regionale_principal;energie_Consommation (MW);energie_consommation_mw;double;fait_energie_regionale;energie_consommation_mw;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_Thermique (MW);energie_thermique_mw;double;fait_energie_regionale;energie_thermique_mw;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_Nucléaire (MW);energie_nucleaire_mw;double;fait_energie_regionale;energie_nucleaire_mw;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_Eolien (MW);energie_eolien_mw;double;fait_energie_regionale;energie_eolien_mw;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_Solaire (MW);energie_solaire_mw;double;fait_energie_regionale;energie_solaire_mw;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_Hydraulique (MW);energie_hydraulique_mw;double;fait_energie_regionale;energie_hydraulique_mw;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_Pompage (MW);energie_pompage_mw;double;fait_energie_regionale;energie_pompage_mw;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_Bioénergies (MW);energie_bioenergies_mw;double;fait_energie_regionale;energie_bioenergies_mw;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_Ech. physiques (MW);energie_ech_physiques_mw;double;fait_energie_regionale;energie_ech_physiques_mw;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_Eolien terrestre;energie_eolien_terrestre;double;fait_energie_regionale;energie_eolien_terrestre;DOUBLE;True;315384;210504;False;1
+energie_regionale_principal;energie_Eolien offshore;energie_eolien_offshore;double;fait_energie_regionale;energie_eolien_offshore;DOUBLE;True;315384;210504;False;1
+energie_regionale_principal;energie_TCO Thermique (%);energie_tco_thermique;double;fait_energie_regionale;energie_tco_thermique;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_TCO Nucléaire (%);energie_tco_nucleaire;double;fait_energie_regionale;energie_tco_nucleaire;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_TCO Eolien (%);energie_tco_eolien;double;fait_energie_regionale;energie_tco_eolien;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_TCO Solaire (%);energie_tco_solaire;double;fait_energie_regionale;energie_tco_solaire;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_TCO Hydraulique (%);energie_tco_hydraulique;double;fait_energie_regionale;energie_tco_hydraulique;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_TCO Bioénergies (%);energie_tco_bioenergies;double;fait_energie_regionale;energie_tco_bioenergies;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_TCH Thermique (%);energie_tch_thermique;double;fait_energie_regionale;energie_tch_thermique;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_TCH Nucléaire (%);energie_tch_nucleaire;double;fait_energie_regionale;energie_tch_nucleaire;DOUBLE;True;219155;306733;False;1
+energie_regionale_principal;energie_TCH Eolien (%);energie_tch_eolien;double;fait_energie_regionale;energie_tch_eolien;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_TCH Solaire (%);energie_tch_solaire;double;fait_energie_regionale;energie_tch_solaire;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_TCH Hydraulique (%);energie_tch_hydraulique;double;fait_energie_regionale;energie_tch_hydraulique;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_TCH Bioénergies (%);energie_tch_bioenergies;double;fait_energie_regionale;energie_tch_bioenergies;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_Production_totale_calculee (MW);energie_production_totale_calculee_mw;double;fait_energie_regionale;energie_production_totale_calculee_mw;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_Production_renouvelable_calculee (MW);energie_production_renouvelable_calculee_mw;double;fait_energie_regionale;energie_production_renouvelable_calculee_mw;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_Consommation_estimee (MWh);energie_consommation_estimee_mwh;double;fait_energie_regionale;energie_consommation_estimee_mwh;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_Production_estimee (MWh);energie_production_estimee_mwh;double;fait_energie_regionale;energie_production_estimee_mwh;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_Production_renouvelable_estimee (MWh);energie_production_renouvelable_estimee_mwh;double;fait_energie_regionale;energie_production_renouvelable_estimee_mwh;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;energie_Part_renouvelable_calculee (%);energie_part_renouvelable_calculee;double;fait_energie_regionale;energie_part_renouvelable_calculee;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;meteo_T;meteo_t;double;fait_energie_regionale;meteo_t;DOUBLE;False;0;525888;False;1
+energie_regionale_principal;meteo_TN;meteo_tn;double;fait_energie_regionale;meteo_tn;DOUBLE;False;0;525888;False;1
+energie_regionale_principal;meteo_TX;meteo_tx;double;fait_energie_regionale;meteo_tx;DOUBLE;False;0;525888;False;1
+energie_regionale_principal;meteo_RR1;meteo_rr1;double;fait_energie_regionale;meteo_rr1;DOUBLE;False;0;525888;False;1
+energie_regionale_principal;meteo_FF;meteo_ff;double;fait_energie_regionale;meteo_ff;DOUBLE;False;0;525888;False;1
+energie_regionale_principal;meteo_DD;meteo_dd;double;fait_energie_regionale;meteo_dd;DOUBLE;False;0;525888;False;1
+energie_regionale_principal;meteo_GLO;meteo_glo;double;fait_energie_regionale;meteo_glo;DOUBLE;True;522163;3725;False;1
+energie_regionale_principal;meteo_INS;meteo_ins;double;fait_energie_regionale;meteo_ins;DOUBLE;True;523080;2808;False;1
+energie_regionale_principal;meteo_U;meteo_u;double;fait_energie_regionale;meteo_u;DOUBLE;False;0;525888;False;1
+energie_regionale_principal;meteo_TD;meteo_td;double;fait_energie_regionale;meteo_td;DOUBLE;False;0;525888;False;1
+energie_regionale_principal;meteo_FXI;meteo_fxi;double;fait_energie_regionale;meteo_fxi;DOUBLE;False;0;525888;False;1
+energie_regionale_principal;meteo_FXY;meteo_fxy;double;fait_energie_regionale;meteo_fxy;DOUBLE;False;0;525888;False;1
+energie_regionale_principal;meteo_PSTAT;meteo_pstat;double;fait_energie_regionale;meteo_pstat;DOUBLE;False;0;525888;False;1
+energie_regionale_principal;meteo_PMER;meteo_pmer;double;fait_energie_regionale;meteo_pmer;DOUBLE;False;0;525888;False;1
+energie_regionale_principal;meteo_N;meteo_n;double;fait_energie_regionale;meteo_n;DOUBLE;True;525637;251;False;1
+energie_regionale_principal;population_totale;population_totale;int64;fait_energie_regionale;population_totale;BIGINT;False;0;525888;False;1
+energie_regionale_principal;statut_population;statut_population;string;fait_energie_regionale;statut_population;TEXT;False;0;525888;False;1
+energie_regionale_principal;consommation_estimee_kWh_par_habitant;consommation_estimee_kwh_par_habitant;double;fait_energie_regionale;consommation_estimee_kwh_par_habitant;DOUBLE;True;60;525828;False;1
+energie_regionale_principal;production_estimee_kWh_par_habitant;production_estimee_kwh_par_habitant;double;fait_energie_regionale;production_estimee_kwh_par_habitant;DOUBLE;True;60;525828;False;1
+energie_regionale_strict;code_region;code_region;string;fait_energie_regionale;code_region;CHAR(2);False;0;525888;True;2
+energie_regionale_strict;id_heure;id_heure;int32;fait_energie_regionale;id_heure;INT;False;0;525888;True;2
+energie_regionale_strict;date_heure_utc;date_heure_utc;date;fait_energie_regionale;date_heure_utc;DATETIME(3);False;0;525888;False;2
+energie_regionale_strict;annee;annee;int32;fait_energie_regionale;annee;INT;False;0;525888;False;2
+energie_regionale_strict;energie_Consommation (MW);energie_consommation_mw;double;fait_energie_regionale;energie_consommation_mw;DOUBLE;True;72;525816;False;2
+energie_regionale_strict;energie_Thermique (MW);energie_thermique_mw;double;fait_energie_regionale;energie_thermique_mw;DOUBLE;True;66;525822;False;2
+energie_regionale_strict;energie_Nucléaire (MW);energie_nucleaire_mw;double;fait_energie_regionale;energie_nucleaire_mw;DOUBLE;True;67;525821;False;2
+energie_regionale_strict;energie_Eolien (MW);energie_eolien_mw;double;fait_energie_regionale;energie_eolien_mw;DOUBLE;True;72;525816;False;2
+energie_regionale_strict;energie_Solaire (MW);energie_solaire_mw;double;fait_energie_regionale;energie_solaire_mw;DOUBLE;True;60;525828;False;2
+energie_regionale_strict;energie_Hydraulique (MW);energie_hydraulique_mw;double;fait_energie_regionale;energie_hydraulique_mw;DOUBLE;True;67;525821;False;2
+energie_regionale_strict;energie_Pompage (MW);energie_pompage_mw;double;fait_energie_regionale;energie_pompage_mw;DOUBLE;True;63;525825;False;2
+energie_regionale_strict;energie_Bioénergies (MW);energie_bioenergies_mw;double;fait_energie_regionale;energie_bioenergies_mw;DOUBLE;True;70;525818;False;2
+energie_regionale_strict;energie_Ech. physiques (MW);energie_ech_physiques_mw;double;fait_energie_regionale;energie_ech_physiques_mw;DOUBLE;True;72;525816;False;2
+energie_regionale_strict;energie_Eolien terrestre;energie_eolien_terrestre;double;fait_energie_regionale;energie_eolien_terrestre;DOUBLE;True;315396;210492;False;2
+energie_regionale_strict;energie_Eolien offshore;energie_eolien_offshore;double;fait_energie_regionale;energie_eolien_offshore;DOUBLE;True;315387;210501;False;2
+energie_regionale_strict;energie_TCO Thermique (%);energie_tco_thermique;double;fait_energie_regionale;energie_tco_thermique;DOUBLE;True;72;525816;False;2
+energie_regionale_strict;energie_TCO Nucléaire (%);energie_tco_nucleaire;double;fait_energie_regionale;energie_tco_nucleaire;DOUBLE;True;72;525816;False;2
+energie_regionale_strict;energie_TCO Eolien (%);energie_tco_eolien;double;fait_energie_regionale;energie_tco_eolien;DOUBLE;True;72;525816;False;2
+energie_regionale_strict;energie_TCO Solaire (%);energie_tco_solaire;double;fait_energie_regionale;energie_tco_solaire;DOUBLE;True;72;525816;False;2
+energie_regionale_strict;energie_TCO Hydraulique (%);energie_tco_hydraulique;double;fait_energie_regionale;energie_tco_hydraulique;DOUBLE;True;72;525816;False;2
+energie_regionale_strict;energie_TCO Bioénergies (%);energie_tco_bioenergies;double;fait_energie_regionale;energie_tco_bioenergies;DOUBLE;True;72;525816;False;2
+energie_regionale_strict;energie_TCH Thermique (%);energie_tch_thermique;double;fait_energie_regionale;energie_tch_thermique;DOUBLE;True;66;525822;False;2
+energie_regionale_strict;energie_TCH Nucléaire (%);energie_tch_nucleaire;double;fait_energie_regionale;energie_tch_nucleaire;DOUBLE;True;219162;306726;False;2
+energie_regionale_strict;energie_TCH Eolien (%);energie_tch_eolien;double;fait_energie_regionale;energie_tch_eolien;DOUBLE;True;72;525816;False;2
+energie_regionale_strict;energie_TCH Solaire (%);energie_tch_solaire;double;fait_energie_regionale;energie_tch_solaire;DOUBLE;True;60;525828;False;2
+energie_regionale_strict;energie_TCH Hydraulique (%);energie_tch_hydraulique;double;fait_energie_regionale;energie_tch_hydraulique;DOUBLE;True;67;525821;False;2
+energie_regionale_strict;energie_TCH Bioénergies (%);energie_tch_bioenergies;double;fait_energie_regionale;energie_tch_bioenergies;DOUBLE;True;70;525818;False;2
+energie_regionale_strict;energie_Production_totale_calculee (MW);energie_production_totale_calculee_mw;double;fait_energie_regionale;energie_production_totale_calculee_mw;DOUBLE;True;72;525816;False;2
+energie_regionale_strict;energie_Production_renouvelable_calculee (MW);energie_production_renouvelable_calculee_mw;double;fait_energie_regionale;energie_production_renouvelable_calculee_mw;DOUBLE;True;72;525816;False;2
+energie_regionale_strict;energie_Consommation_estimee (MWh);energie_consommation_estimee_mwh;double;fait_energie_regionale;energie_consommation_estimee_mwh;DOUBLE;True;72;525816;False;2
+energie_regionale_strict;energie_Production_estimee (MWh);energie_production_estimee_mwh;double;fait_energie_regionale;energie_production_estimee_mwh;DOUBLE;True;72;525816;False;2
+energie_regionale_strict;energie_Production_renouvelable_estimee (MWh);energie_production_renouvelable_estimee_mwh;double;fait_energie_regionale;energie_production_renouvelable_estimee_mwh;DOUBLE;True;72;525816;False;2
+energie_regionale_strict;energie_Part_renouvelable_calculee (%);energie_part_renouvelable_calculee;double;fait_energie_regionale;energie_part_renouvelable_calculee;DOUBLE;True;72;525816;False;2
+energie_regionale_strict;meteo_T;meteo_t;double;fait_energie_regionale;meteo_t;DOUBLE;False;0;525888;False;2
+energie_regionale_strict;meteo_TN;meteo_tn;double;fait_energie_regionale;meteo_tn;DOUBLE;False;0;525888;False;2
+energie_regionale_strict;meteo_TX;meteo_tx;double;fait_energie_regionale;meteo_tx;DOUBLE;False;0;525888;False;2
+energie_regionale_strict;meteo_RR1;meteo_rr1;double;fait_energie_regionale;meteo_rr1;DOUBLE;False;0;525888;False;2
+energie_regionale_strict;meteo_FF;meteo_ff;double;fait_energie_regionale;meteo_ff;DOUBLE;False;0;525888;False;2
+energie_regionale_strict;meteo_DD;meteo_dd;double;fait_energie_regionale;meteo_dd;DOUBLE;False;0;525888;False;2
+energie_regionale_strict;meteo_GLO;meteo_glo;double;fait_energie_regionale;meteo_glo;DOUBLE;True;522163;3725;False;2
+energie_regionale_strict;meteo_INS;meteo_ins;double;fait_energie_regionale;meteo_ins;DOUBLE;True;523080;2808;False;2
+energie_regionale_strict;meteo_U;meteo_u;double;fait_energie_regionale;meteo_u;DOUBLE;False;0;525888;False;2
+energie_regionale_strict;meteo_TD;meteo_td;double;fait_energie_regionale;meteo_td;DOUBLE;False;0;525888;False;2
+energie_regionale_strict;meteo_FXI;meteo_fxi;double;fait_energie_regionale;meteo_fxi;DOUBLE;False;0;525888;False;2
+energie_regionale_strict;meteo_FXY;meteo_fxy;double;fait_energie_regionale;meteo_fxy;DOUBLE;False;0;525888;False;2
+energie_regionale_strict;meteo_PSTAT;meteo_pstat;double;fait_energie_regionale;meteo_pstat;DOUBLE;False;0;525888;False;2
+energie_regionale_strict;meteo_PMER;meteo_pmer;double;fait_energie_regionale;meteo_pmer;DOUBLE;False;0;525888;False;2
+energie_regionale_strict;meteo_N;meteo_n;double;fait_energie_regionale;meteo_n;DOUBLE;True;525637;251;False;2
+energie_regionale_strict;population_totale;population_totale;int64;fait_energie_regionale;population_totale;BIGINT;False;0;525888;False;2
+energie_regionale_strict;statut_population;statut_population;string;fait_energie_regionale;statut_population;TEXT;False;0;525888;False;2
+energie_regionale_strict;consommation_estimee_kWh_par_habitant;consommation_estimee_kwh_par_habitant;double;fait_energie_regionale;consommation_estimee_kwh_par_habitant;DOUBLE;True;72;525816;False;2
+energie_regionale_strict;production_estimee_kWh_par_habitant;production_estimee_kwh_par_habitant;double;fait_energie_regionale;production_estimee_kwh_par_habitant;DOUBLE;True;72;525816;False;2
+dim_calendrier;id_heure;id_heure;int32;dim_calendrier;id_heure;INT;False;0;43824;True;
+dim_calendrier;date_heure_utc;date_heure_utc;date;dim_calendrier;date_heure_utc;DATETIME(3);False;0;43824;False;
+dim_calendrier;date_heure_paris;date_heure_paris;string;dim_calendrier;date_heure_paris;VARCHAR(40);False;0;43824;False;
+dim_calendrier;date_locale;date_locale;string;dim_calendrier;date_locale;DATE;False;0;43824;False;
+dim_calendrier;annee;annee;int32;dim_calendrier;annee;INT;False;0;43824;False;
+dim_calendrier;trimestre;trimestre;int32;dim_calendrier;trimestre;INT;False;0;43824;False;
+dim_calendrier;mois;mois;int32;dim_calendrier;mois;INT;False;0;43824;False;
+dim_calendrier;jour;jour;int32;dim_calendrier;jour;INT;False;0;43824;False;
+dim_calendrier;heure_locale;heure_locale;int32;dim_calendrier;heure_locale;INT;False;0;43824;False;
+dim_calendrier;jour_semaine;jour_semaine;int32;dim_calendrier;jour_semaine;INT;False;0;43824;False;
+dim_calendrier;semaine_iso;semaine_iso;int32;dim_calendrier;semaine_iso;INT;False;0;43824;False;
+dim_calendrier;annee_iso;annee_iso;int32;dim_calendrier;annee_iso;INT;False;0;43824;False;
+dim_calendrier;decalage_utc_minutes;decalage_utc_minutes;int32;dim_calendrier;decalage_utc_minutes;INT;False;0;43824;False;
+dim_calendrier;heure_ete;heure_ete;bool;dim_calendrier;heure_ete;BOOLEAN;False;0;43824;False;
+dim_calendrier;weekend;weekend;bool;dim_calendrier;weekend;BOOLEAN;False;0;43824;False;
+dim_calendrier;saison;saison;string;dim_calendrier;saison;TEXT;False;0;43824;False;
+dim_region;code_region;code_region;string;dim_region;code_region;CHAR(2);False;0;12;True;
+dim_region;region;region;string;dim_region;region;TEXT;False;0;12;False;
+dim_region;nombre_departements;nombre_departements;int32;dim_region;nombre_departements;INT;False;0;12;False;
+dim_region;perimetre;perimetre;string;dim_region;perimetre;TEXT;False;0;12;False;
+dim_region;present_ds02;present_ds02;bool;dim_region;present_ds02;BOOLEAN;False;0;12;False;
+dim_region;present_ds04;present_ds04;bool;dim_region;present_ds04;BOOLEAN;False;0;12;False;
+dim_population_regionale;code_region;code_region;string;dim_population_regionale;code_region;CHAR(2);False;0;60;True;
+dim_population_regionale;region;region;string;dim_population_regionale;region;TEXT;False;0;60;False;
+dim_population_regionale;annee;annee;int32;dim_population_regionale;annee;INT;False;0;60;True;
+dim_population_regionale;date_reference;date_reference;string;dim_population_regionale;date_reference;DATE;False;0;60;False;
+dim_population_regionale;population_totale;population_totale;int64;dim_population_regionale;population_totale;BIGINT;False;0;60;False;
+dim_population_regionale;statut_estimation;statut_estimation;string;dim_population_regionale;statut_estimation;TEXT;False;0;60;False;
+dim_population_regionale;feuille_source;feuille_source;string;dim_population_regionale;feuille_source;TEXT;False;0;60;False;
+dim_population_regionale;cellule_population;cellule_population;string;dim_population_regionale;cellule_population;TEXT;False;0;60;False;
+dim_population_regionale;source;source;string;dim_population_regionale;source;TEXT;False;0;60;False;
+dim_population_regionale;unite;unite;string;dim_population_regionale;unite;TEXT;False;0;60;False;
+dim_population_regionale;version_source;version_source;string;dim_population_regionale;version_source;TEXT;False;0;60;False;
+dim_population_regionale;annee_arrete_resultats;annee_arrete_resultats;int32;dim_population_regionale;annee_arrete_resultats;INT;False;0;60;False;
+dim_population_regionale;validation_documentaire;validation_documentaire;string;dim_population_regionale;validation_documentaire;TEXT;False;0;60;False;
+dim_population_regionale;version_politique_qualite;version_politique_qualite;string;dim_population_regionale;version_politique_qualite;TEXT;False;0;60;False;
+dim_population_regionale;cellule_statut_estimation;cellule_statut_estimation;string;dim_population_regionale;cellule_statut_estimation;TEXT;False;0;60;False;
+dim_population_regionale;region_source_insee;region_source_insee;string;dim_population_regionale;region_source_insee;TEXT;False;0;60;False;
+dim_population_regionale;statut_population_harmonise;statut_population_harmonise;string;dim_population_regionale;statut_population_harmonise;TEXT;False;0;60;False;
+dim_population_regionale;id_region_annee;id_region_annee;string;dim_population_regionale;id_region_annee;VARCHAR(32);False;0;60;False;
+dim_population_regionale;perimetre;perimetre;string;dim_population_regionale;perimetre;TEXT;False;0;60;False;
+dim_population_regionale;version_preparation;version_preparation;string;dim_population_regionale;version_preparation;TEXT;False;0;60;False;
+dim_population_nationale;annee;annee;int32;dim_population_nationale;annee;INT;False;0;5;True;
+dim_population_nationale;population_totale;population_totale;int64;dim_population_nationale;population_totale;BIGINT;False;0;5;False;
+dim_population_nationale;nombre_regions;nombre_regions;int32;dim_population_nationale;nombre_regions;INT;False;0;5;False;
+dim_population_nationale;statut_estimation;statut_estimation;string;dim_population_nationale;statut_estimation;TEXT;False;0;5;False;
+dim_population_nationale;date_reference;date_reference;string;dim_population_nationale;date_reference;DATE;False;0;5;False;
+dim_population_nationale;perimetre;perimetre;string;dim_population_nationale;perimetre;TEXT;False;0;5;False;
+dim_population_nationale;source;source;string;dim_population_nationale;source;TEXT;False;0;5;False;
+dim_population_nationale;unite;unite;string;dim_population_nationale;unite;TEXT;False;0;5;False;
+dim_population_nationale;version_preparation;version_preparation;string;dim_population_nationale;version_preparation;TEXT;False;0;5;False;
+dim_population_nationale;evolution_annuelle_pct;evolution_annuelle_pct;double;dim_population_nationale;evolution_annuelle_pct;DOUBLE;True;1;4;False;
+dictionnaire_donnees;niveau;niveau;string;dictionnaire_donnees;niveau;VARCHAR(32);False;0;222;True;
+dictionnaire_donnees;mode;mode;string;dictionnaire_donnees;mode;VARCHAR(32);False;0;222;True;
+dictionnaire_donnees;variable;variable;string;dictionnaire_donnees;variable;VARCHAR(255);False;0;222;True;
+dictionnaire_donnees;origine;origine;string;dictionnaire_donnees;origine;TEXT;False;0;222;False;
+dictionnaire_donnees;type_pandas;type_pandas;string;dictionnaire_donnees;type_pandas;TEXT;False;0;222;False;
+dictionnaire_donnees;presents;presents;int32;dictionnaire_donnees;presents;INT;False;0;222;False;
+dictionnaire_donnees;absents;absents;int32;dictionnaire_donnees;absents;INT;False;0;222;False;
+dictionnaire_donnees;taux_presence_pct;taux_presence_pct;double;dictionnaire_donnees;taux_presence_pct;DOUBLE;False;0;222;False;
+dictionnaire_donnees;non_additif_temps;non_additif_temps;bool;dictionnaire_donnees;non_additif_temps;BOOLEAN;False;0;222;False;
+indicateurs_annuels;niveau;niveau;string;indicateurs_annuels;niveau;VARCHAR(32);False;0;260;True;
+indicateurs_annuels;mode;mode;string;indicateurs_annuels;mode;VARCHAR(32);False;0;260;True;
+indicateurs_annuels;indicateur;indicateur;string;indicateurs_annuels;indicateur;VARCHAR(255);False;0;260;True;
+indicateurs_annuels;annee;annee;int32;indicateurs_annuels;annee;INT;False;0;260;True;
+indicateurs_annuels;code_region;code_region;string;indicateurs_annuels;code_region;CHAR(2);True;20;240;True;
+indicateurs_annuels;heures_attendues;heures_attendues;int32;indicateurs_annuels;heures_attendues;INT;False;0;260;False;
+indicateurs_annuels;heures_valides;heures_valides;int32;indicateurs_annuels;heures_valides;INT;False;0;260;False;
+indicateurs_annuels;energie_observee_MWh;energie_observee_mwh;double;indicateurs_annuels;energie_observee_mwh;DOUBLE;False;0;260;False;
+indicateurs_annuels;population;population;int64;indicateurs_annuels;population;BIGINT;False;0;260;False;
+indicateurs_annuels;kWh_par_habitant_observes;kwh_par_habitant_observes;double;indicateurs_annuels;kwh_par_habitant_observes;DOUBLE;True;20;240;False;
+indicateurs_annuels;annee_complete;annee_complete;bool;indicateurs_annuels;annee_complete;BOOLEAN;False;0;260;False;
+reserves_methodologiques;id_reserve;id_reserve;string;reserves_methodologiques;id_reserve;VARCHAR(64);False;0;8;True;
+reserves_methodologiques;theme;theme;string;reserves_methodologiques;theme;TEXT;False;0;8;False;
+reserves_methodologiques;description;description;string;reserves_methodologiques;description;TEXT;False;0;8;False;

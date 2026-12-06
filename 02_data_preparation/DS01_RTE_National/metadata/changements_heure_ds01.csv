@@ -1,0 +1,11 @@
+﻿date,annee,transition,duree_jour_heures,creneaux_attendus,lignes_observees,horodatages_uniques,doublons_excedentaires,creneaux_manquants,creneaux_hors_jour,incoherences_locales
+2021-03-28,2021,HEURE_ETE,23.0,92,96,92,4,0,0,4
+2021-10-31,2021,HEURE_HIVER,25.0,100,96,96,0,4,0,0
+2022-03-27,2022,HEURE_ETE,23.0,92,96,92,4,0,0,4
+2022-10-30,2022,HEURE_HIVER,25.0,100,96,96,0,4,0,0
+2023-03-26,2023,HEURE_ETE,23.0,92,96,92,4,0,0,4
+2023-10-29,2023,HEURE_HIVER,25.0,100,96,96,0,4,0,0
+2024-03-31,2024,HEURE_ETE,23.0,92,96,92,4,0,0,4
+2024-10-27,2024,HEURE_HIVER,25.0,100,96,96,0,4,0,0
+2025-03-30,2025,HEURE_ETE,23.0,92,96,92,4,0,0,4
+2025-10-26,2025,HEURE_HIVER,25.0,100,96,96,0,4,0,0

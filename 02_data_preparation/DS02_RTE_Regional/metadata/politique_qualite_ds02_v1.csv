@@ -1,0 +1,15 @@
+﻿id_regle;situation;decision_traitement;utilisation_analytique;version_politique;conservation_source;suppression_physique;imputation_autorisee;certification_officielle;statut
+DS02_R01;Doublons et incoherences temporelles;Appliquer le registre temporel RTE valide;PRINCIPALE_SOUS_RESERVE;DS02_QUALITE_V1.0;True;False;False;False;VALIDEE_PROJET
+DS02_R02;Creneaux temporels manquants;Creer les creneaux dans la future grille avec mesures NULL;ABSENCE_CONSERVEE;DS02_QUALITE_V1.0;True;False;False;False;VALIDEE_PROJET
+DS02_R03;Mesures energetiques principales;Conserver les neuf variables principales;PRINCIPALE;DS02_QUALITE_V1.0;True;False;False;False;VALIDEE_PROJET
+DS02_R04;Zeros des mesures principales;Conserver les zeros sans assimilation automatique a une absence;PRINCIPALE;DS02_QUALITE_V1.0;True;False;False;False;VALIDEE_PROJET
+DS02_R05;Pompage et echanges physiques;Preserver les signes des valeurs sources;PRINCIPALE;DS02_QUALITE_V1.0;True;False;False;False;VALIDEE_PROJET
+DS02_R06;Indicateurs TCO;Utiliser comme ratios derives non additifs;INDICATEUR_DERIVE;DS02_QUALITE_V1.0;True;False;False;False;VALIDEE_PROJET
+DS02_R07;Indicateurs TCH;Conserver sans plafonnement ni correction automatique;COMPLEMENTAIRE_SOUS_RESERVE;DS02_QUALITE_V1.0;True;False;False;False;VALIDEE_PROJET
+DS02_R08;Absences du TCH nucleaire;Conserver les NULL structurels observes;ABSENCE_STRUCTURELLE_OBSERVEE;DS02_QUALITE_V1.0;True;False;False;False;VALIDEE_PROJET
+DS02_R09;Eolien terrestre et offshore;Limiter les analyses complementaires aux annees 2024 et 2025;COMPLEMENTAIRE_SOUS_RESERVE;DS02_QUALITE_V1.0;True;False;False;False;VALIDEE_PROJET
+DS02_R10;Stockage et destockage batterie;Exclure du modele principal en raison de la variance nulle observee;EXCLUSION_ANALYTIQUE_PRINCIPALE;DS02_QUALITE_V1.0;True;False;False;False;VALIDEE_PROJET
+DS02_R11;Column 30;Exclure du modele analytique car integralement vide;EXCLUSION_MODELE_ANALYTIQUE;DS02_QUALITE_V1.0;True;False;False;False;VALIDEE_PROJET
+DS02_R12;Conservation des sources;Preserver integralement les fichiers bruts;CONSERVATION_SOURCE;DS02_QUALITE_V1.0;True;False;False;False;VALIDEE_PROJET
+DS02_R13;Comparaison nationale et regionale;Ne pas imposer artificiellement une egalite des mesures;SOURCES_DISTINCTES;DS02_QUALITE_V1.0;True;False;False;False;VALIDEE_PROJET
+DS02_R14;Reserves individuelles;Appliquer les reserves par variable en analyse stricte;PRINCIPALE_SOUS_RESERVE;DS02_QUALITE_V1.0;True;False;False;False;VALIDEE_PROJET

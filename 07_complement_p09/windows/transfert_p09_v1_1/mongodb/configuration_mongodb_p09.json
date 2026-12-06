@@ -1,0 +1,53 @@
+{
+    "projet": "France Energy Analytics",
+    "problematique": "P09",
+    "version": "P09_SOLAIRE_V1.1",
+    "base_mongodb_proposee": "france_energy_analytics",
+    "format_source": "CSV",
+    "encodage": "utf-8",
+    "separateur": ";",
+    "marqueur_null": "\\N",
+    "format_date_utc": "%Y-%m-%d %H:%M:%S",
+    "fuseau_date_utc": "UTC",
+    "precision_decimale": 17,
+    "booleens": {
+        "0": false,
+        "1": true
+    },
+    "schema": "metadata/schema_transfert_p09.csv",
+    "collections": [
+        {
+            "nom": "p09_solaire_national",
+            "fichier": "donnees/fait_p09_solaire_national.csv",
+            "perimetre": "NATIONAL",
+            "documents_attendus": 43824,
+            "champs_source": 101,
+            "index_unique": [
+                "id_heure"
+            ]
+        },
+        {
+            "nom": "p09_solaire_regional",
+            "fichier": "donnees/fait_p09_solaire_regional.csv",
+            "perimetre": "REGIONAL",
+            "documents_attendus": 525888,
+            "champs_source": 87,
+            "index_unique": [
+                "code_region",
+                "id_heure"
+            ]
+        }
+    ],
+    "types_bson": {
+        "INT64": "bson.int64.Int64",
+        "DOUBLE": "float",
+        "BOOLEAN": "bool",
+        "STRING": "str",
+        "DATE": "datetime UTC",
+        "NULL": "None"
+    },
+    "ajout_id_mongodb": true,
+    "imputation": false,
+    "modification_collections_existantes": false,
+    "statut": "CONVERSION_BSON_LOCALE_A_REALISER"
+}

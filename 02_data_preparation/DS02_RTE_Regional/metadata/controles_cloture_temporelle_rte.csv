@@ -1,0 +1,143 @@
+﻿controle;statut
+DataFrame disponible : df_comparaison_paires_rte_validee;OK
+DataFrame disponible : df_detail_energetique_rte_valide;OK
+DataFrame disponible : df_conflits_rte_valides;OK
+DataFrame disponible : df_controles_complement_rte;OK
+DataFrame disponible : df_investigation_conflits_rte;OK
+DataFrame disponible : df_registre_decisions_rte;OK
+DataFrame disponible : df_synthese_signaux_rte;OK
+DataFrame disponible : df_synthese_roles_rte;OK
+DataFrame disponible : df_synthese_decisions_rte;OK
+DataFrame disponible : df_synthese_ecarts_rte;OK
+DataFrame disponible : df_integrite_investigation_rte;OK
+DataFrame disponible : df_controles_decisions_rte;OK
+49 controles de comparaison exhaustive valides;OK
+50 controles d'attribution valides;OK
+140 paires disponibles;OK
+3640 comparaisons energetiques;OK
+274 contradictions investiguees;OK
+280 decisions individuelles;OK
+Referentiel accessible : doublons_temporels_ds01_ds02.csv;OK
+Referentiel accessible : creneaux_manquants_ds01_ds02.csv;OK
+Referentiel accessible : synthese_anomalies_temporelles_ds01_ds02.csv;OK
+Referentiel accessible : bilan_investigation_ds02.csv;OK
+Referentiel accessible : politique_qualite_ds01_v1.csv;OK
+Referentiel accessible : registre_decisions_doublons_ds01.csv;OK
+Referentiel accessible : registre_traitement_creneaux_manquants_ds01.csv;OK
+Referentiel accessible : bilan_cloture_audit_ds01.csv;OK
+Cloture DS01 historiquement validee;OK
+Investigation DS02 historiquement validee;OK
+Identifiants sources uniques;OK
+280 lignes historiques de doublons;OK
+Couverture exacte des identifiants historiques;OK
+Horodatages historiques conserves;OK
+Codes geographiques historiques conserves;OK
+Indicateurs historiques de coherence reconnus;OK
+Coherence temporelle conforme au registre historique;OK
+140 lignes retenues;OK
+140 lignes ecartees;OK
+Une ligne retenue par paire;OK
+Deux lignes par paire;OK
+Toutes les lignes retenues sont coherentes;OK
+Toutes les lignes ecartees sont incoherentes;OK
+Aucun doublon temporel parmi les lignes retenues;OK
+RTE_D01 - nombre de paires conforme;OK
+RTE_D02 - nombre de paires conforme;OK
+RTE_D03 - nombre de paires conforme;OK
+Aucune operation : suppression_physique;OK
+Aucune operation : correction_horodatage;OK
+Aucune operation : imputation;OK
+Aucune operation : certification_mesure;OK
+Conservation integrale des sources et de l'audit;OK
+40 decisions DS01 historiques;OK
+40 decisions DS01 actualisees;OK
+Cles historiques DS01 uniques;OK
+Cles actualisees DS01 uniques;OK
+Compatibilite exacte avec les decisions DS01;OK
+140 creneaux manquants historiques;OK
+20 creneaux manquants DS01;OK
+120 creneaux manquants DS02;OK
+Creneaux manquants uniques;OK
+10 creneaux manquants par region DS02;OK
+Aucun chevauchement entre creneaux retenus et manquants;OK
+Colonne temporelle historique DS01 identifiable;OK
+Compatibilite exacte des 20 absences DS01;OK
+Toutes les valeurs manquantes restent NULL;OK
+274 reserves individuelles uniques;OK
+Couverture exacte des contradictions;OK
+Toutes les reserves rattachees a une ligne retenue;OK
+36 reserves sur les previsions;OK
+238 reserves sur les autres variables energetiques;OK
+RTE_D02 concerne exclusivement les previsions;OK
+280 decisions finalisees;OK
+Quatre regles temporelles finalisees;OK
+Conservation des effectifs temporels projetes;OK
+Aucune confusion entre couverture source et grille;OK
+DS01 - SHA256 historique toujours conforme;OK
+DS02 - SHA256 historique toujours conforme;OK
+Referentiel intact : doublons_temporels_ds01_ds02.csv;OK
+Referentiel intact : creneaux_manquants_ds01_ds02.csv;OK
+Referentiel intact : synthese_anomalies_temporelles_ds01_ds02.csv;OK
+Referentiel intact : bilan_investigation_ds02.csv;OK
+Referentiel intact : politique_qualite_ds01_v1.csv;OK
+Referentiel intact : registre_decisions_doublons_ds01.csv;OK
+Referentiel intact : registre_traitement_creneaux_manquants_ds01.csv;OK
+Referentiel intact : bilan_cloture_audit_ds01.csv;OK
+10 entrees controlees et intactes;OK
+17 exports analytiques prepares;OK
+Dossier metadata DS02 accessible;OK
+comparaison_paires_rte_validee.csv - dimensions conformes;OK
+comparaison_paires_rte_validee.csv - colonnes conformes;OK
+comparaison_paires_rte_validee.csv - integrite apres export;OK
+comparaison_energetique_rte_validee.csv - dimensions conformes;OK
+comparaison_energetique_rte_validee.csv - colonnes conformes;OK
+comparaison_energetique_rte_validee.csv - integrite apres export;OK
+contradictions_energetiques_rte.csv - dimensions conformes;OK
+contradictions_energetiques_rte.csv - colonnes conformes;OK
+contradictions_energetiques_rte.csv - integrite apres export;OK
+investigation_conflits_rte.csv - dimensions conformes;OK
+investigation_conflits_rte.csv - colonnes conformes;OK
+investigation_conflits_rte.csv - integrite apres export;OK
+registre_decisions_temporelles_rte_valide.csv - dimensions conformes;OK
+registre_decisions_temporelles_rte_valide.csv - colonnes conformes;OK
+registre_decisions_temporelles_rte_valide.csv - integrite apres export;OK
+registre_creneaux_manquants_rte_valide.csv - dimensions conformes;OK
+registre_creneaux_manquants_rte_valide.csv - colonnes conformes;OK
+registre_creneaux_manquants_rte_valide.csv - integrite apres export;OK
+registre_reserves_variables_rte.csv - dimensions conformes;OK
+registre_reserves_variables_rte.csv - colonnes conformes;OK
+registre_reserves_variables_rte.csv - integrite apres export;OK
+politique_temporelle_rte_v1.csv - dimensions conformes;OK
+politique_temporelle_rte_v1.csv - colonnes conformes;OK
+politique_temporelle_rte_v1.csv - integrite apres export;OK
+synthese_signaux_contextuels_rte.csv - dimensions conformes;OK
+synthese_signaux_contextuels_rte.csv - colonnes conformes;OK
+synthese_signaux_contextuels_rte.csv - integrite apres export;OK
+synthese_roles_conflits_rte.csv - dimensions conformes;OK
+synthese_roles_conflits_rte.csv - colonnes conformes;OK
+synthese_roles_conflits_rte.csv - integrite apres export;OK
+synthese_ecarts_energetiques_rte.csv - dimensions conformes;OK
+synthese_ecarts_energetiques_rte.csv - colonnes conformes;OK
+synthese_ecarts_energetiques_rte.csv - integrite apres export;OK
+synthese_decisions_temporelles_rte.csv - dimensions conformes;OK
+synthese_decisions_temporelles_rte.csv - colonnes conformes;OK
+synthese_decisions_temporelles_rte.csv - integrite apres export;OK
+compatibilite_decisions_ds01.csv - dimensions conformes;OK
+compatibilite_decisions_ds01.csv - colonnes conformes;OK
+compatibilite_decisions_ds01.csv - integrite apres export;OK
+projection_couverture_temporelle_rte.csv - dimensions conformes;OK
+projection_couverture_temporelle_rte.csv - colonnes conformes;OK
+projection_couverture_temporelle_rte.csv - integrite apres export;OK
+integrite_cloture_temporelle_rte.csv - dimensions conformes;OK
+integrite_cloture_temporelle_rte.csv - colonnes conformes;OK
+integrite_cloture_temporelle_rte.csv - integrite apres export;OK
+controles_comparaison_exhaustive_rte.csv - dimensions conformes;OK
+controles_comparaison_exhaustive_rte.csv - colonnes conformes;OK
+controles_comparaison_exhaustive_rte.csv - integrite apres export;OK
+controles_attribution_decisions_rte.csv - dimensions conformes;OK
+controles_attribution_decisions_rte.csv - colonnes conformes;OK
+controles_attribution_decisions_rte.csv - integrite apres export;OK
+17 exports analytiques verifies;OK
+Toutes les empreintes des exports conformes;OK
+Referentiels historiques toujours intacts apres export;OK
+Registre original conserve en memoire;OK

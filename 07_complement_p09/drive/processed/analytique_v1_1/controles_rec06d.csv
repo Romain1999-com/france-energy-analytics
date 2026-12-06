@@ -1,0 +1,114 @@
+﻿controle;statut
+Objet disponible - p09_national;OK
+Objet disponible - p09_regional;OK
+Objet disponible - df_controles_rec06c;OK
+Objet disponible - df_diagnostics_rec06c;OK
+109 controles REC06C valides;OK
+Dimensions nationales conformes;OK
+Dimensions regionales conformes;OK
+Douze regions conformes;OK
+Manifeste meteorologique conforme;OK
+Cinq livrables meteorologiques;OK
+SHA256 - controles_rec05c.csv;OK
+SHA256 - exclusion_glo_justifiee.csv;OK
+SHA256 - exclusions_nebulosite_justifiees.csv;OK
+SHA256 - bilan_validation_meteorologique_p09.csv;OK
+SHA256 - reserves_methodologiques_p09.csv;OK
+Huit reserves meteorologiques conservees;OK
+NATIONAL - Unicite des cles;OK
+NATIONAL - Cles non manquantes;OK
+NATIONAL - Colonnes uniques;OK
+NATIONAL - Annees civiles conformes;OK
+NATIONAL - Heures locales conformes;OK
+NATIONAL - Nombre de groupes annuels;OK
+NATIONAL - Volumes annuels conformes;OK
+REGIONAL - Unicite des cles;OK
+REGIONAL - Cles non manquantes;OK
+REGIONAL - Colonnes uniques;OK
+REGIONAL - Annees civiles conformes;OK
+REGIONAL - Heures locales conformes;OK
+REGIONAL - Nombre de groupes annuels;OK
+REGIONAL - Volumes annuels conformes;OK
+NATIONAL - Bornes glo_reference;OK
+NATIONAL - Valeurs finies glo_reference;OK
+NATIONAL - Absence imputation glo_reference;OK
+NATIONAL - Contributions Q9 glo_reference;OK
+NATIONAL - Couverture geographique glo_reference;OK
+NATIONAL - Aucun Q9 glo_reference;OK
+NATIONAL - Bornes glo_complementaire;OK
+NATIONAL - Valeurs finies glo_complementaire;OK
+NATIONAL - Absence imputation glo_complementaire;OK
+NATIONAL - Contributions Q9 glo_complementaire;OK
+NATIONAL - Couverture geographique glo_complementaire;OK
+NATIONAL - Bornes ins_reference;OK
+NATIONAL - Valeurs finies ins_reference;OK
+NATIONAL - Absence imputation ins_reference;OK
+NATIONAL - Contributions Q9 ins_reference;OK
+NATIONAL - Couverture geographique ins_reference;OK
+NATIONAL - Aucun Q9 ins_reference;OK
+NATIONAL - Bornes ins_complementaire;OK
+NATIONAL - Valeurs finies ins_complementaire;OK
+NATIONAL - Absence imputation ins_complementaire;OK
+NATIONAL - Contributions Q9 ins_complementaire;OK
+NATIONAL - Couverture geographique ins_complementaire;OK
+NATIONAL - Bornes n_reference;OK
+NATIONAL - Valeurs finies n_reference;OK
+NATIONAL - Absence imputation n_reference;OK
+NATIONAL - Contributions Q9 n_reference;OK
+NATIONAL - Couverture geographique n_reference;OK
+NATIONAL - Aucun Q9 n_reference;OK
+NATIONAL - Bornes n_complementaire;OK
+NATIONAL - Valeurs finies n_complementaire;OK
+NATIONAL - Absence imputation n_complementaire;OK
+NATIONAL - Contributions Q9 n_complementaire;OK
+NATIONAL - Couverture geographique n_complementaire;OK
+REGIONAL - Bornes glo_reference;OK
+REGIONAL - Valeurs finies glo_reference;OK
+REGIONAL - Absence imputation glo_reference;OK
+REGIONAL - Contributions Q9 glo_reference;OK
+REGIONAL - Couverture geographique glo_reference;OK
+REGIONAL - Aucun Q9 glo_reference;OK
+REGIONAL - Bornes glo_complementaire;OK
+REGIONAL - Valeurs finies glo_complementaire;OK
+REGIONAL - Absence imputation glo_complementaire;OK
+REGIONAL - Contributions Q9 glo_complementaire;OK
+REGIONAL - Couverture geographique glo_complementaire;OK
+REGIONAL - Bornes ins_reference;OK
+REGIONAL - Valeurs finies ins_reference;OK
+REGIONAL - Absence imputation ins_reference;OK
+REGIONAL - Contributions Q9 ins_reference;OK
+REGIONAL - Couverture geographique ins_reference;OK
+REGIONAL - Aucun Q9 ins_reference;OK
+REGIONAL - Bornes ins_complementaire;OK
+REGIONAL - Valeurs finies ins_complementaire;OK
+REGIONAL - Absence imputation ins_complementaire;OK
+REGIONAL - Contributions Q9 ins_complementaire;OK
+REGIONAL - Couverture geographique ins_complementaire;OK
+REGIONAL - Bornes n_reference;OK
+REGIONAL - Valeurs finies n_reference;OK
+REGIONAL - Absence imputation n_reference;OK
+REGIONAL - Contributions Q9 n_reference;OK
+REGIONAL - Couverture geographique n_reference;OK
+REGIONAL - Aucun Q9 n_reference;OK
+REGIONAL - Bornes n_complementaire;OK
+REGIONAL - Valeurs finies n_complementaire;OK
+REGIONAL - Absence imputation n_complementaire;OK
+REGIONAL - Contributions Q9 n_complementaire;OK
+REGIONAL - Couverture geographique n_complementaire;OK
+390 combinaisons annuelles;OK
+30 combinaisons nationales;OK
+360 combinaisons regionales;OK
+Conservation des paires annuelles;OK
+Douze combinaisons REC06C retrouvees;OK
+Concordance exacte des paires REC06C;OK
+25 TCH superieurs a 100 %;OK
+Aucun doublon parmi les anomalies TCH;OK
+Neuf TCO principaux superieurs a 100 %;OK
+Neuf TCO stricts superieurs a 100 %;OK
+Memes occurrences TCO dans les deux modes;OK
+Douze differences de disponibilite TCO;OK
+43824 rapprochements territoriaux;OK
+Toutes les heures territoriales rapprochees;OK
+Dix regles analytiques documentees;OK
+Dimensions nationales conservees;OK
+Dimensions regionales conservees;OK

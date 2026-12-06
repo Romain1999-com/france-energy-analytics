@@ -1,0 +1,223 @@
+﻿niveau;mode;variable;lignes;presents;absents
+national;principal;id_heure;43824;43824;0
+national;principal;date_heure_utc;43824;43824;0
+national;principal;annee;43824;43824;0
+national;principal;energie_Consommation (MW);43824;43819;5
+national;principal;energie_Prévision J-1 (MW);43824;43819;5
+national;principal;energie_Prévision J (MW);43824;43771;53
+national;principal;energie_Fioul (MW);43824;43819;5
+national;principal;energie_Charbon (MW);43824;43819;5
+national;principal;energie_Gaz (MW);43824;43819;5
+national;principal;energie_Nucléaire (MW);43824;43819;5
+national;principal;energie_Eolien (MW);43824;43819;5
+national;principal;energie_Solaire (MW);43824;43819;5
+national;principal;energie_Hydraulique (MW);43824;43819;5
+national;principal;energie_Pompage (MW);43824;43819;5
+national;principal;energie_Bioénergies (MW);43824;43819;5
+national;principal;energie_Ech. physiques (MW);43824;43819;5
+national;principal;energie_Taux de CO2 (g/kWh);43824;43819;5
+national;principal;energie_Ech. comm. Angleterre (MW);43824;43819;5
+national;principal;energie_Ech. comm. Espagne (MW);43824;43819;5
+national;principal;energie_Ech. comm. Italie (MW);43824;43819;5
+national;principal;energie_Ech. comm. Suisse (MW);43824;43819;5
+national;principal;energie_Ech. comm. Allemagne-Belgique (MW);43824;43819;5
+national;principal;energie_Fioul - TAC (MW);43824;43819;5
+national;principal;energie_Fioul - Cogénération (MW);43824;43819;5
+national;principal;energie_Fioul - Autres (MW);43824;43819;5
+national;principal;energie_Gaz - TAC (MW);43824;43819;5
+national;principal;energie_Gaz - Cogénération (MW);43824;43819;5
+national;principal;energie_Gaz - CCG (MW);43824;43819;5
+national;principal;energie_Gaz - Autres (MW);43824;43819;5
+national;principal;energie_Hydraulique - Fil de l'eau + éclusée (MW);43824;43819;5
+national;principal;energie_Hydraulique - Lacs (MW);43824;43819;5
+national;principal;energie_Hydraulique - STEP turbinage (MW);43824;43819;5
+national;principal;energie_Bioénergies - Déchets (MW);43824;43819;5
+national;principal;energie_Bioénergies - Biomasse (MW);43824;43819;5
+national;principal;energie_Bioénergies - Biogaz (MW);43824;43819;5
+national;principal;energie_Thermique_calcule (MW);43824;43819;5
+national;principal;energie_Production_totale_calculee (MW);43824;43819;5
+national;principal;energie_Production_renouvelable_calculee (MW);43824;43819;5
+national;principal;energie_Consommation_estimee (MWh);43824;43819;5
+national;principal;energie_Production_estimee (MWh);43824;43819;5
+national;principal;energie_Production_renouvelable_estimee (MWh);43824;43819;5
+national;principal;energie_Part_renouvelable_calculee (%);43824;43819;5
+national;principal;meteo_T;43824;43824;0
+national;principal;meteo_TN;43824;43824;0
+national;principal;meteo_TX;43824;43824;0
+national;principal;meteo_RR1;43824;43824;0
+national;principal;meteo_FF;43824;43824;0
+national;principal;meteo_DD;43824;43824;0
+national;principal;meteo_GLO;43824;3641;40183
+national;principal;meteo_INS;43824;2687;41137
+national;principal;meteo_U;43824;43824;0
+national;principal;meteo_TD;43824;43824;0
+national;principal;meteo_FXI;43824;43824;0
+national;principal;meteo_FXY;43824;43824;0
+national;principal;meteo_PSTAT;43824;43824;0
+national;principal;meteo_PMER;43824;43824;0
+national;principal;meteo_N;43824;250;43574
+national;principal;population_totale;43824;43824;0
+national;principal;statut_population;43824;43824;0
+national;strict;id_heure;43824;43824;0
+national;strict;date_heure_utc;43824;43824;0
+national;strict;annee;43824;43824;0
+national;strict;energie_Consommation (MW);43824;43818;6
+national;strict;energie_Prévision J-1 (MW);43824;43814;10
+national;strict;energie_Prévision J (MW);43824;43766;58
+national;strict;energie_Fioul (MW);43824;43818;6
+national;strict;energie_Charbon (MW);43824;43819;5
+national;strict;energie_Gaz (MW);43824;43818;6
+national;strict;energie_Nucléaire (MW);43824;43818;6
+national;strict;energie_Eolien (MW);43824;43818;6
+national;strict;energie_Solaire (MW);43824;43819;5
+national;strict;energie_Hydraulique (MW);43824;43818;6
+national;strict;energie_Pompage (MW);43824;43818;6
+national;strict;energie_Bioénergies (MW);43824;43818;6
+national;strict;energie_Ech. physiques (MW);43824;43818;6
+national;strict;energie_Taux de CO2 (g/kWh);43824;43819;5
+national;strict;energie_Ech. comm. Angleterre (MW);43824;43816;8
+national;strict;energie_Ech. comm. Espagne (MW);43824;43817;7
+national;strict;energie_Ech. comm. Italie (MW);43824;43815;9
+national;strict;energie_Ech. comm. Suisse (MW);43824;43815;9
+national;strict;energie_Ech. comm. Allemagne-Belgique (MW);43824;43814;10
+national;strict;energie_Fioul - TAC (MW);43824;43819;5
+national;strict;energie_Fioul - Cogénération (MW);43824;43818;6
+national;strict;energie_Fioul - Autres (MW);43824;43819;5
+national;strict;energie_Gaz - TAC (MW);43824;43819;5
+national;strict;energie_Gaz - Cogénération (MW);43824;43819;5
+national;strict;energie_Gaz - CCG (MW);43824;43818;6
+national;strict;energie_Gaz - Autres (MW);43824;43818;6
+national;strict;energie_Hydraulique - Fil de l'eau + éclusée (MW);43824;43818;6
+national;strict;energie_Hydraulique - Lacs (MW);43824;43818;6
+national;strict;energie_Hydraulique - STEP turbinage (MW);43824;43818;6
+national;strict;energie_Bioénergies - Déchets (MW);43824;43818;6
+national;strict;energie_Bioénergies - Biomasse (MW);43824;43818;6
+national;strict;energie_Bioénergies - Biogaz (MW);43824;43818;6
+national;strict;energie_Thermique_calcule (MW);43824;43818;6
+national;strict;energie_Production_totale_calculee (MW);43824;43818;6
+national;strict;energie_Production_renouvelable_calculee (MW);43824;43818;6
+national;strict;energie_Consommation_estimee (MWh);43824;43818;6
+national;strict;energie_Production_estimee (MWh);43824;43818;6
+national;strict;energie_Production_renouvelable_estimee (MWh);43824;43818;6
+national;strict;energie_Part_renouvelable_calculee (%);43824;43818;6
+national;strict;meteo_T;43824;43824;0
+national;strict;meteo_TN;43824;43824;0
+national;strict;meteo_TX;43824;43824;0
+national;strict;meteo_RR1;43824;43824;0
+national;strict;meteo_FF;43824;43824;0
+national;strict;meteo_DD;43824;43824;0
+national;strict;meteo_GLO;43824;3641;40183
+national;strict;meteo_INS;43824;2687;41137
+national;strict;meteo_U;43824;43824;0
+national;strict;meteo_TD;43824;43824;0
+national;strict;meteo_FXI;43824;43824;0
+national;strict;meteo_FXY;43824;43824;0
+national;strict;meteo_PSTAT;43824;43824;0
+national;strict;meteo_PMER;43824;43824;0
+national;strict;meteo_N;43824;250;43574
+national;strict;population_totale;43824;43824;0
+national;strict;statut_population;43824;43824;0
+regional;principal;code_region;525888;525888;0
+regional;principal;id_heure;525888;525888;0
+regional;principal;date_heure_utc;525888;525888;0
+regional;principal;annee;525888;525888;0
+regional;principal;energie_Consommation (MW);525888;525828;60
+regional;principal;energie_Thermique (MW);525888;525828;60
+regional;principal;energie_Nucléaire (MW);525888;525828;60
+regional;principal;energie_Eolien (MW);525888;525828;60
+regional;principal;energie_Solaire (MW);525888;525828;60
+regional;principal;energie_Hydraulique (MW);525888;525828;60
+regional;principal;energie_Pompage (MW);525888;525828;60
+regional;principal;energie_Bioénergies (MW);525888;525828;60
+regional;principal;energie_Ech. physiques (MW);525888;525828;60
+regional;principal;energie_Eolien terrestre;525888;210504;315384
+regional;principal;energie_Eolien offshore;525888;210504;315384
+regional;principal;energie_TCO Thermique (%);525888;525828;60
+regional;principal;energie_TCO Nucléaire (%);525888;525828;60
+regional;principal;energie_TCO Eolien (%);525888;525828;60
+regional;principal;energie_TCO Solaire (%);525888;525828;60
+regional;principal;energie_TCO Hydraulique (%);525888;525828;60
+regional;principal;energie_TCO Bioénergies (%);525888;525828;60
+regional;principal;energie_TCH Thermique (%);525888;525828;60
+regional;principal;energie_TCH Nucléaire (%);525888;306733;219155
+regional;principal;energie_TCH Eolien (%);525888;525828;60
+regional;principal;energie_TCH Solaire (%);525888;525828;60
+regional;principal;energie_TCH Hydraulique (%);525888;525828;60
+regional;principal;energie_TCH Bioénergies (%);525888;525828;60
+regional;principal;energie_Production_totale_calculee (MW);525888;525828;60
+regional;principal;energie_Production_renouvelable_calculee (MW);525888;525828;60
+regional;principal;energie_Consommation_estimee (MWh);525888;525828;60
+regional;principal;energie_Production_estimee (MWh);525888;525828;60
+regional;principal;energie_Production_renouvelable_estimee (MWh);525888;525828;60
+regional;principal;energie_Part_renouvelable_calculee (%);525888;525828;60
+regional;principal;meteo_T;525888;525888;0
+regional;principal;meteo_TN;525888;525888;0
+regional;principal;meteo_TX;525888;525888;0
+regional;principal;meteo_RR1;525888;525888;0
+regional;principal;meteo_FF;525888;525888;0
+regional;principal;meteo_DD;525888;525888;0
+regional;principal;meteo_GLO;525888;3725;522163
+regional;principal;meteo_INS;525888;2808;523080
+regional;principal;meteo_U;525888;525888;0
+regional;principal;meteo_TD;525888;525888;0
+regional;principal;meteo_FXI;525888;525888;0
+regional;principal;meteo_FXY;525888;525888;0
+regional;principal;meteo_PSTAT;525888;525888;0
+regional;principal;meteo_PMER;525888;525888;0
+regional;principal;meteo_N;525888;251;525637
+regional;principal;population_totale;525888;525888;0
+regional;principal;statut_population;525888;525888;0
+regional;principal;consommation_estimee_kWh_par_habitant;525888;525828;60
+regional;principal;production_estimee_kWh_par_habitant;525888;525828;60
+regional;strict;code_region;525888;525888;0
+regional;strict;id_heure;525888;525888;0
+regional;strict;date_heure_utc;525888;525888;0
+regional;strict;annee;525888;525888;0
+regional;strict;energie_Consommation (MW);525888;525816;72
+regional;strict;energie_Thermique (MW);525888;525822;66
+regional;strict;energie_Nucléaire (MW);525888;525821;67
+regional;strict;energie_Eolien (MW);525888;525816;72
+regional;strict;energie_Solaire (MW);525888;525828;60
+regional;strict;energie_Hydraulique (MW);525888;525821;67
+regional;strict;energie_Pompage (MW);525888;525825;63
+regional;strict;energie_Bioénergies (MW);525888;525818;70
+regional;strict;energie_Ech. physiques (MW);525888;525816;72
+regional;strict;energie_Eolien terrestre;525888;210492;315396
+regional;strict;energie_Eolien offshore;525888;210501;315387
+regional;strict;energie_TCO Thermique (%);525888;525816;72
+regional;strict;energie_TCO Nucléaire (%);525888;525816;72
+regional;strict;energie_TCO Eolien (%);525888;525816;72
+regional;strict;energie_TCO Solaire (%);525888;525816;72
+regional;strict;energie_TCO Hydraulique (%);525888;525816;72
+regional;strict;energie_TCO Bioénergies (%);525888;525816;72
+regional;strict;energie_TCH Thermique (%);525888;525822;66
+regional;strict;energie_TCH Nucléaire (%);525888;306726;219162
+regional;strict;energie_TCH Eolien (%);525888;525816;72
+regional;strict;energie_TCH Solaire (%);525888;525828;60
+regional;strict;energie_TCH Hydraulique (%);525888;525821;67
+regional;strict;energie_TCH Bioénergies (%);525888;525818;70
+regional;strict;energie_Production_totale_calculee (MW);525888;525816;72
+regional;strict;energie_Production_renouvelable_calculee (MW);525888;525816;72
+regional;strict;energie_Consommation_estimee (MWh);525888;525816;72
+regional;strict;energie_Production_estimee (MWh);525888;525816;72
+regional;strict;energie_Production_renouvelable_estimee (MWh);525888;525816;72
+regional;strict;energie_Part_renouvelable_calculee (%);525888;525816;72
+regional;strict;meteo_T;525888;525888;0
+regional;strict;meteo_TN;525888;525888;0
+regional;strict;meteo_TX;525888;525888;0
+regional;strict;meteo_RR1;525888;525888;0
+regional;strict;meteo_FF;525888;525888;0
+regional;strict;meteo_DD;525888;525888;0
+regional;strict;meteo_GLO;525888;3725;522163
+regional;strict;meteo_INS;525888;2808;523080
+regional;strict;meteo_U;525888;525888;0
+regional;strict;meteo_TD;525888;525888;0
+regional;strict;meteo_FXI;525888;525888;0
+regional;strict;meteo_FXY;525888;525888;0
+regional;strict;meteo_PSTAT;525888;525888;0
+regional;strict;meteo_PMER;525888;525888;0
+regional;strict;meteo_N;525888;251;525637
+regional;strict;population_totale;525888;525888;0
+regional;strict;statut_population;525888;525888;0
+regional;strict;consommation_estimee_kWh_par_habitant;525888;525816;72
+regional;strict;production_estimee_kWh_par_habitant;525888;525816;72

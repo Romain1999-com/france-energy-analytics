@@ -1,0 +1,3201 @@
+{
+	"etape" : "P09_REC10G_FIX01",
+	"base" : "france_energy_analytics",
+	"champs_nationaux_controles" : 84,
+	"champs_regionaux_controles" : 66,
+	"champs_total" : 150,
+	"champs_conformes" : 147,
+	"champs_non_conformes" : 3,
+	"champs_incompatibles_calcul" : 1,
+	"details_non_conformes" : [
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_reference",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 3641
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 40183
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 3641,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "NON_CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_reference_part_q9_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 2687
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 41137
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 2687,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "NON_CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_reference_part_q9_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "null",
+					"nombre" : 525643
+				},
+				{
+					"type_bson" : "string",
+					"nombre" : 245
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 245,
+			"valeurs_incompatibles_calcul" : 245,
+			"statut" : "NON_CONFORME"
+		}
+	],
+	"details_incompatibles_calcul" : [
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_reference_part_q9_pct",
+			"nombre" : 245,
+			"exemples" : [
+				{
+					"code_region" : "11",
+					"id_heure" : 3225,
+					"date_heure_utc" : ISODate("2021-05-15T07:00:00Z"),
+					"valeur" : "0",
+					"type_bson" : "string"
+				},
+				{
+					"code_region" : "11",
+					"id_heure" : 23131,
+					"date_heure_utc" : ISODate("2023-08-22T17:00:00Z"),
+					"valeur" : "0",
+					"type_bson" : "string"
+				},
+				{
+					"code_region" : "28",
+					"id_heure" : 53,
+					"date_heure_utc" : ISODate("2021-01-03T03:00:00Z"),
+					"valeur" : "0",
+					"type_bson" : "string"
+				},
+				{
+					"code_region" : "28",
+					"id_heure" : 101,
+					"date_heure_utc" : ISODate("2021-01-05T03:00:00Z"),
+					"valeur" : "0",
+					"type_bson" : "string"
+				},
+				{
+					"code_region" : "28",
+					"id_heure" : 128,
+					"date_heure_utc" : ISODate("2021-01-06T06:00:00Z"),
+					"valeur" : "0",
+					"type_bson" : "string"
+				}
+			]
+		}
+	],
+	"diagnostics_complets" : [
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_reference_contributions",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_reference_contributions_q9",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_reference_departements_contributeurs",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_reference_departements_attendus",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_reference_mesure_disponible",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_reference_regions_contributrices",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_reference_regions_attendues",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_reference",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 3641
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 40183
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 3641,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "NON_CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_reference_somme",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 3641
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 40183
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_reference_minimum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 3641
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 40183
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_reference_maximum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 3641
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 40183
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_reference_part_q9_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 3641
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 40183
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_reference_couverture_geographique_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_reference_couverture_regions_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_complementaire_contributions",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_complementaire_contributions_q9",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_complementaire_departements_contributeurs",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_complementaire_departements_attendus",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_complementaire_mesure_disponible",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_complementaire_regions_contributrices",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_complementaire_regions_attendues",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_complementaire",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_complementaire_somme",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_complementaire_minimum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_complementaire_maximum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_complementaire_part_q9_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_complementaire_couverture_geographique_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "glo_complementaire_couverture_regions_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_reference_contributions",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_reference_contributions_q9",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_reference_departements_contributeurs",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_reference_departements_attendus",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_reference_mesure_disponible",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_reference_regions_contributrices",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_reference_regions_attendues",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_reference",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 2687
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 41137
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_reference_somme",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 2687
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 41137
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_reference_minimum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 2687
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 41137
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_reference_maximum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 2687
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 41137
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_reference_part_q9_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 2687
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 41137
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 2687,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "NON_CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_reference_couverture_geographique_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_reference_couverture_regions_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_complementaire_contributions",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_complementaire_contributions_q9",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_complementaire_departements_contributeurs",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_complementaire_departements_attendus",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_complementaire_mesure_disponible",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_complementaire_regions_contributrices",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_complementaire_regions_attendues",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_complementaire",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_complementaire_somme",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_complementaire_minimum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_complementaire_maximum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_complementaire_part_q9_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_complementaire_couverture_geographique_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "ins_complementaire_couverture_regions_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_reference_contributions",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_reference_contributions_q9",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_reference_departements_contributeurs",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_reference_departements_attendus",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_reference_mesure_disponible",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_reference_regions_contributrices",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_reference_regions_attendues",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_reference",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 244
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 43580
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_reference_somme",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 244
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 43580
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_reference_minimum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 244
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 43580
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_reference_maximum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 244
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 43580
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_reference_part_q9_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 244
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 43580
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_reference_couverture_geographique_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_reference_couverture_regions_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_complementaire_contributions",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_complementaire_contributions_q9",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_complementaire_departements_contributeurs",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_complementaire_departements_attendus",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_complementaire_mesure_disponible",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_complementaire_regions_contributrices",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_complementaire_regions_attendues",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_complementaire",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_complementaire_somme",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_complementaire_minimum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_complementaire_maximum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_complementaire_part_q9_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_complementaire_couverture_geographique_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "NATIONAL",
+			"collection" : "p09_solaire_national",
+			"champ" : "n_complementaire_couverture_regions_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 43824
+				}
+			],
+			"documents_attendus" : 43824,
+			"documents_observes" : 43824,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_reference_contributions",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_reference_contributions_q9",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_reference_departements_contributeurs",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_reference_departements_attendus",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_reference_mesure_disponible",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_reference",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 3725
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 522163
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_reference_somme",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 3725
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 522163
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_reference_minimum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 3725
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 522163
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_reference_maximum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 3725
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 522163
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_reference_part_q9_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 3725
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 522163
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_reference_couverture_geographique_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_complementaire_contributions",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_complementaire_contributions_q9",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_complementaire_departements_contributeurs",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_complementaire_departements_attendus",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_complementaire_mesure_disponible",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_complementaire",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_complementaire_somme",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_complementaire_minimum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_complementaire_maximum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_complementaire_part_q9_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "glo_complementaire_couverture_geographique_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_reference_contributions",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_reference_contributions_q9",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_reference_departements_contributeurs",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_reference_departements_attendus",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_reference_mesure_disponible",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_reference",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 2808
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 523080
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_reference_somme",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 2808
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 523080
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_reference_minimum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 2808
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 523080
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_reference_maximum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 2808
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 523080
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_reference_part_q9_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 2808
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 523080
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_reference_couverture_geographique_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_complementaire_contributions",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_complementaire_contributions_q9",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_complementaire_departements_contributeurs",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_complementaire_departements_attendus",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_complementaire_mesure_disponible",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_complementaire",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_complementaire_somme",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_complementaire_minimum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_complementaire_maximum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_complementaire_part_q9_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "ins_complementaire_couverture_geographique_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_reference_contributions",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_reference_contributions_q9",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_reference_departements_contributeurs",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_reference_departements_attendus",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_reference_mesure_disponible",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_reference",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 245
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 525643
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_reference_somme",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 245
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 525643
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_reference_minimum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 245
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 525643
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_reference_maximum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 245
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 525643
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_reference_part_q9_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "null",
+					"nombre" : 525643
+				},
+				{
+					"type_bson" : "string",
+					"nombre" : 245
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 245,
+			"valeurs_incompatibles_calcul" : 245,
+			"statut" : "NON_CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_reference_couverture_geographique_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_complementaire_contributions",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_complementaire_contributions_q9",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_complementaire_departements_contributeurs",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_complementaire_departements_attendus",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_complementaire_mesure_disponible",
+			"types_attendus" : [
+				"int"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "int",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_complementaire",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 473474
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 52414
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_complementaire_somme",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 473474
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 52414
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_complementaire_minimum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 473474
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 52414
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_complementaire_maximum",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 473474
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 52414
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_complementaire_part_q9_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 473474
+				},
+				{
+					"type_bson" : "null",
+					"nombre" : 52414
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		},
+		{
+			"perimetre" : "REGIONAL",
+			"collection" : "p09_solaire_regional",
+			"champ" : "n_complementaire_couverture_geographique_pct",
+			"types_attendus" : [
+				"double",
+				"null"
+			],
+			"types_observes" : [
+				{
+					"type_bson" : "double",
+					"nombre" : 525888
+				}
+			],
+			"documents_attendus" : 525888,
+			"documents_observes" : 525888,
+			"valeurs_non_conformes" : 0,
+			"valeurs_incompatibles_calcul" : 0,
+			"statut" : "CONFORME"
+		}
+	],
+	"modification_donnees" : false,
+	"statut_global" : "ECARTS_TYPES_BSON_IDENTIFIES"
+}

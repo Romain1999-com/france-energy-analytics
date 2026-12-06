@@ -1,0 +1,5 @@
+﻿fichier,departement,periode,enregistrements_reference,enregistrements_parcourus,nombre_blocs,occurrences_attendues,occurrences_extraites,ecart,ecart_horodatage_historique_ns,ecart_horodatage_historique_secondes,statut_horodatage_historique,statut
+HOR_departement_09_periode_2025-2026.csv.gz,09,2025-2026,221361,221361,5,5,5,0,0,0.0,IDENTIQUE,OK
+HOR_departement_34_periode_2025-2026.csv.gz,34,2025-2026,477854,477854,10,4,4,0,0,0.0,IDENTIQUE,OK
+HOR_departement_64_periode_2025-2026.csv.gz,64,2025-2026,519159,519159,11,25,25,0,1000000000,1.0,ECART_TOLERE,OK
+HOR_departement_73_periode_2025-2026.csv.gz,73,2025-2026,781532,781532,16,15,15,0,0,0.0,IDENTIQUE,OK

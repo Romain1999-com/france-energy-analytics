@@ -1,0 +1,11 @@
+﻿id_regle;situation;decision_proposee;modification_source;suppression_physique;imputation;statut
+P01;Doublon temporel;Investiguer avant correction;False;False;False;PROVISOIRE
+P02;Creneau manquant;Conserver absence avant qualification;False;False;False;PROVISOIRE
+P03;Incoherence heure locale UTC;Verifier transition et decalage;False;False;False;PROVISOIRE
+P04;Valeur absente;Conserver NULL et qualifier;False;False;False;PROVISOIRE
+P05;Zero energetique;Conserver sauf anomalie demontree;False;False;False;PROVISOIRE
+P06;Pompage negatif;Conserver sous reserve convention;False;False;False;PROVISOIRE
+P07;Echange physique signe;Conserver sous reserve convention;False;False;False;PROVISOIRE
+P08;TCO ou TCH atypique;Verifier definition et denominateur;False;False;False;PROVISOIRE
+P09;Colonne entierement vide;Exclure uniquement du modele analytique;False;False;False;PROVISOIRE
+P10;Variable constante;Exclure provisoirement analyse principale;False;False;False;PROVISOIRE

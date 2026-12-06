@@ -1,0 +1,2 @@
+﻿nombre_enregistrements,nombre_cles_distinctes,nombre_cles_uniques,nombre_cles_dupliquees,lignes_concernees,lignes_excedentaires,occurrences_maximales,taux_doublons_pct,doublons_identiques,doublons_contradictoires,lignes_a_supprimer,lignes_a_isoler,taux_unicite_pct,statut
+106812518,106812518,106812518,0,0,0,1,0.0,0,0,0,0,100.0,VALIDE

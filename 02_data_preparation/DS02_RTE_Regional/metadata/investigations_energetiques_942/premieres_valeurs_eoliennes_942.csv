@@ -1,0 +1,37 @@
+﻿code_region;variable;premiere_valeur_positive;nombre_valeurs_positives
+11;Eolien (MW);2020-12-31 23:00:00+00:00;81712
+11;Eolien terrestre;2023-12-31 23:30:00+00:00;32542
+11;Eolien offshore;;0
+24;Eolien (MW);2020-12-31 23:00:00+00:00;87353
+24;Eolien terrestre;2023-12-31 23:30:00+00:00;35048
+24;Eolien offshore;;0
+27;Eolien (MW);2020-12-31 23:00:00+00:00;87363
+27;Eolien terrestre;2023-12-31 23:30:00+00:00;34880
+27;Eolien offshore;;0
+28;Eolien (MW);2020-12-31 23:00:00+00:00;86567
+28;Eolien terrestre;2023-12-31 23:30:00+00:00;34996
+28;Eolien offshore;2023-12-31 23:30:00+00:00;31404
+32;Eolien (MW);2020-12-31 23:00:00+00:00;87635
+32;Eolien terrestre;2023-12-31 23:30:00+00:00;35080
+32;Eolien offshore;;0
+44;Eolien (MW);2020-12-31 23:00:00+00:00;87636
+44;Eolien terrestre;2023-12-31 23:30:00+00:00;35081
+44;Eolien offshore;;0
+52;Eolien (MW);2020-12-31 23:00:00+00:00;87206
+52;Eolien terrestre;2023-12-31 23:30:00+00:00;35003
+52;Eolien offshore;2023-12-31 23:30:00+00:00;32311
+53;Eolien (MW);2020-12-31 23:00:00+00:00;86991
+53;Eolien terrestre;2023-12-31 23:30:00+00:00;34907
+53;Eolien offshore;2023-12-31 23:30:00+00:00;31360
+75;Eolien (MW);2020-12-31 23:00:00+00:00;87638
+75;Eolien terrestre;2023-12-31 23:30:00+00:00;35083
+75;Eolien offshore;;0
+76;Eolien (MW);2020-12-31 23:00:00+00:00;87511
+76;Eolien terrestre;2023-12-31 23:30:00+00:00;34962
+76;Eolien offshore;;0
+84;Eolien (MW);2020-12-31 23:00:00+00:00;87466
+84;Eolien terrestre;2023-12-31 23:30:00+00:00;34986
+84;Eolien offshore;;0
+93;Eolien (MW);2020-12-31 23:00:00+00:00;78683
+93;Eolien terrestre;2023-12-31 23:30:00+00:00;30295
+93;Eolien offshore;2024-11-19 13:30:00+00:00;14506

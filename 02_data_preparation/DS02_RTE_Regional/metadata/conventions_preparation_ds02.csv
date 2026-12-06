@@ -1,0 +1,19 @@
+﻿id_convention;parametre;description;version
+C01;CALENDRIER;Annees Europe/Paris et cles horaires UTC;DS02_PREPARATION_V1.0
+C02;GEOGRAPHIE;12 regions continentales;DS02_PREPARATION_V1.0
+C03;DOUBLONS;Application du registre temporel RTE valide;DS02_PREPARATION_V1.0
+C04;VALEURS_MANQUANTES;Aucune imputation;DS02_PREPARATION_V1.0
+C05;PUISSANCE;Moyenne des deux mesures attendues;DS02_PREPARATION_V1.0
+C06;ENERGIE;Estimation par puissance moyenne et duree de 1 heure;DS02_PREPARATION_V1.0
+C07;TCO;Production horaire / consommation horaire x 100;DS02_PREPARATION_V1.0
+C08;TCH;Moyenne temporelle complete, usage complementaire;DS02_PREPARATION_V1.0
+C09;TAUX;Aucun ecretage a 100 pour cent;DS02_PREPARATION_V1.0
+C10;EOLIEN_DETAILLE;Usage complementaire limite a 2024-2025;DS02_PREPARATION_V1.0
+C11;BATTERIES;Exclusion analytique et conservation source;DS02_PREPARATION_V1.0
+C12;RESERVES;Exclusion individuelle dans la version stricte;DS02_PREPARATION_V1.0
+C13;PRODUCTION_TOTALE;Somme des six filieres principales hors pompage;DS02_PREPARATION_V1.0
+C14;RENOUVELABLES;Proxy eolien solaire hydraulique et bioenergies;DS02_PREPARATION_V1.0
+C15;ECHANGES;Conservation du signe, aucune egalite forcee avec DS01;DS02_PREPARATION_V1.0
+C16;SYNTHESES_ANNUELLES;Sommes observees non extrapolees;DS02_PREPARATION_V1.0
+C17;CERTIFICATION;Indicateurs derives non certifies par RTE;DS02_PREPARATION_V1.0
+C18;QUALITE_TCO;Comptages sources distincts de la validite du ratio recalcule;DS02_PREPARATION_V1.0

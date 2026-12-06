@@ -1,0 +1,6 @@
+﻿annee;statut_estimation;annee_arrete_resultats;date_reference;feuille_source;cellule_justificative;mention_officielle;source;version_source;validation_documentaire
+2021;DEFINITIF;2023;2021-01-01;2021;A28;Source : Insee - Estimations de population (résultats définitifs arrêtés fin 2023);INSEE;2025-12-23;VALIDEE
+2022;DEFINITIF;2024;2022-01-01;2022;A28;Source : Insee - Estimations de population (résultats définitifs arrêtés fin 2024);INSEE;2025-12-23;VALIDEE
+2023;DEFINITIF;2025;2023-01-01;2023;A28;Source : Insee - Estimations de population (résultats définitifs arrêtés fin 2025);INSEE;2025-12-23;VALIDEE
+2024;PROVISOIRE;2025;2024-01-01;2024;A28;Source : Insee - Estimations de population (résultats provisoires arrêtés fin 2025);INSEE;2025-12-23;VALIDEE
+2025;PROVISOIRE;2025;2025-01-01;2025;A28;Source : Insee - Estimations de population (résultats provisoires arrêtés fin 2025);INSEE;2025-12-23;VALIDEE

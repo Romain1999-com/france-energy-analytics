@@ -1,0 +1,7 @@
+date_heure_utc;n_historique;somme_historique;maximum_historique;n_p09;somme_p09;ecart_n;ecart_somme;variable;justifie;fichier_source;code_departement;code_region
+2021-06-17T18:00:00.000Z;1;9.0;9.0;0.0;0.0;1.0;9.0;N;True;HOR_departement_14_periode_2020-2024.csv.gz;14;28
+2023-05-14T03:00:00.000Z;1;9.0;9.0;0.0;0.0;1.0;9.0;N;True;HOR_departement_29_periode_2020-2024.csv.gz;29;53
+2023-09-14T01:00:00.000Z;1;9.0;9.0;0.0;0.0;1.0;9.0;N;True;HOR_departement_29_periode_2020-2024.csv.gz;29;53
+2021-02-25T07:00:00.000Z;1;9.0;9.0;0.0;0.0;1.0;9.0;N;True;HOR_departement_40_periode_2020-2024.csv.gz;40;75
+2021-09-05T12:00:00.000Z;1;9.0;9.0;0.0;0.0;1.0;9.0;N;True;HOR_departement_50_periode_2020-2024.csv.gz;50;28
+2022-03-29T18:00:00.000Z;1;9.0;9.0;0.0;0.0;1.0;9.0;N;True;HOR_departement_50_periode_2020-2024.csv.gz;50;28

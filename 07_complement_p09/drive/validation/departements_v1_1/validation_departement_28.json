@@ -1,0 +1,23 @@
+{
+    "version": "P09_SOLAIRE_V1.1",
+    "code_departement": "28",
+    "code_region": "24",
+    "sha256_configuration": "ea94d9b465d9e83b8e57af06806a82bbf5b47ebce2d6a6b4681a8fcfd14b1c94",
+    "sha256_algorithme": "8cc2529ad9ca476cac99287446e54bc9f81f0f88a8a8d08d412b3bea8d6e0b6a",
+    "origine_validation": "P09_REC04C",
+    "nombre_fichiers": 2,
+    "doublons_interfichiers": 0,
+    "fichiers": [
+        {
+            "fichier_source": "HOR_departement_28_periode_2020-2024.csv.gz",
+            "sha256_checkpoint": "528dec7e9d1bb3b7ce57a3120e86076d6e7cf114df546056981c5630dc2dec3d",
+            "sha256_metadata": "f496d3f5eb64c7d19c3cb700f45b0bfdf1e630a3c9f7ee264f6c57caa6bf94a6"
+        },
+        {
+            "fichier_source": "HOR_departement_28_periode_2025-2026.csv.gz",
+            "sha256_checkpoint": "84a18d3d9545ff9319ac90f89d14c00879cbe339f25be09b0320abbc24e1a69e",
+            "sha256_metadata": "4141951353172ba446df819d5bf9f675441456c2862682dc3bbc859e95d7187f"
+        }
+    ],
+    "statut": "DEPARTEMENT_P09_VALIDE"
+}

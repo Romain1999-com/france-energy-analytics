@@ -1,0 +1,29 @@
+controle;attendu;observe;statut
+Fichier source disponible;True;True;CONFORME
+Nombre d'identifiants cibles;19;19;CONFORME
+Nombre de colonnes source;101;101;CONFORME
+Unicite des noms de colonnes;101;101;CONFORME
+Presence du champ id_heure;True;True;CONFORME
+Presence du champ date_heure_utc;True;True;CONFORME
+Absence du champ parasite nav_result;False;False;CONFORME
+Absence du champ MongoDB _id;False;False;CONFORME
+Nombre total de lignes source;43824;43824;CONFORME
+Lignes de structure invalide;0;0;CONFORME
+Identifiants invalides;0;0;CONFORME
+Nombre d'identifiants distincts;43824;43824;CONFORME
+Nombre de groupes d'identifiants dupliques;0;0;CONFORME
+Borne minimale id_heure;1;1;CONFORME
+Borne maximale id_heure;43824;43824;CONFORME
+Calendrier horaire complet;True;True;CONFORME
+Nombre de lignes extraites;19;19;CONFORME
+Nombre d'identifiants extraits distincts;19;19;CONFORME
+Correspondance exacte des identifiants cibles;[4174, 6730, 6731, 6739, 6807, 6826, 7646, 7835, 8723, 8748, 8771, 8892, 15305, 22405, 22653, 23436, 24092, 31071, 37891];[4174, 6730, 6731, 6739, 6807, 6826, 7646, 7835, 8723, 8748, 8771, 8892, 15305, 22405, 22653, 23436, 24092, 31071, 37891];CONFORME
+Lignes extraites comportant 101 champs;19;19;CONFORME
+Integrite de la source apres lecture;b67ea7ef1c669e4f36552fcd6ec9b61b31dffa59a9d139f882d1c7aee3b046a4;b67ea7ef1c669e4f36552fcd6ec9b61b31dffa59a9d139f882d1c7aee3b046a4;CONFORME
+Absence de fichiers a ecraser;0;0;CONFORME
+Nombre de colonnes exportees;101;101;CONFORME
+Conservation exacte des en-tetes;True;True;CONFORME
+Nombre de lignes exportees;19;19;CONFORME
+Conservation exacte des valeurs originales;True;True;CONFORME
+Nombre de champs metier exportes;1919;1919;CONFORME
+Integrite finale du CSV source;b67ea7ef1c669e4f36552fcd6ec9b61b31dffa59a9d139f882d1c7aee3b046a4;b67ea7ef1c669e4f36552fcd6ec9b61b31dffa59a9d139f882d1c7aee3b046a4;CONFORME

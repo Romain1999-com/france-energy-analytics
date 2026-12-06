@@ -1,0 +1,5 @@
+﻿source;granularite_source;granularite_cible;cle_cible;nombre_lignes_theoriques
+DS01;15_ET_30_MINUTES;HORAIRE_NATIONALE;date_heure_utc;43824
+DS02;30_MINUTES;HORAIRE_REGIONALE;code_region + date_heure_utc;525888
+DS03;HORAIRE_STATION;HORAIRE_REGIONALE;code_region + date_heure_utc;525888
+DS04;ANNUELLE_REGIONALE;ANNUELLE_REGIONALE;code_region + annee;60

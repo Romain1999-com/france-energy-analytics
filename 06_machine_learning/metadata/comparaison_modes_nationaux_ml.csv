@@ -1,0 +1,60 @@
+﻿variable;null_principal;null_strict;null_supplementaires_strict;valeurs_reintroduites_strict;valeurs_communes_modifiees
+id_heure;0;0;0;0;0
+date_heure_utc;0;0;0;0;0
+annee;0;0;0;0;0
+energie_Consommation (MW);5;6;1;0;0
+energie_Prévision J-1 (MW);5;10;5;0;0
+energie_Prévision J (MW);53;58;5;0;0
+energie_Fioul (MW);5;6;1;0;0
+energie_Charbon (MW);5;5;0;0;0
+energie_Gaz (MW);5;6;1;0;0
+energie_Nucléaire (MW);5;6;1;0;0
+energie_Eolien (MW);5;6;1;0;0
+energie_Solaire (MW);5;5;0;0;0
+energie_Hydraulique (MW);5;6;1;0;0
+energie_Pompage (MW);5;6;1;0;0
+energie_Bioénergies (MW);5;6;1;0;0
+energie_Ech. physiques (MW);5;6;1;0;0
+energie_Taux de CO2 (g/kWh);5;5;0;0;0
+energie_Ech. comm. Angleterre (MW);5;8;3;0;0
+energie_Ech. comm. Espagne (MW);5;7;2;0;0
+energie_Ech. comm. Italie (MW);5;9;4;0;0
+energie_Ech. comm. Suisse (MW);5;9;4;0;0
+energie_Ech. comm. Allemagne-Belgique (MW);5;10;5;0;0
+energie_Fioul - TAC (MW);5;5;0;0;0
+energie_Fioul - Cogénération (MW);5;6;1;0;0
+energie_Fioul - Autres (MW);5;5;0;0;0
+energie_Gaz - TAC (MW);5;5;0;0;0
+energie_Gaz - Cogénération (MW);5;5;0;0;0
+energie_Gaz - CCG (MW);5;6;1;0;0
+energie_Gaz - Autres (MW);5;6;1;0;0
+energie_Hydraulique - Fil de l'eau + éclusée (MW);5;6;1;0;0
+energie_Hydraulique - Lacs (MW);5;6;1;0;0
+energie_Hydraulique - STEP turbinage (MW);5;6;1;0;0
+energie_Bioénergies - Déchets (MW);5;6;1;0;0
+energie_Bioénergies - Biomasse (MW);5;6;1;0;0
+energie_Bioénergies - Biogaz (MW);5;6;1;0;0
+energie_Thermique_calcule (MW);5;6;1;0;0
+energie_Production_totale_calculee (MW);5;6;1;0;0
+energie_Production_renouvelable_calculee (MW);5;6;1;0;0
+energie_Consommation_estimee (MWh);5;6;1;0;0
+energie_Production_estimee (MWh);5;6;1;0;0
+energie_Production_renouvelable_estimee (MWh);5;6;1;0;0
+energie_Part_renouvelable_calculee (%);5;6;1;0;0
+meteo_T;0;0;0;0;0
+meteo_TN;0;0;0;0;0
+meteo_TX;0;0;0;0;0
+meteo_RR1;0;0;0;0;0
+meteo_FF;0;0;0;0;0
+meteo_DD;0;0;0;0;0
+meteo_GLO;40183;40183;0;0;0
+meteo_INS;41137;41137;0;0;0
+meteo_U;0;0;0;0;0
+meteo_TD;0;0;0;0;0
+meteo_FXI;0;0;0;0;0
+meteo_FXY;0;0;0;0;0
+meteo_PSTAT;0;0;0;0;0
+meteo_PMER;0;0;0;0;0
+meteo_N;43574;43574;0;0;0
+population_totale;0;0;0;0;0
+statut_population;0;0;0;0;0

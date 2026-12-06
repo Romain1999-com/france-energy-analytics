@@ -1,0 +1,50 @@
+﻿controle;statut
+DataFrame disponible : df_comparaison_paires_rte;OK
+DataFrame disponible : df_detail_comparaison_rte;OK
+DataFrame disponible : df_integrite_comparaison_rte;OK
+140 paires initiales disponibles;OK
+3480 comparaisons initiales disponibles;OK
+Identifiants des comparaisons initiales uniques;OK
+DS01 - source accessible;OK
+DS01 - SHA256 historique conforme;OK
+DS01 - nombre de colonnes attendu;OK
+DS01 - variables initiales presentes dans la source;OK
+DS01 - positions sources uniques;OK
+DS01 - lignes cibles retrouvees;OK
+DS01 - toutes les lignes retrouvees;OK
+DS01 - index source unique;OK
+DS01 - horodatages convertibles;OK
+DS01 - identite des paires confirmee;OK
+DS01 - comparaisons complementaires completes;OK
+DS01 - taille source inchangee;OK
+DS01 - date de modification inchangee;OK
+DS01 - SHA256 source inchange;OK
+DS02 - source accessible;OK
+DS02 - SHA256 historique conforme;OK
+DS02 - nombre de colonnes attendu;OK
+DS02 - variables initiales presentes dans la source;OK
+DS02 - positions sources uniques;OK
+DS02 - lignes cibles retrouvees;OK
+DS02 - toutes les lignes retrouvees;OK
+DS02 - index source unique;OK
+DS02 - horodatages convertibles;OK
+DS02 - identite des paires confirmee;OK
+DS02 - comparaisons complementaires completes;OK
+DS02 - taille source inchangee;OK
+DS02 - date de modification inchangee;OK
+DS02 - SHA256 source inchange;OK
+280 comparaisons complementaires;OK
+3760 comparaisons totales;OK
+Aucune comparaison dupliquee;OK
+DS01 - couverture exhaustive de chaque paire;OK
+DS02 - couverture exhaustive de chaque paire;OK
+120 comparaisons de la colonne technique DS02;OK
+Colonne technique vide sur toutes les paires;OK
+3640 comparaisons energetiques hors colonne technique;OK
+140 paires conservees;OK
+32 variables energetiques par paire DS01;OK
+25 variables energetiques par paire DS02;OK
+Toutes les comparaisons energetiques comptabilisees;OK
+Aucune decision definitive attribuee;OK
+Comparaisons initiales conservees sans modification;OK
+Registre initial des paires conserve;OK

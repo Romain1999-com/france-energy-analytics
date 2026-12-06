@@ -1,0 +1,69 @@
+{
+    "variable_cible": "energie_Consommation (MW)",
+    "unite": "MW",
+    "periode_apprentissage": [
+        2021,
+        2022,
+        2023
+    ],
+    "periode_validation": [
+        2024
+    ],
+    "moyenne_historique_train_mw": 51452.551239992186,
+    "modeles": {
+        "B01_Moyenne_historique": {
+            "type": "baseline_interne",
+            "source": null,
+            "description": "Moyenne de la cible 2021-2023"
+        },
+        "B02_Persistance_H1": {
+            "type": "baseline_interne",
+            "source": "consommation_lag_1h",
+            "description": "Consommation observee H-1"
+        },
+        "B03_Persistance_H24": {
+            "type": "baseline_interne",
+            "source": "consommation_lag_24h",
+            "description": "Consommation observee H-24"
+        },
+        "B04_Persistance_H48": {
+            "type": "baseline_interne",
+            "source": "consommation_lag_48h",
+            "description": "Consommation observee H-48"
+        },
+        "B05_Persistance_H168": {
+            "type": "baseline_interne",
+            "source": "consommation_lag_168h",
+            "description": "Consommation observee H-168"
+        },
+        "B06_Moyenne_mobile_24h": {
+            "type": "baseline_interne",
+            "source": "consommation_moyenne_24h",
+            "description": "Moyenne des 24 heures precedentes"
+        },
+        "B07_Moyenne_mobile_168h": {
+            "type": "baseline_interne",
+            "source": "consommation_moyenne_168h",
+            "description": "Moyenne des 168 heures precedentes"
+        },
+        "R08_RTE_J1": {
+            "type": "reference_externe",
+            "source": "energie_Prévision J-1 (MW)",
+            "description": "Prevision RTE J-1"
+        },
+        "R09_RTE_J": {
+            "type": "reference_externe",
+            "source": "energie_Prévision J (MW)",
+            "description": "Prevision RTE J"
+        }
+    },
+    "critere_classement": "mae_mw",
+    "meilleure_baseline_interne": "B02_Persistance_H1",
+    "mae_meilleure_baseline_mw": 1645.379570516541,
+    "meilleure_reference_externe": "R09_RTE_J",
+    "mae_meilleure_reference_mw": 1325.7240858966918,
+    "definition_biais": "prediction - observation",
+    "evaluation_test_2025": false,
+    "comparaison_horizons_equivalents": false,
+    "reserve_methodologique": "Les references RTE J et J-1 ne disposent pas necessairement des memes informations ni du meme horizon que les baselines utilisant la consommation observee recente."
+}

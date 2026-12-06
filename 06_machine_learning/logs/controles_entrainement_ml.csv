@@ -1,0 +1,118 @@
+﻿controle;statut;detail
+Presence de configuration_decoupage_ml.json;OK;
+Presence de configuration_baselines.json;OK;
+Presence de bilan_decoupage_ml.json;OK;
+Presence de bilan_baselines.json;OK;
+Decoupage chronologique valide;OK;
+Baselines nationales validees;OK;
+Nombre de variables explicatives;OK;33
+Absence de cible parmi les features;OK;
+Absence de previsions RTE parmi les features;OK;
+Unicite des features;OK;
+Presence du fichier - train_commun;OK;
+Unicite reference SHA256 - train_commun;OK;
+Integrite SHA256 - train_commun;OK;
+Effectif - train_commun;OK;25605
+Structure - train_commun;OK;
+Unicite des identifiants - train_commun;OK;
+Ordre chronologique - train_commun;OK;
+Valeurs ML finies - train_commun;OK;
+Cible strictement positive - train_commun;OK;
+Presence du fichier - validation_commune;OK;
+Unicite reference SHA256 - validation_commune;OK;
+Integrite SHA256 - validation_commune;OK;
+Effectif - validation_commune;OK;8615
+Structure - validation_commune;OK;
+Unicite des identifiants - validation_commune;OK;
+Ordre chronologique - validation_commune;OK;
+Valeurs ML finies - validation_commune;OK;
+Cible strictement positive - validation_commune;OK;
+Periode entrainement;OK;
+Periode validation;OK;
+Absence de chevauchement temporel;OK;
+Absence de chevauchement des identifiants;OK;
+Dimensions matrices entrainement;OK;(25605, 33)
+Dimensions matrices validation;OK;(8615, 33)
+Nombre d'algorithmes;OK;5
+Effectif predictions train - ML01_LinearRegression;OK;
+Effectif predictions validation - ML01_LinearRegression;OK;
+Predictions finies - ML01_LinearRegression;OK;
+Metriques finies - ML01_LinearRegression;OK;
+Coherence MAE/RMSE - ML01_LinearRegression - train;OK;
+Coherence MAE/RMSE - ML01_LinearRegression - validation;OK;
+Presence du modele sauvegarde - ML01_LinearRegression;OK;
+Integrite du modele recharge - ML01_LinearRegression;OK;
+Ordre des features du modele - ML01_LinearRegression;OK;
+Effectif predictions train - ML02_Ridge;OK;
+Effectif predictions validation - ML02_Ridge;OK;
+Predictions finies - ML02_Ridge;OK;
+Metriques finies - ML02_Ridge;OK;
+Coherence MAE/RMSE - ML02_Ridge - train;OK;
+Coherence MAE/RMSE - ML02_Ridge - validation;OK;
+Presence du modele sauvegarde - ML02_Ridge;OK;
+Integrite du modele recharge - ML02_Ridge;OK;
+Ordre des features du modele - ML02_Ridge;OK;
+Effectif predictions train - ML03_RandomForest;OK;
+Effectif predictions validation - ML03_RandomForest;OK;
+Predictions finies - ML03_RandomForest;OK;
+Metriques finies - ML03_RandomForest;OK;
+Coherence MAE/RMSE - ML03_RandomForest - train;OK;
+Coherence MAE/RMSE - ML03_RandomForest - validation;OK;
+Presence du modele sauvegarde - ML03_RandomForest;OK;
+Integrite du modele recharge - ML03_RandomForest;OK;
+Ordre des features du modele - ML03_RandomForest;OK;
+Effectif predictions train - ML04_ExtraTrees;OK;
+Effectif predictions validation - ML04_ExtraTrees;OK;
+Predictions finies - ML04_ExtraTrees;OK;
+Metriques finies - ML04_ExtraTrees;OK;
+Coherence MAE/RMSE - ML04_ExtraTrees - train;OK;
+Coherence MAE/RMSE - ML04_ExtraTrees - validation;OK;
+Presence du modele sauvegarde - ML04_ExtraTrees;OK;
+Integrite du modele recharge - ML04_ExtraTrees;OK;
+Ordre des features du modele - ML04_ExtraTrees;OK;
+Effectif predictions train - ML05_HistGradientBoosting;OK;
+Effectif predictions validation - ML05_HistGradientBoosting;OK;
+Predictions finies - ML05_HistGradientBoosting;OK;
+Metriques finies - ML05_HistGradientBoosting;OK;
+Coherence MAE/RMSE - ML05_HistGradientBoosting - train;OK;
+Coherence MAE/RMSE - ML05_HistGradientBoosting - validation;OK;
+Presence du modele sauvegarde - ML05_HistGradientBoosting;OK;
+Integrite du modele recharge - ML05_HistGradientBoosting;OK;
+Ordre des features du modele - ML05_HistGradientBoosting;OK;
+Nombre de resultats train et validation;OK;10
+Evaluation validation sur perimetre identique;OK;
+Unicite empreinte des metriques baselines;OK;
+Integrite des metriques baselines;OK;
+Nombre de baselines et references;OK;
+Perimetre de comparaison des baselines;OK;
+Reference disponible - B01_Moyenne_historique;OK;
+MAE reference positive - B01_Moyenne_historique;OK;
+Reference disponible - B02_Persistance_H1;OK;
+MAE reference positive - B02_Persistance_H1;OK;
+Reference disponible - R08_RTE_J1;OK;
+MAE reference positive - R08_RTE_J1;OK;
+Reference disponible - R09_RTE_J;OK;
+MAE reference positive - R09_RTE_J;OK;
+Nombre total de modeles compares;OK;14
+Nombre de resultats mensuels ML;OK;60
+Conservation des effectifs mensuels;OK;
+Metriques mensuelles finies;OK;
+Presence de la semaine illustrative;OK;168
+Nombre de figures generees;OK;6
+Presence figure - ml_classement_global_mae.png;OK;
+Presence figure - ml_comparaison_train_validation.png;OK;
+Presence figure - ml_predictions_semaine_validation.png;OK;
+Presence figure - ml_mae_mensuelle_validation.png;OK;
+Presence figure - ml_distribution_residus_validation.png;OK;
+Presence figure - ml_reel_estime_validation.png;OK;
+Structure export - metriques_ml_train_validation.csv;OK;(10, 11)
+Structure export - classement_ml_validation.csv;OK;(5, 19)
+Structure export - comparaison_globale_validation.csv;OK;(14, 11)
+Structure export - predictions_ml_validation.csv;OK;(8615, 10)
+Structure export - metriques_mensuelles_ml.csv;OK;(60, 9)
+Structure export - manifeste_modeles_ml.csv;OK;(5, 8)
+Empreinte source inchangee - train_commun;OK;
+Empreinte source inchangee - validation_commune;OK;
+Nombre de modeles sauvegardes;OK;5
+Nombre de modeles entraines;OK;5
+Nombre de predictions ML validation;OK;43075

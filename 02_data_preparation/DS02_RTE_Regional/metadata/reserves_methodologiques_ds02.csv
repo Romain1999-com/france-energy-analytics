@@ -1,0 +1,8 @@
+﻿id_reserve;sujet;reserve;traitement;statut
+RES_DS02_01;Definitions officielles RTE;Correspondances numeriques non assimilables a une certification;Documenter les definitions avant publication des KPI;A_DOCUMENTER
+RES_DS02_02;Conversion MW vers MWh;Convention temporelle des mesures a formaliser;Valider la methode avant calcul des energies;A_TRAITER_HARMONISATION
+RES_DS02_03;TCH;Capacites installees et valeurs extremes non certifiees;Exclure des KPI et du ML principaux;UTILISATION_LIMITEE
+RES_DS02_04;Composantes eoliennes;Rupture historique et ecarts residuels;Analyse complementaire 2024-2025;UTILISATION_LIMITEE
+RES_DS02_05;Echanges physiques;Ecarts systematiques entre national et regional;Conserver les deux sources distinctes;RESERVE_CONSERVEE
+RES_DS02_06;Calendrier commun;Perimetres calendaires UTC et Europe/Paris a harmoniser;Definir les bornes communes des quatre sources;A_TRAITER_HARMONISATION
+RES_DS02_07;Machine Learning;Risque de fuite de cible avec les ratios et mesures contemporaines;Selectionner les variables selon la cible et l'horizon de prediction;A_TRAITER_MODELISATION

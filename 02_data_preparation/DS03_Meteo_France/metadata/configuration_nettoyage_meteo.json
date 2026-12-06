@@ -1,0 +1,26 @@
+{
+    "dataset": "DS03_Meteo_France",
+    "modification_sources": false,
+    "suppression_enregistrements": false,
+    "conservation_codes_qualite_originaux": true,
+    "conservation_identifiants_stations": true,
+    "conservation_dates_originales": true,
+    "imputation_systematique": false,
+    "remplacement_manquants_par_zero": false,
+    "application_effective_nettoyage": false,
+    "regles_validees": 3,
+    "regles_conditionnelles": 1,
+    "mesures_a_neutraliser": 1,
+    "mesures_neutralisation_conditionnelle": 2,
+    "signalements_vent_conserves": 34199,
+    "lignes_a_supprimer": 0,
+    "politique_codes_qualite": "A formaliser separement avant constitution du jeu de donnees analytique",
+    "references_documentaires": {
+        "producteur": "Meteo-France",
+        "jeu_donnees": "Donnees climatologiques de base - horaires",
+        "url_dataset": "https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-horaires",
+        "url_documentation": "https://confluence-meteofrance.atlassian.net/wiki/spaces/OpenDataMeteoFrance/pages/621510657",
+        "url_definitions_vent": "https://meteofrance.re/fr/climat/acces-aux-donnees-publiques",
+        "date_consultation": "2026-11-30"
+    }
+}

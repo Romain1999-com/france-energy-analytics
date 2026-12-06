@@ -1,0 +1,113 @@
+﻿controle;statut
+Disponible bilan_preparation_ds01.csv;OK
+Statut DS01;OK
+Disponible bilan_preparation_ds02.csv;OK
+Statut DS02;OK
+Disponible bilan_preparation_ds03.csv;OK
+Statut DS03;OK
+Disponible bilan_preparation_ds04.csv;OK
+Statut DS04;OK
+Disponible dim_calendrier_horaire.csv;OK
+Disponible dim_region.csv;OK
+Calendrier;OK
+Regions;OK
+Annees civiles;OK
+Disponible ds03_national_horaire_principal.csv;OK
+ds03_national_horaire_principal.csv colonnes cles;OK
+ds03_national_horaire_principal.csv unicite;OK
+ds03_national_horaire_principal.csv couverture cles;OK
+ds03_national_horaire_principal.csv UTC;OK
+ds03_national_horaire_principal.csv annee;OK
+Disponible ds03_qualite_horaire_nationale.csv;OK
+ds03_qualite_horaire_nationale.csv colonnes cles;OK
+ds03_qualite_horaire_nationale.csv unicite;OK
+ds03_qualite_horaire_nationale.csv couverture cles;OK
+ds03_qualite_horaire_nationale.csv UTC;OK
+ds03_qualite_horaire_nationale.csv annee;OK
+Disponible ds01_qualite_horaire.csv;OK
+ds01_qualite_horaire.csv colonnes cles;OK
+ds01_qualite_horaire.csv unicite;OK
+ds01_qualite_horaire.csv couverture cles;OK
+ds01_qualite_horaire.csv UTC;OK
+ds01_qualite_horaire.csv annee;OK
+Disponible ds04_population_nationale.csv;OK
+national population unique;OK
+national population complete;OK
+Disponible ds01_national_horaire_principal.csv;OK
+ds01_national_horaire_principal.csv colonnes cles;OK
+ds01_national_horaire_principal.csv unicite;OK
+ds01_national_horaire_principal.csv couverture cles;OK
+ds01_national_horaire_principal.csv UTC;OK
+ds01_national_horaire_principal.csv annee;OK
+nationalprincipal cardinalite;OK
+Export energie_meteo_population_national_principal.csv;OK
+Disponible ds01_national_horaire_strict.csv;OK
+ds01_national_horaire_strict.csv colonnes cles;OK
+ds01_national_horaire_strict.csv unicite;OK
+ds01_national_horaire_strict.csv couverture cles;OK
+ds01_national_horaire_strict.csv UTC;OK
+ds01_national_horaire_strict.csv annee;OK
+nationalstrict cardinalite;OK
+Export energie_meteo_population_national_strict.csv;OK
+Disponible ds03_regional_horaire_principal.csv;OK
+ds03_regional_horaire_principal.csv colonnes cles;OK
+ds03_regional_horaire_principal.csv unicite;OK
+ds03_regional_horaire_principal.csv couverture cles;OK
+ds03_regional_horaire_principal.csv UTC;OK
+ds03_regional_horaire_principal.csv annee;OK
+Disponible ds03_qualite_horaire_regionale.csv;OK
+ds03_qualite_horaire_regionale.csv colonnes cles;OK
+ds03_qualite_horaire_regionale.csv unicite;OK
+ds03_qualite_horaire_regionale.csv couverture cles;OK
+ds03_qualite_horaire_regionale.csv UTC;OK
+ds03_qualite_horaire_regionale.csv annee;OK
+Disponible ds02_qualite_horaire.csv;OK
+ds02_qualite_horaire.csv colonnes cles;OK
+ds02_qualite_horaire.csv unicite;OK
+ds02_qualite_horaire.csv couverture cles;OK
+ds02_qualite_horaire.csv UTC;OK
+ds02_qualite_horaire.csv annee;OK
+Disponible ds04_population_regionale.csv;OK
+regional population unique;OK
+regional population complete;OK
+Disponible ds02_regional_horaire_principal.csv;OK
+ds02_regional_horaire_principal.csv colonnes cles;OK
+ds02_regional_horaire_principal.csv unicite;OK
+ds02_regional_horaire_principal.csv couverture cles;OK
+ds02_regional_horaire_principal.csv UTC;OK
+ds02_regional_horaire_principal.csv annee;OK
+regionalprincipal cardinalite;OK
+Variable energie_Consommation_estimee (MWh);OK
+Variable energie_Production_estimee (MWh);OK
+Export energie_meteo_population_regional_principal.csv;OK
+Disponible ds02_regional_horaire_strict.csv;OK
+ds02_regional_horaire_strict.csv colonnes cles;OK
+ds02_regional_horaire_strict.csv unicite;OK
+ds02_regional_horaire_strict.csv couverture cles;OK
+ds02_regional_horaire_strict.csv UTC;OK
+ds02_regional_horaire_strict.csv annee;OK
+regionalstrict cardinalite;OK
+Variable energie_Consommation_estimee (MWh);OK
+Variable energie_Production_estimee (MWh);OK
+Export energie_meteo_population_regional_strict.csv;OK
+Integrite bilan_preparation_ds01.csv;OK
+Integrite bilan_preparation_ds02.csv;OK
+Integrite bilan_preparation_ds03.csv;OK
+Integrite bilan_preparation_ds04.csv;OK
+Integrite dim_calendrier_horaire.csv;OK
+Integrite dim_region.csv;OK
+Integrite ds03_national_horaire_principal.csv;OK
+Integrite ds03_qualite_horaire_nationale.csv;OK
+Integrite ds01_qualite_horaire.csv;OK
+Integrite ds04_population_nationale.csv;OK
+Integrite ds01_national_horaire_principal.csv;OK
+Integrite ds01_national_horaire_strict.csv;OK
+Integrite ds03_regional_horaire_principal.csv;OK
+Integrite ds03_qualite_horaire_regionale.csv;OK
+Integrite ds02_qualite_horaire.csv;OK
+Integrite ds04_population_regionale.csv;OK
+Integrite ds02_regional_horaire_principal.csv;OK
+Integrite ds02_regional_horaire_strict.csv;OK
+Export couverture_intersources.csv;OK
+Export dictionnaire_intersources.csv;OK
+Export integrite_entrees_intersources.csv;OK

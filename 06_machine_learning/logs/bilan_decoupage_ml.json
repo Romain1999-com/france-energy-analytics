@@ -1,0 +1,22 @@
+{
+    "statut": "DECOUPAGE_CHRONOLOGIQUE_ML_VALIDE",
+    "date_execution": "2026-12-06T09:04:36.715168",
+    "nombre_features": 33,
+    "observations_train": 25605,
+    "observations_validation": 8615,
+    "observations_test_principal": 8591,
+    "observations_test_strict": 8422,
+    "observations_test_commun": 8422,
+    "exclusions_supplementaires_strict": 169,
+    "nombre_datasets_exportes": 4,
+    "nombre_controles": 77,
+    "controles_valides": 77,
+    "controles_echoues": 0,
+    "modification_datasets_sources": false,
+    "decoupage_aleatoire": false,
+    "chevauchement_temporel": false,
+    "normalisation": false,
+    "imputation": false,
+    "entrainement_modele": false,
+    "duree_secondes": 9.19
+}

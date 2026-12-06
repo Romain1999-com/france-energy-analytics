@@ -1,0 +1,7 @@
+﻿relation,comparaisons_possibles,comparaisons_impossibles,incoherences,condition,taux_incoherences_pct
+TN_TX,101310928,5501590,1,TN <= TX,1e-06
+TN_T,101310584,5501934,0,TN <= T,0.0
+T_TX,101318159,5494359,0,T <= TX,0.0
+TD_T,45593438,61219080,0,TD <= T,0.0
+FF_FXY,42424721,64387797,243,FF <= FXY,0.000573
+FXY_FXI,42423917,64388601,33956,FXY <= FXI,0.08004

@@ -1,0 +1,2 @@
+﻿source,fichier,taille_octets,sha256_avant,sha256_apres,statut_integrite
+DS01,eco2mix-national-cons-def.csv,85948764,7577402dde459f85b8646487c7eef08e7674edb55da7a0fddff8b3e52b91f6d4,7577402dde459f85b8646487c7eef08e7674edb55da7a0fddff8b3e52b91f6d4,OK

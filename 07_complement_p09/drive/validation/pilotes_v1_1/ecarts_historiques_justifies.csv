@@ -1,0 +1,3 @@
+date_heure_utc;n_historique;somme_historique;maximum_historique;n_pilote;somme_pilote;ecart_n;ecart_somme;code_departement;variable;ecart_justifie
+2023-05-14 03:00:00+00:00;1;9.0;9.0;0.0;0.0;1.0;9.0;29;N;True
+2023-09-14 01:00:00+00:00;1;9.0;9.0;0.0;0.0;1.0;9.0;29;N;True

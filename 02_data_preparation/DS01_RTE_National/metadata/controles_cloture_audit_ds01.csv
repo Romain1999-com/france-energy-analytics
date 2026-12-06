@@ -1,0 +1,62 @@
+﻿controle,statut
+Fichier source accessible,OK
+Dossier metadata accessible,OK
+Empreinte source conforme a l'audit,OK
+Reference accessible : doublons_temporels_ds01.csv,OK
+Effectif conforme : doublons_temporels_ds01.csv,OK
+Reference accessible : comparaison_doublons_ds01.csv,OK
+Effectif conforme : comparaison_doublons_ds01.csv,OK
+Reference accessible : creneaux_manquants_ds01.csv,OK
+Effectif conforme : creneaux_manquants_ds01.csv,OK
+Reference accessible : creneaux_hors_grille_ds01.csv,OK
+Effectif conforme : creneaux_hors_grille_ds01.csv,OK
+Reference accessible : incoherences_heures_locales_ds01.csv,OK
+Effectif conforme : incoherences_heures_locales_ds01.csv,OK
+Reference accessible : changements_heure_ds01.csv,OK
+Effectif conforme : changements_heure_ds01.csv,OK
+Reference accessible : frequence_mesures_ds01.csv,OK
+Effectif conforme : frequence_mesures_ds01.csv,OK
+Reference accessible : previsions_j_nulles_ds01.csv,OK
+Effectif conforme : previsions_j_nulles_ds01.csv,OK
+Reference accessible : controles_investigation_temporelle_ds01.csv,OK
+Effectif conforme : controles_investigation_temporelle_ds01.csv,OK
+Reference accessible : bilan_investigation_temporelle_ds01.csv,OK
+Effectif conforme : bilan_investigation_temporelle_ds01.csv,OK
+Investigation temporelle terminee,OK
+16 controles historiques valides,OK
+20 groupes de doublons divergents,OK
+Huit regles distinctes,OK
+20 lignes temporellement coherentes,OK
+20 lignes temporellement incoherentes,OK
+Deux lignes dans chaque groupe,OK
+Une seule ligne coherente par groupe,OK
+40 decisions individuelles attribuees,OK
+20 lignes privilegiees,OK
+20 lignes ecartees analytiquement,OK
+Concordance avec les incoherences historiques,OK
+20 creneaux manquants distincts,OK
+20 creneaux manquants lies aux passages hiver,OK
+186 previsions J nulles documentees,OK
+32 variables avec quatre minutes de reference,OK
+32 variables documentees,OK
+Repartition des frequences conforme a l'investigation,OK
+175296 creneaux de quinze minutes attendus,OK
+43824 heures attendues,OK
+Cinq heures entierement absentes,OK
+Integrite preservee : doublons_temporels_ds01.csv,OK
+Integrite preservee : comparaison_doublons_ds01.csv,OK
+Integrite preservee : creneaux_manquants_ds01.csv,OK
+Integrite preservee : creneaux_hors_grille_ds01.csv,OK
+Integrite preservee : incoherences_heures_locales_ds01.csv,OK
+Integrite preservee : changements_heure_ds01.csv,OK
+Integrite preservee : frequence_mesures_ds01.csv,OK
+Integrite preservee : previsions_j_nulles_ds01.csv,OK
+Integrite preservee : controles_investigation_temporelle_ds01.csv,OK
+Integrite preservee : bilan_investigation_temporelle_ds01.csv,OK
+Taille source inchangee,OK
+Date de modification source inchangee,OK
+Empreinte SHA256 source inchangee,OK
+Aucune suppression physique autorisee,OK
+Aucune imputation autorisee,OK
+Conservation integrale des donnees sources,OK
+Aucune transformation effective realisee,OK

@@ -1,0 +1,383 @@
+======================================================================
+13.3.4 - INSPECTION DU REFERENTIEL BSON
+======================================================================
+
+FICHIER : referentiel_conversion_bson.csv
+Separateur : ';'
+Colonnes : ['collection', 'champ_csv', 'champ_bson', 'type_bson', 'nullable', 'nombre_null', 'nombre_non_null', 'cle_metier']
+Nombre de lignes : 297
+{'collection': 'energie_nationale_principal', 'champ_csv': 'id_heure', 'champ_bson': 'id_heure', 'type_bson': 'int32', 'nullable': 'False', 'nombre_null': '0', 'nombre_non_null': '43824', 'cle_metier': 'True'}
+{'collection': 'energie_nationale_principal', 'champ_csv': 'date_heure_utc', 'champ_bson': 'date_heure_utc', 'type_bson': 'date', 'nullable': 'False', 'nombre_null': '0', 'nombre_non_null': '43824', 'cle_metier': 'False'}
+{'collection': 'energie_nationale_principal', 'champ_csv': 'annee', 'champ_bson': 'annee', 'type_bson': 'int32', 'nullable': 'False', 'nombre_null': '0', 'nombre_non_null': '43824', 'cle_metier': 'False'}
+{'collection': 'energie_nationale_principal', 'champ_csv': 'energie_Consommation (MW)', 'champ_bson': 'energie_consommation_mw', 'type_bson': 'double', 'nullable': 'True', 'nombre_null': '5', 'nombre_non_null': '43819', 'cle_metier': 'False'}
+{'collection': 'energie_nationale_principal', 'champ_csv': 'energie_Prévision J-1 (MW)', 'champ_bson': 'energie_prevision_j_1_mw', 'type_bson': 'double', 'nullable': 'True', 'nombre_null': '5', 'nombre_non_null': '43819', 'cle_metier': 'False'}
+
+FICHIER : controles_conversion_bson.csv
+Separateur : ';'
+Colonnes : ['collection', 'documents', 'colonnes', 'cles_uniques', 'valeurs_null', 'statut']
+Nombre de lignes : 11
+{'collection': 'energie_nationale_principal', 'documents': '43824', 'colonnes': '59', 'cles_uniques': '43824', 'valeurs_null': '125137', 'statut': 'OK'}
+{'collection': 'energie_nationale_strict', 'documents': '43824', 'colonnes': '59', 'cles_uniques': '43824', 'valeurs_null': '125190', 'statut': 'OK'}
+{'collection': 'energie_regionale_principal', 'documents': '525888', 'colonnes': '52', 'cles_uniques': '525888', 'valeurs_null': '2422483', 'statut': 'OK'}
+{'collection': 'energie_regionale_strict', 'documents': '525888', 'colonnes': '52', 'cles_uniques': '525888', 'valeurs_null': '2422777', 'statut': 'OK'}
+{'collection': 'dim_calendrier', 'documents': '43824', 'colonnes': '16', 'cles_uniques': '43824', 'valeurs_null': '0', 'statut': 'OK'}
+{'collection': 'dim_region', 'documents': '12', 'colonnes': '6', 'cles_uniques': '12', 'valeurs_null': '0', 'statut': 'OK'}
+{'collection': 'dim_population_regionale', 'documents': '60', 'colonnes': '20', 'cles_uniques': '60', 'valeurs_null': '0', 'statut': 'OK'}
+{'collection': 'dim_population_nationale', 'documents': '5', 'colonnes': '10', 'cles_uniques': '5', 'valeurs_null': '1', 'statut': 'OK'}
+{'collection': 'dictionnaire_donnees', 'documents': '222', 'colonnes': '9', 'cles_uniques': '222', 'valeurs_null': '0', 'statut': 'OK'}
+{'collection': 'indicateurs_annuels', 'documents': '260', 'colonnes': '11', 'cles_uniques': '260', 'valeurs_null': '40', 'statut': 'OK'}
+{'collection': 'reserves_methodologiques', 'documents': '8', 'colonnes': '3', 'cles_uniques': '8', 'valeurs_null': '0', 'statut': 'OK'}
+
+FICHIER : referentiel_cles_mongodb.csv
+Separateur : ';'
+Colonnes : ['collection', 'ordre', 'champ_bson']
+Nombre de lignes : 20
+{'collection': 'energie_nationale_principal', 'ordre': '1', 'champ_bson': 'id_heure'}
+{'collection': 'energie_nationale_strict', 'ordre': '1', 'champ_bson': 'id_heure'}
+{'collection': 'energie_regionale_principal', 'ordre': '1', 'champ_bson': 'code_region'}
+{'collection': 'energie_regionale_principal', 'ordre': '2', 'champ_bson': 'id_heure'}
+{'collection': 'energie_regionale_strict', 'ordre': '1', 'champ_bson': 'code_region'}
+{'collection': 'energie_regionale_strict', 'ordre': '2', 'champ_bson': 'id_heure'}
+{'collection': 'dim_calendrier', 'ordre': '1', 'champ_bson': 'id_heure'}
+{'collection': 'dim_region', 'ordre': '1', 'champ_bson': 'code_region'}
+{'collection': 'dim_population_regionale', 'ordre': '1', 'champ_bson': 'code_region'}
+{'collection': 'dim_population_regionale', 'ordre': '2', 'champ_bson': 'annee'}
+{'collection': 'dim_population_nationale', 'ordre': '1', 'champ_bson': 'annee'}
+{'collection': 'dictionnaire_donnees', 'ordre': '1', 'champ_bson': 'niveau'}
+{'collection': 'dictionnaire_donnees', 'ordre': '2', 'champ_bson': 'mode'}
+{'collection': 'dictionnaire_donnees', 'ordre': '3', 'champ_bson': 'variable'}
+{'collection': 'indicateurs_annuels', 'ordre': '1', 'champ_bson': 'niveau'}
+{'collection': 'indicateurs_annuels', 'ordre': '2', 'champ_bson': 'mode'}
+{'collection': 'indicateurs_annuels', 'ordre': '3', 'champ_bson': 'indicateur'}
+{'collection': 'indicateurs_annuels', 'ordre': '4', 'champ_bson': 'annee'}
+{'collection': 'indicateurs_annuels', 'ordre': '5', 'champ_bson': 'code_region'}
+{'collection': 'reserves_methodologiques', 'ordre': '1', 'champ_bson': 'id_reserve'}
+
+======================================================================
+STRUCTURE DES COLLECTIONS MONGODB
+======================================================================
+
+COLLECTION : dictionnaire_donnees
+niveau | str
+mode | str
+variable | str
+origine | str
+type_pandas | str
+presents | int
+absents | int
+taux_presence_pct | float
+non_additif_temps | bool
+
+COLLECTION : dim_calendrier
+id_heure | int
+date_heure_utc | datetime
+date_heure_paris | str
+date_locale | str
+annee | int
+trimestre | int
+mois | int
+jour | int
+heure_locale | int
+jour_semaine | int
+semaine_iso | int
+annee_iso | int
+decalage_utc_minutes | int
+heure_ete | bool
+weekend | bool
+saison | str
+
+COLLECTION : dim_population_nationale
+annee | int
+population_totale | Int64
+nombre_regions | int
+statut_estimation | str
+date_reference | str
+perimetre | str
+source | str
+unite | str
+version_preparation | str
+evolution_annuelle_pct | NoneType
+
+COLLECTION : dim_population_regionale
+code_region | str
+region | str
+annee | int
+date_reference | str
+population_totale | Int64
+statut_estimation | str
+feuille_source | str
+cellule_population | str
+source | str
+unite | str
+version_source | str
+annee_arrete_resultats | int
+validation_documentaire | str
+version_politique_qualite | str
+cellule_statut_estimation | str
+region_source_insee | str
+statut_population_harmonise | str
+id_region_annee | str
+perimetre | str
+version_preparation | str
+
+COLLECTION : dim_region
+code_region | str
+region | str
+nombre_departements | int
+perimetre | str
+present_ds02 | bool
+present_ds04 | bool
+
+COLLECTION : energie_nationale_principal
+id_heure | int
+date_heure_utc | datetime
+annee | int
+energie_consommation_mw | float
+energie_prevision_j_1_mw | float
+energie_prevision_j_mw | float
+energie_fioul_mw | float
+energie_charbon_mw | float
+energie_gaz_mw | float
+energie_nucleaire_mw | float
+energie_eolien_mw | float
+energie_solaire_mw | float
+energie_hydraulique_mw | float
+energie_pompage_mw | float
+energie_bioenergies_mw | float
+energie_ech_physiques_mw | float
+energie_taux_de_co2_g_kwh | float
+energie_ech_comm_angleterre_mw | float
+energie_ech_comm_espagne_mw | float
+energie_ech_comm_italie_mw | float
+energie_ech_comm_suisse_mw | float
+energie_ech_comm_allemagne_belgique_mw | float
+energie_fioul_tac_mw | float
+energie_fioul_cogeneration_mw | float
+energie_fioul_autres_mw | float
+energie_gaz_tac_mw | float
+energie_gaz_cogeneration_mw | float
+energie_gaz_ccg_mw | float
+energie_gaz_autres_mw | float
+energie_hydraulique_fil_de_l_eau_eclusee_mw | float
+energie_hydraulique_lacs_mw | float
+energie_hydraulique_step_turbinage_mw | float
+energie_bioenergies_dechets_mw | float
+energie_bioenergies_biomasse_mw | float
+energie_bioenergies_biogaz_mw | float
+energie_thermique_calcule_mw | float
+energie_production_totale_calculee_mw | float
+energie_production_renouvelable_calculee_mw | float
+energie_consommation_estimee_mwh | float
+energie_production_estimee_mwh | float
+energie_production_renouvelable_estimee_mwh | float
+energie_part_renouvelable_calculee | float
+meteo_t | float
+meteo_tn | float
+meteo_tx | float
+meteo_rr1 | float
+meteo_ff | float
+meteo_dd | float
+meteo_glo | float
+meteo_ins | NoneType
+meteo_u | float
+meteo_td | float
+meteo_fxi | float
+meteo_fxy | float
+meteo_pstat | float
+meteo_pmer | float
+meteo_n | NoneType
+population_totale | Int64
+statut_population | str
+
+COLLECTION : energie_nationale_strict
+id_heure | int
+date_heure_utc | datetime
+annee | int
+energie_consommation_mw | float
+energie_prevision_j_1_mw | float
+energie_prevision_j_mw | float
+energie_fioul_mw | float
+energie_charbon_mw | float
+energie_gaz_mw | float
+energie_nucleaire_mw | float
+energie_eolien_mw | float
+energie_solaire_mw | float
+energie_hydraulique_mw | float
+energie_pompage_mw | float
+energie_bioenergies_mw | float
+energie_ech_physiques_mw | float
+energie_taux_de_co2_g_kwh | float
+energie_ech_comm_angleterre_mw | float
+energie_ech_comm_espagne_mw | float
+energie_ech_comm_italie_mw | float
+energie_ech_comm_suisse_mw | float
+energie_ech_comm_allemagne_belgique_mw | float
+energie_fioul_tac_mw | float
+energie_fioul_cogeneration_mw | float
+energie_fioul_autres_mw | float
+energie_gaz_tac_mw | float
+energie_gaz_cogeneration_mw | float
+energie_gaz_ccg_mw | float
+energie_gaz_autres_mw | float
+energie_hydraulique_fil_de_l_eau_eclusee_mw | float
+energie_hydraulique_lacs_mw | float
+energie_hydraulique_step_turbinage_mw | float
+energie_bioenergies_dechets_mw | float
+energie_bioenergies_biomasse_mw | float
+energie_bioenergies_biogaz_mw | float
+energie_thermique_calcule_mw | float
+energie_production_totale_calculee_mw | float
+energie_production_renouvelable_calculee_mw | float
+energie_consommation_estimee_mwh | float
+energie_production_estimee_mwh | float
+energie_production_renouvelable_estimee_mwh | float
+energie_part_renouvelable_calculee | float
+meteo_t | float
+meteo_tn | float
+meteo_tx | float
+meteo_rr1 | float
+meteo_ff | float
+meteo_dd | float
+meteo_glo | float
+meteo_ins | NoneType
+meteo_u | float
+meteo_td | float
+meteo_fxi | float
+meteo_fxy | float
+meteo_pstat | float
+meteo_pmer | float
+meteo_n | NoneType
+population_totale | Int64
+statut_population | str
+
+COLLECTION : energie_regionale_principal
+code_region | str
+id_heure | int
+date_heure_utc | datetime
+annee | int
+energie_consommation_mw | float
+energie_thermique_mw | float
+energie_nucleaire_mw | float
+energie_eolien_mw | float
+energie_solaire_mw | float
+energie_hydraulique_mw | float
+energie_pompage_mw | float
+energie_bioenergies_mw | float
+energie_ech_physiques_mw | float
+energie_eolien_terrestre | NoneType
+energie_eolien_offshore | NoneType
+energie_tco_thermique | float
+energie_tco_nucleaire | float
+energie_tco_eolien | float
+energie_tco_solaire | float
+energie_tco_hydraulique | float
+energie_tco_bioenergies | float
+energie_tch_thermique | float
+energie_tch_nucleaire | NoneType
+energie_tch_eolien | float
+energie_tch_solaire | float
+energie_tch_hydraulique | float
+energie_tch_bioenergies | float
+energie_production_totale_calculee_mw | float
+energie_production_renouvelable_calculee_mw | float
+energie_consommation_estimee_mwh | float
+energie_production_estimee_mwh | float
+energie_production_renouvelable_estimee_mwh | float
+energie_part_renouvelable_calculee | float
+meteo_t | float
+meteo_tn | float
+meteo_tx | float
+meteo_rr1 | float
+meteo_ff | float
+meteo_dd | float
+meteo_glo | NoneType
+meteo_ins | NoneType
+meteo_u | float
+meteo_td | float
+meteo_fxi | float
+meteo_fxy | float
+meteo_pstat | float
+meteo_pmer | float
+meteo_n | NoneType
+population_totale | Int64
+statut_population | str
+consommation_estimee_kwh_par_habitant | float
+production_estimee_kwh_par_habitant | float
+
+COLLECTION : energie_regionale_strict
+code_region | str
+id_heure | int
+date_heure_utc | datetime
+annee | int
+energie_consommation_mw | float
+energie_thermique_mw | float
+energie_nucleaire_mw | float
+energie_eolien_mw | float
+energie_solaire_mw | float
+energie_hydraulique_mw | float
+energie_pompage_mw | float
+energie_bioenergies_mw | float
+energie_ech_physiques_mw | float
+energie_eolien_terrestre | NoneType
+energie_eolien_offshore | NoneType
+energie_tco_thermique | float
+energie_tco_nucleaire | float
+energie_tco_eolien | float
+energie_tco_solaire | float
+energie_tco_hydraulique | float
+energie_tco_bioenergies | float
+energie_tch_thermique | float
+energie_tch_nucleaire | NoneType
+energie_tch_eolien | float
+energie_tch_solaire | float
+energie_tch_hydraulique | float
+energie_tch_bioenergies | float
+energie_production_totale_calculee_mw | float
+energie_production_renouvelable_calculee_mw | float
+energie_consommation_estimee_mwh | float
+energie_production_estimee_mwh | float
+energie_production_renouvelable_estimee_mwh | float
+energie_part_renouvelable_calculee | float
+meteo_t | float
+meteo_tn | float
+meteo_tx | float
+meteo_rr1 | float
+meteo_ff | float
+meteo_dd | float
+meteo_glo | NoneType
+meteo_ins | NoneType
+meteo_u | float
+meteo_td | float
+meteo_fxi | float
+meteo_fxy | float
+meteo_pstat | float
+meteo_pmer | float
+meteo_n | NoneType
+population_totale | Int64
+statut_population | str
+consommation_estimee_kwh_par_habitant | float
+production_estimee_kwh_par_habitant | float
+
+COLLECTION : indicateurs_annuels
+niveau | str
+mode | str
+indicateur | str
+annee | int
+code_region | NoneType
+heures_attendues | int
+heures_valides | int
+energie_observee_mwh | float
+population | Int64
+kwh_par_habitant_observes | NoneType
+annee_complete | bool
+
+COLLECTION : reserves_methodologiques
+id_reserve | str
+theme | str
+description | str
+
+======================================================================
+Modification MongoDB : NON
+Modification MySQL : NON
+Modification des fichiers : NON
+STATUT : INSPECTION_REFERENTIEL_SQL_TERMINEE

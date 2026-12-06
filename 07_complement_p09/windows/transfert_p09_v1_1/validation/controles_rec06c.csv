@@ -1,0 +1,110 @@
+﻿controle;statut
+Manifeste REC06B disponible;OK
+SHA256 manifeste REC06B;OK
+Cinq livrables REC06B;OK
+SHA256 - p09_meteo_national_large.parquet;OK
+SHA256 - p09_meteo_regional_large.parquet;OK
+SHA256 - diagnostics_rec06b.csv;OK
+SHA256 - dictionnaire_rec06b.csv;OK
+SHA256 - controles_rec06b.csv;OK
+Source disponible - energie_meteo_population_national_principal.csv;OK
+SHA256 - energie_meteo_population_national_principal.csv;OK
+Source disponible - energie_meteo_population_national_strict.csv;OK
+SHA256 - energie_meteo_population_national_strict.csv;OK
+Source disponible - energie_meteo_population_regional_principal.csv;OK
+SHA256 - energie_meteo_population_regional_principal.csv;OK
+Source disponible - energie_meteo_population_regional_strict.csv;OK
+SHA256 - energie_meteo_population_regional_strict.csv;OK
+43824 heures dans le calendrier;OK
+Seize attributs calendaires;OK
+Unicite des identifiants horaires;OK
+Unicite des dates UTC;OK
+Absence de cles calendaires manquantes;OK
+Annees civiles conformes;OK
+NATIONAL / PRINCIPAL - Valeurs finies : energie_solaire_mw;OK
+NATIONAL / STRICT - Valeurs finies : energie_solaire_mw;OK
+NATIONAL - Dimensions meteo;OK
+NATIONAL - Volume METEO;OK
+NATIONAL - Unicite METEO;OK
+NATIONAL - Cles presentes METEO;OK
+NATIONAL - Volume PRINCIPAL;OK
+NATIONAL - Unicite PRINCIPAL;OK
+NATIONAL - Cles presentes PRINCIPAL;OK
+NATIONAL - Volume STRICT;OK
+NATIONAL - Unicite STRICT;OK
+NATIONAL - Cles presentes STRICT;OK
+NATIONAL - Concordance des modes RTE;OK
+NATIONAL - Annees RTE identiques;OK
+NATIONAL - Production solaire identique;OK
+NATIONAL - Correspondance exacte;OK
+NATIONAL - Aucune multiplication des lignes;OK
+NATIONAL - Calendrier entierement rattache;OK
+NATIONAL - Concordance annee RTE / calendrier;OK
+NATIONAL - Toutes les colonnes conservees;OK
+NATIONAL - Conservation exacte de la meteo;OK
+NATIONAL - Conservation exacte energie_solaire_mw;OK
+NATIONAL - Production manquante conservee;OK
+NATIONAL - Aucune production negative;OK
+NATIONAL - Production nulle conservee;OK
+NATIONAL - Absence imputation glo_reference;OK
+NATIONAL - Absence imputation glo_complementaire;OK
+NATIONAL - Absence imputation ins_reference;OK
+NATIONAL - Absence imputation ins_complementaire;OK
+NATIONAL - Absence imputation n_reference;OK
+NATIONAL - Absence imputation n_complementaire;OK
+NATIONAL - Volume final;OK
+NATIONAL - Unicite finale;OK
+NATIONAL - Colonnes finales uniques;OK
+NATIONAL - Nombre de colonnes attendu;OK
+REGIONAL / PRINCIPAL - Valeurs finies : energie_solaire_mw;OK
+REGIONAL / PRINCIPAL - Valeurs finies : energie_tco_solaire;OK
+REGIONAL / PRINCIPAL - Valeurs finies : energie_tch_solaire;OK
+REGIONAL / STRICT - Valeurs finies : energie_solaire_mw;OK
+REGIONAL / STRICT - Valeurs finies : energie_tco_solaire;OK
+REGIONAL / STRICT - Valeurs finies : energie_tch_solaire;OK
+REGIONAL - Dimensions meteo;OK
+REGIONAL - Volume METEO;OK
+REGIONAL - Unicite METEO;OK
+REGIONAL - Cles presentes METEO;OK
+REGIONAL - Volume PRINCIPAL;OK
+REGIONAL - Unicite PRINCIPAL;OK
+REGIONAL - Cles presentes PRINCIPAL;OK
+REGIONAL - Volume STRICT;OK
+REGIONAL - Unicite STRICT;OK
+REGIONAL - Cles presentes STRICT;OK
+Douze regions meteorologiques;OK
+REGIONAL - Concordance des modes RTE;OK
+REGIONAL - Annees RTE identiques;OK
+REGIONAL - Production solaire identique;OK
+REGIONAL - TCH solaire identique;OK
+REGIONAL - Douze TCO uniquement en principal;OK
+REGIONAL - Aucun TCO uniquement en strict;OK
+REGIONAL - TCO communs identiques;OK
+REGIONAL - Correspondance exacte;OK
+REGIONAL - Aucune multiplication des lignes;OK
+REGIONAL - Calendrier entierement rattache;OK
+REGIONAL - Concordance annee RTE / calendrier;OK
+REGIONAL - Toutes les colonnes conservees;OK
+REGIONAL - Conservation exacte de la meteo;OK
+REGIONAL - Conservation exacte energie_solaire_mw;OK
+REGIONAL - Conservation exacte energie_tch_solaire;OK
+REGIONAL - Conservation exacte energie_tco_solaire_principal;OK
+REGIONAL - Conservation exacte energie_tco_solaire_strict;OK
+REGIONAL - Production manquante conservee;OK
+REGIONAL - Aucune production negative;OK
+REGIONAL - Production nulle conservee;OK
+REGIONAL - Absence imputation glo_reference;OK
+REGIONAL - Absence imputation glo_complementaire;OK
+REGIONAL - Absence imputation ins_reference;OK
+REGIONAL - Absence imputation ins_complementaire;OK
+REGIONAL - Absence imputation n_reference;OK
+REGIONAL - Absence imputation n_complementaire;OK
+REGIONAL - Volume final;OK
+REGIONAL - Unicite finale;OK
+REGIONAL - Colonnes finales uniques;OK
+REGIONAL - Nombre de colonnes attendu;OK
+Douze combinaisons analytiques;OK
+Conservation du volume global;OK
+Conservation des 25 TCH superieurs a 100 %;OK
+Conservation des 9 TCO superieurs a 100 % principal;OK
+Conservation des 9 TCO superieurs a 100 % strict;OK

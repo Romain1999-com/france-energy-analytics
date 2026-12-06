@@ -1,0 +1,99 @@
+﻿controle;statut
+Fichier source disponible;OK
+Repertoire metadata disponible;OK
+Les cinq feuilles annuelles sont disponibles;OK
+Feuille documentaire disponible;OK
+2021 - En-tete Ensemble conforme;OK
+2021 - Colonnes G, M et S identifiees;OK
+2021 - 84 - 18 valeurs entieres positives ou nulles;OK
+2021 - 27 - 18 valeurs entieres positives ou nulles;OK
+2021 - 53 - 18 valeurs entieres positives ou nulles;OK
+2021 - 24 - 18 valeurs entieres positives ou nulles;OK
+2021 - 44 - 18 valeurs entieres positives ou nulles;OK
+2021 - 32 - 18 valeurs entieres positives ou nulles;OK
+2021 - 11 - 18 valeurs entieres positives ou nulles;OK
+2021 - 28 - 18 valeurs entieres positives ou nulles;OK
+2021 - 75 - 18 valeurs entieres positives ou nulles;OK
+2021 - 76 - 18 valeurs entieres positives ou nulles;OK
+2021 - 52 - 18 valeurs entieres positives ou nulles;OK
+2021 - 93 - 18 valeurs entieres positives ou nulles;OK
+2022 - En-tete Ensemble conforme;OK
+2022 - Colonnes G, M et S identifiees;OK
+2022 - 84 - 18 valeurs entieres positives ou nulles;OK
+2022 - 27 - 18 valeurs entieres positives ou nulles;OK
+2022 - 53 - 18 valeurs entieres positives ou nulles;OK
+2022 - 24 - 18 valeurs entieres positives ou nulles;OK
+2022 - 44 - 18 valeurs entieres positives ou nulles;OK
+2022 - 32 - 18 valeurs entieres positives ou nulles;OK
+2022 - 11 - 18 valeurs entieres positives ou nulles;OK
+2022 - 28 - 18 valeurs entieres positives ou nulles;OK
+2022 - 75 - 18 valeurs entieres positives ou nulles;OK
+2022 - 76 - 18 valeurs entieres positives ou nulles;OK
+2022 - 52 - 18 valeurs entieres positives ou nulles;OK
+2022 - 93 - 18 valeurs entieres positives ou nulles;OK
+2023 - En-tete Ensemble conforme;OK
+2023 - Colonnes G, M et S identifiees;OK
+2023 - 84 - 18 valeurs entieres positives ou nulles;OK
+2023 - 27 - 18 valeurs entieres positives ou nulles;OK
+2023 - 53 - 18 valeurs entieres positives ou nulles;OK
+2023 - 24 - 18 valeurs entieres positives ou nulles;OK
+2023 - 44 - 18 valeurs entieres positives ou nulles;OK
+2023 - 32 - 18 valeurs entieres positives ou nulles;OK
+2023 - 11 - 18 valeurs entieres positives ou nulles;OK
+2023 - 28 - 18 valeurs entieres positives ou nulles;OK
+2023 - 75 - 18 valeurs entieres positives ou nulles;OK
+2023 - 76 - 18 valeurs entieres positives ou nulles;OK
+2023 - 52 - 18 valeurs entieres positives ou nulles;OK
+2023 - 93 - 18 valeurs entieres positives ou nulles;OK
+2024 - En-tete Ensemble conforme;OK
+2024 - Colonnes G, M et S identifiees;OK
+2024 - 84 - 18 valeurs entieres positives ou nulles;OK
+2024 - 27 - 18 valeurs entieres positives ou nulles;OK
+2024 - 53 - 18 valeurs entieres positives ou nulles;OK
+2024 - 24 - 18 valeurs entieres positives ou nulles;OK
+2024 - 44 - 18 valeurs entieres positives ou nulles;OK
+2024 - 32 - 18 valeurs entieres positives ou nulles;OK
+2024 - 11 - 18 valeurs entieres positives ou nulles;OK
+2024 - 28 - 18 valeurs entieres positives ou nulles;OK
+2024 - 75 - 18 valeurs entieres positives ou nulles;OK
+2024 - 76 - 18 valeurs entieres positives ou nulles;OK
+2024 - 52 - 18 valeurs entieres positives ou nulles;OK
+2024 - 93 - 18 valeurs entieres positives ou nulles;OK
+2025 - En-tete Ensemble conforme;OK
+2025 - Colonnes G, M et S identifiees;OK
+2025 - 84 - 18 valeurs entieres positives ou nulles;OK
+2025 - 27 - 18 valeurs entieres positives ou nulles;OK
+2025 - 53 - 18 valeurs entieres positives ou nulles;OK
+2025 - 24 - 18 valeurs entieres positives ou nulles;OK
+2025 - 44 - 18 valeurs entieres positives ou nulles;OK
+2025 - 32 - 18 valeurs entieres positives ou nulles;OK
+2025 - 11 - 18 valeurs entieres positives ou nulles;OK
+2025 - 28 - 18 valeurs entieres positives ou nulles;OK
+2025 - 75 - 18 valeurs entieres positives ou nulles;OK
+2025 - 76 - 18 valeurs entieres positives ou nulles;OK
+2025 - 52 - 18 valeurs entieres positives ou nulles;OK
+2025 - 93 - 18 valeurs entieres positives ou nulles;OK
+60 observations extraites;OK
+12 regions distinctes;OK
+5 annees distinctes;OK
+Unicite de la cle region-annee;OK
+Couverture exhaustive des 60 couples region-annee;OK
+Population totale strictement positive;OK
+Aucune population totale manquante;OK
+Coherence exacte des totaux demographiques;OK
+Coherence des classes d'age par sexe;OK
+Referentiel geographique DS02 disponible;OK
+Colonne code region DS02 identifiee;OK
+Correspondance exacte des codes INSEE et RTE;OK
+Integrite SHA256 du classeur INSEE;OK
+Taille du classeur inchangee;OK
+Integrite du referentiel geographique DS02;OK
+Export valide : documentation_ds04.csv;OK
+Export valide : statuts_estimations_ds04.csv;OK
+Export valide : extraction_population_ds04.csv;OK
+Export valide : hors_perimetre_ds04.csv;OK
+Export valide : correspondance_geographique_ds04.csv;OK
+Export valide : dimension_population_ds04.csv;OK
+Export valide : synthese_population_annuelle_ds04.csv;OK
+Export valide : politique_qualite_ds04_v1.csv;OK
+Export valide : integrite_sources_ds04.csv;OK

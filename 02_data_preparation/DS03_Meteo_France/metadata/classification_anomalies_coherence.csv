@@ -1,0 +1,5 @@
+﻿categorie,nombre_anomalies,part_signalements_pct,classification,criticite,action_proposee,statut,justification
+RELATION_FXY_FXI,33956,99.283647,INCOHERENCE_POTENTIELLE,A_EVALUER,CONSERVER_ET_SIGNALER,VERIFICATION_DOCUMENTAIRE,Methodes de mesure et periodes de reference a verifier
+RELATION_FF_FXY,243,0.710506,INCOHERENCE_POTENTIELLE,A_EVALUER,CONSERVER_ET_SIGNALER,VERIFICATION_DOCUMENTAIRE,Compatibilite des mesures et des periodes de reference a verifier
+GLO_SOUS_MINIMUM,1,0.002924,ANOMALIE_PHYSIQUE,FORTE,NULL_GLO,A_VALIDER,Rayonnement global negatif
+RELATION_TN_TX,1,0.002924,INCOHERENCE_POTENTIELLE,FORTE,NULL_TN_TX_SI_CONFIRMEE,A_VALIDER,Temperature minimale superieure a la temperature maximale ; periode de reference a confirmer

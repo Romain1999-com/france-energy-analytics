@@ -1,0 +1,814 @@
+﻿mode;controle;statut;detail
+principal;Existence du fichier regional;OK;/content/drive/MyDrive/Projet_Final_Data_Analyst/01_Harmonisation_Intersources/energie_meteo_population_regional_principal.csv
+principal;Presence des colonnes necessaires;OK;[]
+strict;Existence du fichier regional;OK;/content/drive/MyDrive/Projet_Final_Data_Analyst/01_Harmonisation_Intersources/energie_meteo_population_regional_strict.csv
+strict;Presence des colonnes necessaires;OK;[]
+principal;Nombre de lignes regionales;OK;525888
+principal;Unicite des couples region-heure;OK;
+principal;Perimetre des douze regions;OK;
+principal;Periode 2021-2025;OK;
+principal;Coherence des annees locales;OK;
+principal;Population renseignee et positive;OK;
+principal;Absence de valeurs infinies;OK;
+principal;Grille horaire 11-2021;OK;8760
+principal;Population constante 11-2021;OK;
+principal;Couverture energetique 11-2021;OK;99.988584 %
+principal;Consommation et production positives 11-2021;OK;
+principal;Coherence production-filieres 11-2021;OK;
+principal;Coherence production renouvelable 11-2021;OK;
+principal;Grille horaire 11-2022;OK;8760
+principal;Population constante 11-2022;OK;
+principal;Couverture energetique 11-2022;OK;99.988584 %
+principal;Consommation et production positives 11-2022;OK;
+principal;Coherence production-filieres 11-2022;OK;
+principal;Coherence production renouvelable 11-2022;OK;
+principal;Grille horaire 11-2023;OK;8760
+principal;Population constante 11-2023;OK;
+principal;Couverture energetique 11-2023;OK;99.988584 %
+principal;Consommation et production positives 11-2023;OK;
+principal;Coherence production-filieres 11-2023;OK;
+principal;Coherence production renouvelable 11-2023;OK;
+principal;Grille horaire 11-2024;OK;8784
+principal;Population constante 11-2024;OK;
+principal;Couverture energetique 11-2024;OK;99.988616 %
+principal;Consommation et production positives 11-2024;OK;
+principal;Coherence production-filieres 11-2024;OK;
+principal;Coherence production renouvelable 11-2024;OK;
+principal;Grille horaire 11-2025;OK;8760
+principal;Population constante 11-2025;OK;
+principal;Couverture energetique 11-2025;OK;99.988584 %
+principal;Consommation et production positives 11-2025;OK;
+principal;Coherence production-filieres 11-2025;OK;
+principal;Coherence production renouvelable 11-2025;OK;
+principal;Grille horaire 24-2021;OK;8760
+principal;Population constante 24-2021;OK;
+principal;Couverture energetique 24-2021;OK;99.988584 %
+principal;Consommation et production positives 24-2021;OK;
+principal;Coherence production-filieres 24-2021;OK;
+principal;Coherence production renouvelable 24-2021;OK;
+principal;Grille horaire 24-2022;OK;8760
+principal;Population constante 24-2022;OK;
+principal;Couverture energetique 24-2022;OK;99.988584 %
+principal;Consommation et production positives 24-2022;OK;
+principal;Coherence production-filieres 24-2022;OK;
+principal;Coherence production renouvelable 24-2022;OK;
+principal;Grille horaire 24-2023;OK;8760
+principal;Population constante 24-2023;OK;
+principal;Couverture energetique 24-2023;OK;99.988584 %
+principal;Consommation et production positives 24-2023;OK;
+principal;Coherence production-filieres 24-2023;OK;
+principal;Coherence production renouvelable 24-2023;OK;
+principal;Grille horaire 24-2024;OK;8784
+principal;Population constante 24-2024;OK;
+principal;Couverture energetique 24-2024;OK;99.988616 %
+principal;Consommation et production positives 24-2024;OK;
+principal;Coherence production-filieres 24-2024;OK;
+principal;Coherence production renouvelable 24-2024;OK;
+principal;Grille horaire 24-2025;OK;8760
+principal;Population constante 24-2025;OK;
+principal;Couverture energetique 24-2025;OK;99.988584 %
+principal;Consommation et production positives 24-2025;OK;
+principal;Coherence production-filieres 24-2025;OK;
+principal;Coherence production renouvelable 24-2025;OK;
+principal;Grille horaire 27-2021;OK;8760
+principal;Population constante 27-2021;OK;
+principal;Couverture energetique 27-2021;OK;99.988584 %
+principal;Consommation et production positives 27-2021;OK;
+principal;Coherence production-filieres 27-2021;OK;
+principal;Coherence production renouvelable 27-2021;OK;
+principal;Grille horaire 27-2022;OK;8760
+principal;Population constante 27-2022;OK;
+principal;Couverture energetique 27-2022;OK;99.988584 %
+principal;Consommation et production positives 27-2022;OK;
+principal;Coherence production-filieres 27-2022;OK;
+principal;Coherence production renouvelable 27-2022;OK;
+principal;Grille horaire 27-2023;OK;8760
+principal;Population constante 27-2023;OK;
+principal;Couverture energetique 27-2023;OK;99.988584 %
+principal;Consommation et production positives 27-2023;OK;
+principal;Coherence production-filieres 27-2023;OK;
+principal;Coherence production renouvelable 27-2023;OK;
+principal;Grille horaire 27-2024;OK;8784
+principal;Population constante 27-2024;OK;
+principal;Couverture energetique 27-2024;OK;99.988616 %
+principal;Consommation et production positives 27-2024;OK;
+principal;Coherence production-filieres 27-2024;OK;
+principal;Coherence production renouvelable 27-2024;OK;
+principal;Grille horaire 27-2025;OK;8760
+principal;Population constante 27-2025;OK;
+principal;Couverture energetique 27-2025;OK;99.988584 %
+principal;Consommation et production positives 27-2025;OK;
+principal;Coherence production-filieres 27-2025;OK;
+principal;Coherence production renouvelable 27-2025;OK;
+principal;Grille horaire 28-2021;OK;8760
+principal;Population constante 28-2021;OK;
+principal;Couverture energetique 28-2021;OK;99.988584 %
+principal;Consommation et production positives 28-2021;OK;
+principal;Coherence production-filieres 28-2021;OK;
+principal;Coherence production renouvelable 28-2021;OK;
+principal;Grille horaire 28-2022;OK;8760
+principal;Population constante 28-2022;OK;
+principal;Couverture energetique 28-2022;OK;99.988584 %
+principal;Consommation et production positives 28-2022;OK;
+principal;Coherence production-filieres 28-2022;OK;
+principal;Coherence production renouvelable 28-2022;OK;
+principal;Grille horaire 28-2023;OK;8760
+principal;Population constante 28-2023;OK;
+principal;Couverture energetique 28-2023;OK;99.988584 %
+principal;Consommation et production positives 28-2023;OK;
+principal;Coherence production-filieres 28-2023;OK;
+principal;Coherence production renouvelable 28-2023;OK;
+principal;Grille horaire 28-2024;OK;8784
+principal;Population constante 28-2024;OK;
+principal;Couverture energetique 28-2024;OK;99.988616 %
+principal;Consommation et production positives 28-2024;OK;
+principal;Coherence production-filieres 28-2024;OK;
+principal;Coherence production renouvelable 28-2024;OK;
+principal;Grille horaire 28-2025;OK;8760
+principal;Population constante 28-2025;OK;
+principal;Couverture energetique 28-2025;OK;99.988584 %
+principal;Consommation et production positives 28-2025;OK;
+principal;Coherence production-filieres 28-2025;OK;
+principal;Coherence production renouvelable 28-2025;OK;
+principal;Grille horaire 32-2021;OK;8760
+principal;Population constante 32-2021;OK;
+principal;Couverture energetique 32-2021;OK;99.988584 %
+principal;Consommation et production positives 32-2021;OK;
+principal;Coherence production-filieres 32-2021;OK;
+principal;Coherence production renouvelable 32-2021;OK;
+principal;Grille horaire 32-2022;OK;8760
+principal;Population constante 32-2022;OK;
+principal;Couverture energetique 32-2022;OK;99.988584 %
+principal;Consommation et production positives 32-2022;OK;
+principal;Coherence production-filieres 32-2022;OK;
+principal;Coherence production renouvelable 32-2022;OK;
+principal;Grille horaire 32-2023;OK;8760
+principal;Population constante 32-2023;OK;
+principal;Couverture energetique 32-2023;OK;99.988584 %
+principal;Consommation et production positives 32-2023;OK;
+principal;Coherence production-filieres 32-2023;OK;
+principal;Coherence production renouvelable 32-2023;OK;
+principal;Grille horaire 32-2024;OK;8784
+principal;Population constante 32-2024;OK;
+principal;Couverture energetique 32-2024;OK;99.988616 %
+principal;Consommation et production positives 32-2024;OK;
+principal;Coherence production-filieres 32-2024;OK;
+principal;Coherence production renouvelable 32-2024;OK;
+principal;Grille horaire 32-2025;OK;8760
+principal;Population constante 32-2025;OK;
+principal;Couverture energetique 32-2025;OK;99.988584 %
+principal;Consommation et production positives 32-2025;OK;
+principal;Coherence production-filieres 32-2025;OK;
+principal;Coherence production renouvelable 32-2025;OK;
+principal;Grille horaire 44-2021;OK;8760
+principal;Population constante 44-2021;OK;
+principal;Couverture energetique 44-2021;OK;99.988584 %
+principal;Consommation et production positives 44-2021;OK;
+principal;Coherence production-filieres 44-2021;OK;
+principal;Coherence production renouvelable 44-2021;OK;
+principal;Grille horaire 44-2022;OK;8760
+principal;Population constante 44-2022;OK;
+principal;Couverture energetique 44-2022;OK;99.988584 %
+principal;Consommation et production positives 44-2022;OK;
+principal;Coherence production-filieres 44-2022;OK;
+principal;Coherence production renouvelable 44-2022;OK;
+principal;Grille horaire 44-2023;OK;8760
+principal;Population constante 44-2023;OK;
+principal;Couverture energetique 44-2023;OK;99.988584 %
+principal;Consommation et production positives 44-2023;OK;
+principal;Coherence production-filieres 44-2023;OK;
+principal;Coherence production renouvelable 44-2023;OK;
+principal;Grille horaire 44-2024;OK;8784
+principal;Population constante 44-2024;OK;
+principal;Couverture energetique 44-2024;OK;99.988616 %
+principal;Consommation et production positives 44-2024;OK;
+principal;Coherence production-filieres 44-2024;OK;
+principal;Coherence production renouvelable 44-2024;OK;
+principal;Grille horaire 44-2025;OK;8760
+principal;Population constante 44-2025;OK;
+principal;Couverture energetique 44-2025;OK;99.988584 %
+principal;Consommation et production positives 44-2025;OK;
+principal;Coherence production-filieres 44-2025;OK;
+principal;Coherence production renouvelable 44-2025;OK;
+principal;Grille horaire 52-2021;OK;8760
+principal;Population constante 52-2021;OK;
+principal;Couverture energetique 52-2021;OK;99.988584 %
+principal;Consommation et production positives 52-2021;OK;
+principal;Coherence production-filieres 52-2021;OK;
+principal;Coherence production renouvelable 52-2021;OK;
+principal;Grille horaire 52-2022;OK;8760
+principal;Population constante 52-2022;OK;
+principal;Couverture energetique 52-2022;OK;99.988584 %
+principal;Consommation et production positives 52-2022;OK;
+principal;Coherence production-filieres 52-2022;OK;
+principal;Coherence production renouvelable 52-2022;OK;
+principal;Grille horaire 52-2023;OK;8760
+principal;Population constante 52-2023;OK;
+principal;Couverture energetique 52-2023;OK;99.988584 %
+principal;Consommation et production positives 52-2023;OK;
+principal;Coherence production-filieres 52-2023;OK;
+principal;Coherence production renouvelable 52-2023;OK;
+principal;Grille horaire 52-2024;OK;8784
+principal;Population constante 52-2024;OK;
+principal;Couverture energetique 52-2024;OK;99.988616 %
+principal;Consommation et production positives 52-2024;OK;
+principal;Coherence production-filieres 52-2024;OK;
+principal;Coherence production renouvelable 52-2024;OK;
+principal;Grille horaire 52-2025;OK;8760
+principal;Population constante 52-2025;OK;
+principal;Couverture energetique 52-2025;OK;99.988584 %
+principal;Consommation et production positives 52-2025;OK;
+principal;Coherence production-filieres 52-2025;OK;
+principal;Coherence production renouvelable 52-2025;OK;
+principal;Grille horaire 53-2021;OK;8760
+principal;Population constante 53-2021;OK;
+principal;Couverture energetique 53-2021;OK;99.988584 %
+principal;Consommation et production positives 53-2021;OK;
+principal;Coherence production-filieres 53-2021;OK;
+principal;Coherence production renouvelable 53-2021;OK;
+principal;Grille horaire 53-2022;OK;8760
+principal;Population constante 53-2022;OK;
+principal;Couverture energetique 53-2022;OK;99.988584 %
+principal;Consommation et production positives 53-2022;OK;
+principal;Coherence production-filieres 53-2022;OK;
+principal;Coherence production renouvelable 53-2022;OK;
+principal;Grille horaire 53-2023;OK;8760
+principal;Population constante 53-2023;OK;
+principal;Couverture energetique 53-2023;OK;99.988584 %
+principal;Consommation et production positives 53-2023;OK;
+principal;Coherence production-filieres 53-2023;OK;
+principal;Coherence production renouvelable 53-2023;OK;
+principal;Grille horaire 53-2024;OK;8784
+principal;Population constante 53-2024;OK;
+principal;Couverture energetique 53-2024;OK;99.988616 %
+principal;Consommation et production positives 53-2024;OK;
+principal;Coherence production-filieres 53-2024;OK;
+principal;Coherence production renouvelable 53-2024;OK;
+principal;Grille horaire 53-2025;OK;8760
+principal;Population constante 53-2025;OK;
+principal;Couverture energetique 53-2025;OK;99.988584 %
+principal;Consommation et production positives 53-2025;OK;
+principal;Coherence production-filieres 53-2025;OK;
+principal;Coherence production renouvelable 53-2025;OK;
+principal;Grille horaire 75-2021;OK;8760
+principal;Population constante 75-2021;OK;
+principal;Couverture energetique 75-2021;OK;99.988584 %
+principal;Consommation et production positives 75-2021;OK;
+principal;Coherence production-filieres 75-2021;OK;
+principal;Coherence production renouvelable 75-2021;OK;
+principal;Grille horaire 75-2022;OK;8760
+principal;Population constante 75-2022;OK;
+principal;Couverture energetique 75-2022;OK;99.988584 %
+principal;Consommation et production positives 75-2022;OK;
+principal;Coherence production-filieres 75-2022;OK;
+principal;Coherence production renouvelable 75-2022;OK;
+principal;Grille horaire 75-2023;OK;8760
+principal;Population constante 75-2023;OK;
+principal;Couverture energetique 75-2023;OK;99.988584 %
+principal;Consommation et production positives 75-2023;OK;
+principal;Coherence production-filieres 75-2023;OK;
+principal;Coherence production renouvelable 75-2023;OK;
+principal;Grille horaire 75-2024;OK;8784
+principal;Population constante 75-2024;OK;
+principal;Couverture energetique 75-2024;OK;99.988616 %
+principal;Consommation et production positives 75-2024;OK;
+principal;Coherence production-filieres 75-2024;OK;
+principal;Coherence production renouvelable 75-2024;OK;
+principal;Grille horaire 75-2025;OK;8760
+principal;Population constante 75-2025;OK;
+principal;Couverture energetique 75-2025;OK;99.988584 %
+principal;Consommation et production positives 75-2025;OK;
+principal;Coherence production-filieres 75-2025;OK;
+principal;Coherence production renouvelable 75-2025;OK;
+principal;Grille horaire 76-2021;OK;8760
+principal;Population constante 76-2021;OK;
+principal;Couverture energetique 76-2021;OK;99.988584 %
+principal;Consommation et production positives 76-2021;OK;
+principal;Coherence production-filieres 76-2021;OK;
+principal;Coherence production renouvelable 76-2021;OK;
+principal;Grille horaire 76-2022;OK;8760
+principal;Population constante 76-2022;OK;
+principal;Couverture energetique 76-2022;OK;99.988584 %
+principal;Consommation et production positives 76-2022;OK;
+principal;Coherence production-filieres 76-2022;OK;
+principal;Coherence production renouvelable 76-2022;OK;
+principal;Grille horaire 76-2023;OK;8760
+principal;Population constante 76-2023;OK;
+principal;Couverture energetique 76-2023;OK;99.988584 %
+principal;Consommation et production positives 76-2023;OK;
+principal;Coherence production-filieres 76-2023;OK;
+principal;Coherence production renouvelable 76-2023;OK;
+principal;Grille horaire 76-2024;OK;8784
+principal;Population constante 76-2024;OK;
+principal;Couverture energetique 76-2024;OK;99.988616 %
+principal;Consommation et production positives 76-2024;OK;
+principal;Coherence production-filieres 76-2024;OK;
+principal;Coherence production renouvelable 76-2024;OK;
+principal;Grille horaire 76-2025;OK;8760
+principal;Population constante 76-2025;OK;
+principal;Couverture energetique 76-2025;OK;99.988584 %
+principal;Consommation et production positives 76-2025;OK;
+principal;Coherence production-filieres 76-2025;OK;
+principal;Coherence production renouvelable 76-2025;OK;
+principal;Grille horaire 84-2021;OK;8760
+principal;Population constante 84-2021;OK;
+principal;Couverture energetique 84-2021;OK;99.988584 %
+principal;Consommation et production positives 84-2021;OK;
+principal;Coherence production-filieres 84-2021;OK;
+principal;Coherence production renouvelable 84-2021;OK;
+principal;Grille horaire 84-2022;OK;8760
+principal;Population constante 84-2022;OK;
+principal;Couverture energetique 84-2022;OK;99.988584 %
+principal;Consommation et production positives 84-2022;OK;
+principal;Coherence production-filieres 84-2022;OK;
+principal;Coherence production renouvelable 84-2022;OK;
+principal;Grille horaire 84-2023;OK;8760
+principal;Population constante 84-2023;OK;
+principal;Couverture energetique 84-2023;OK;99.988584 %
+principal;Consommation et production positives 84-2023;OK;
+principal;Coherence production-filieres 84-2023;OK;
+principal;Coherence production renouvelable 84-2023;OK;
+principal;Grille horaire 84-2024;OK;8784
+principal;Population constante 84-2024;OK;
+principal;Couverture energetique 84-2024;OK;99.988616 %
+principal;Consommation et production positives 84-2024;OK;
+principal;Coherence production-filieres 84-2024;OK;
+principal;Coherence production renouvelable 84-2024;OK;
+principal;Grille horaire 84-2025;OK;8760
+principal;Population constante 84-2025;OK;
+principal;Couverture energetique 84-2025;OK;99.988584 %
+principal;Consommation et production positives 84-2025;OK;
+principal;Coherence production-filieres 84-2025;OK;
+principal;Coherence production renouvelable 84-2025;OK;
+principal;Grille horaire 93-2021;OK;8760
+principal;Population constante 93-2021;OK;
+principal;Couverture energetique 93-2021;OK;99.988584 %
+principal;Consommation et production positives 93-2021;OK;
+principal;Coherence production-filieres 93-2021;OK;
+principal;Coherence production renouvelable 93-2021;OK;
+principal;Grille horaire 93-2022;OK;8760
+principal;Population constante 93-2022;OK;
+principal;Couverture energetique 93-2022;OK;99.988584 %
+principal;Consommation et production positives 93-2022;OK;
+principal;Coherence production-filieres 93-2022;OK;
+principal;Coherence production renouvelable 93-2022;OK;
+principal;Grille horaire 93-2023;OK;8760
+principal;Population constante 93-2023;OK;
+principal;Couverture energetique 93-2023;OK;99.988584 %
+principal;Consommation et production positives 93-2023;OK;
+principal;Coherence production-filieres 93-2023;OK;
+principal;Coherence production renouvelable 93-2023;OK;
+principal;Grille horaire 93-2024;OK;8784
+principal;Population constante 93-2024;OK;
+principal;Couverture energetique 93-2024;OK;99.988616 %
+principal;Consommation et production positives 93-2024;OK;
+principal;Coherence production-filieres 93-2024;OK;
+principal;Coherence production renouvelable 93-2024;OK;
+principal;Grille horaire 93-2025;OK;8760
+principal;Population constante 93-2025;OK;
+principal;Couverture energetique 93-2025;OK;99.988584 %
+principal;Consommation et production positives 93-2025;OK;
+principal;Coherence production-filieres 93-2025;OK;
+principal;Coherence production renouvelable 93-2025;OK;
+principal;Nombre de profils region-annee;OK;60
+principal;Unicite des profils annuels;OK;
+principal;Variables de clustering completes et finies;OK;
+strict;Nombre de lignes regionales;OK;525888
+strict;Unicite des couples region-heure;OK;
+strict;Perimetre des douze regions;OK;
+strict;Periode 2021-2025;OK;
+strict;Coherence des annees locales;OK;
+strict;Population renseignee et positive;OK;
+strict;Absence de valeurs infinies;OK;
+strict;Grille horaire 11-2021;OK;8760
+strict;Population constante 11-2021;OK;
+strict;Couverture energetique 11-2021;OK;99.988584 %
+strict;Consommation et production positives 11-2021;OK;
+strict;Coherence production-filieres 11-2021;OK;
+strict;Coherence production renouvelable 11-2021;OK;
+strict;Grille horaire 11-2022;OK;8760
+strict;Population constante 11-2022;OK;
+strict;Couverture energetique 11-2022;OK;99.988584 %
+strict;Consommation et production positives 11-2022;OK;
+strict;Coherence production-filieres 11-2022;OK;
+strict;Coherence production renouvelable 11-2022;OK;
+strict;Grille horaire 11-2023;OK;8760
+strict;Population constante 11-2023;OK;
+strict;Couverture energetique 11-2023;OK;99.988584 %
+strict;Consommation et production positives 11-2023;OK;
+strict;Coherence production-filieres 11-2023;OK;
+strict;Coherence production renouvelable 11-2023;OK;
+strict;Grille horaire 11-2024;OK;8784
+strict;Population constante 11-2024;OK;
+strict;Couverture energetique 11-2024;OK;99.988616 %
+strict;Consommation et production positives 11-2024;OK;
+strict;Coherence production-filieres 11-2024;OK;
+strict;Coherence production renouvelable 11-2024;OK;
+strict;Grille horaire 11-2025;OK;8760
+strict;Population constante 11-2025;OK;
+strict;Couverture energetique 11-2025;OK;99.977169 %
+strict;Consommation et production positives 11-2025;OK;
+strict;Coherence production-filieres 11-2025;OK;
+strict;Coherence production renouvelable 11-2025;OK;
+strict;Grille horaire 24-2021;OK;8760
+strict;Population constante 24-2021;OK;
+strict;Couverture energetique 24-2021;OK;99.988584 %
+strict;Consommation et production positives 24-2021;OK;
+strict;Coherence production-filieres 24-2021;OK;
+strict;Coherence production renouvelable 24-2021;OK;
+strict;Grille horaire 24-2022;OK;8760
+strict;Population constante 24-2022;OK;
+strict;Couverture energetique 24-2022;OK;99.988584 %
+strict;Consommation et production positives 24-2022;OK;
+strict;Coherence production-filieres 24-2022;OK;
+strict;Coherence production renouvelable 24-2022;OK;
+strict;Grille horaire 24-2023;OK;8760
+strict;Population constante 24-2023;OK;
+strict;Couverture energetique 24-2023;OK;99.988584 %
+strict;Consommation et production positives 24-2023;OK;
+strict;Coherence production-filieres 24-2023;OK;
+strict;Coherence production renouvelable 24-2023;OK;
+strict;Grille horaire 24-2024;OK;8784
+strict;Population constante 24-2024;OK;
+strict;Couverture energetique 24-2024;OK;99.988616 %
+strict;Consommation et production positives 24-2024;OK;
+strict;Coherence production-filieres 24-2024;OK;
+strict;Coherence production renouvelable 24-2024;OK;
+strict;Grille horaire 24-2025;OK;8760
+strict;Population constante 24-2025;OK;
+strict;Couverture energetique 24-2025;OK;99.977169 %
+strict;Consommation et production positives 24-2025;OK;
+strict;Coherence production-filieres 24-2025;OK;
+strict;Coherence production renouvelable 24-2025;OK;
+strict;Grille horaire 27-2021;OK;8760
+strict;Population constante 27-2021;OK;
+strict;Couverture energetique 27-2021;OK;99.988584 %
+strict;Consommation et production positives 27-2021;OK;
+strict;Coherence production-filieres 27-2021;OK;
+strict;Coherence production renouvelable 27-2021;OK;
+strict;Grille horaire 27-2022;OK;8760
+strict;Population constante 27-2022;OK;
+strict;Couverture energetique 27-2022;OK;99.988584 %
+strict;Consommation et production positives 27-2022;OK;
+strict;Coherence production-filieres 27-2022;OK;
+strict;Coherence production renouvelable 27-2022;OK;
+strict;Grille horaire 27-2023;OK;8760
+strict;Population constante 27-2023;OK;
+strict;Couverture energetique 27-2023;OK;99.988584 %
+strict;Consommation et production positives 27-2023;OK;
+strict;Coherence production-filieres 27-2023;OK;
+strict;Coherence production renouvelable 27-2023;OK;
+strict;Grille horaire 27-2024;OK;8784
+strict;Population constante 27-2024;OK;
+strict;Couverture energetique 27-2024;OK;99.988616 %
+strict;Consommation et production positives 27-2024;OK;
+strict;Coherence production-filieres 27-2024;OK;
+strict;Coherence production renouvelable 27-2024;OK;
+strict;Grille horaire 27-2025;OK;8760
+strict;Population constante 27-2025;OK;
+strict;Couverture energetique 27-2025;OK;99.977169 %
+strict;Consommation et production positives 27-2025;OK;
+strict;Coherence production-filieres 27-2025;OK;
+strict;Coherence production renouvelable 27-2025;OK;
+strict;Grille horaire 28-2021;OK;8760
+strict;Population constante 28-2021;OK;
+strict;Couverture energetique 28-2021;OK;99.988584 %
+strict;Consommation et production positives 28-2021;OK;
+strict;Coherence production-filieres 28-2021;OK;
+strict;Coherence production renouvelable 28-2021;OK;
+strict;Grille horaire 28-2022;OK;8760
+strict;Population constante 28-2022;OK;
+strict;Couverture energetique 28-2022;OK;99.988584 %
+strict;Consommation et production positives 28-2022;OK;
+strict;Coherence production-filieres 28-2022;OK;
+strict;Coherence production renouvelable 28-2022;OK;
+strict;Grille horaire 28-2023;OK;8760
+strict;Population constante 28-2023;OK;
+strict;Couverture energetique 28-2023;OK;99.988584 %
+strict;Consommation et production positives 28-2023;OK;
+strict;Coherence production-filieres 28-2023;OK;
+strict;Coherence production renouvelable 28-2023;OK;
+strict;Grille horaire 28-2024;OK;8784
+strict;Population constante 28-2024;OK;
+strict;Couverture energetique 28-2024;OK;99.988616 %
+strict;Consommation et production positives 28-2024;OK;
+strict;Coherence production-filieres 28-2024;OK;
+strict;Coherence production renouvelable 28-2024;OK;
+strict;Grille horaire 28-2025;OK;8760
+strict;Population constante 28-2025;OK;
+strict;Couverture energetique 28-2025;OK;99.977169 %
+strict;Consommation et production positives 28-2025;OK;
+strict;Coherence production-filieres 28-2025;OK;
+strict;Coherence production renouvelable 28-2025;OK;
+strict;Grille horaire 32-2021;OK;8760
+strict;Population constante 32-2021;OK;
+strict;Couverture energetique 32-2021;OK;99.988584 %
+strict;Consommation et production positives 32-2021;OK;
+strict;Coherence production-filieres 32-2021;OK;
+strict;Coherence production renouvelable 32-2021;OK;
+strict;Grille horaire 32-2022;OK;8760
+strict;Population constante 32-2022;OK;
+strict;Couverture energetique 32-2022;OK;99.988584 %
+strict;Consommation et production positives 32-2022;OK;
+strict;Coherence production-filieres 32-2022;OK;
+strict;Coherence production renouvelable 32-2022;OK;
+strict;Grille horaire 32-2023;OK;8760
+strict;Population constante 32-2023;OK;
+strict;Couverture energetique 32-2023;OK;99.988584 %
+strict;Consommation et production positives 32-2023;OK;
+strict;Coherence production-filieres 32-2023;OK;
+strict;Coherence production renouvelable 32-2023;OK;
+strict;Grille horaire 32-2024;OK;8784
+strict;Population constante 32-2024;OK;
+strict;Couverture energetique 32-2024;OK;99.988616 %
+strict;Consommation et production positives 32-2024;OK;
+strict;Coherence production-filieres 32-2024;OK;
+strict;Coherence production renouvelable 32-2024;OK;
+strict;Grille horaire 32-2025;OK;8760
+strict;Population constante 32-2025;OK;
+strict;Couverture energetique 32-2025;OK;99.977169 %
+strict;Consommation et production positives 32-2025;OK;
+strict;Coherence production-filieres 32-2025;OK;
+strict;Coherence production renouvelable 32-2025;OK;
+strict;Grille horaire 44-2021;OK;8760
+strict;Population constante 44-2021;OK;
+strict;Couverture energetique 44-2021;OK;99.988584 %
+strict;Consommation et production positives 44-2021;OK;
+strict;Coherence production-filieres 44-2021;OK;
+strict;Coherence production renouvelable 44-2021;OK;
+strict;Grille horaire 44-2022;OK;8760
+strict;Population constante 44-2022;OK;
+strict;Couverture energetique 44-2022;OK;99.988584 %
+strict;Consommation et production positives 44-2022;OK;
+strict;Coherence production-filieres 44-2022;OK;
+strict;Coherence production renouvelable 44-2022;OK;
+strict;Grille horaire 44-2023;OK;8760
+strict;Population constante 44-2023;OK;
+strict;Couverture energetique 44-2023;OK;99.988584 %
+strict;Consommation et production positives 44-2023;OK;
+strict;Coherence production-filieres 44-2023;OK;
+strict;Coherence production renouvelable 44-2023;OK;
+strict;Grille horaire 44-2024;OK;8784
+strict;Population constante 44-2024;OK;
+strict;Couverture energetique 44-2024;OK;99.988616 %
+strict;Consommation et production positives 44-2024;OK;
+strict;Coherence production-filieres 44-2024;OK;
+strict;Coherence production renouvelable 44-2024;OK;
+strict;Grille horaire 44-2025;OK;8760
+strict;Population constante 44-2025;OK;
+strict;Couverture energetique 44-2025;OK;99.977169 %
+strict;Consommation et production positives 44-2025;OK;
+strict;Coherence production-filieres 44-2025;OK;
+strict;Coherence production renouvelable 44-2025;OK;
+strict;Grille horaire 52-2021;OK;8760
+strict;Population constante 52-2021;OK;
+strict;Couverture energetique 52-2021;OK;99.988584 %
+strict;Consommation et production positives 52-2021;OK;
+strict;Coherence production-filieres 52-2021;OK;
+strict;Coherence production renouvelable 52-2021;OK;
+strict;Grille horaire 52-2022;OK;8760
+strict;Population constante 52-2022;OK;
+strict;Couverture energetique 52-2022;OK;99.988584 %
+strict;Consommation et production positives 52-2022;OK;
+strict;Coherence production-filieres 52-2022;OK;
+strict;Coherence production renouvelable 52-2022;OK;
+strict;Grille horaire 52-2023;OK;8760
+strict;Population constante 52-2023;OK;
+strict;Couverture energetique 52-2023;OK;99.988584 %
+strict;Consommation et production positives 52-2023;OK;
+strict;Coherence production-filieres 52-2023;OK;
+strict;Coherence production renouvelable 52-2023;OK;
+strict;Grille horaire 52-2024;OK;8784
+strict;Population constante 52-2024;OK;
+strict;Couverture energetique 52-2024;OK;99.988616 %
+strict;Consommation et production positives 52-2024;OK;
+strict;Coherence production-filieres 52-2024;OK;
+strict;Coherence production renouvelable 52-2024;OK;
+strict;Grille horaire 52-2025;OK;8760
+strict;Population constante 52-2025;OK;
+strict;Couverture energetique 52-2025;OK;99.977169 %
+strict;Consommation et production positives 52-2025;OK;
+strict;Coherence production-filieres 52-2025;OK;
+strict;Coherence production renouvelable 52-2025;OK;
+strict;Grille horaire 53-2021;OK;8760
+strict;Population constante 53-2021;OK;
+strict;Couverture energetique 53-2021;OK;99.988584 %
+strict;Consommation et production positives 53-2021;OK;
+strict;Coherence production-filieres 53-2021;OK;
+strict;Coherence production renouvelable 53-2021;OK;
+strict;Grille horaire 53-2022;OK;8760
+strict;Population constante 53-2022;OK;
+strict;Couverture energetique 53-2022;OK;99.988584 %
+strict;Consommation et production positives 53-2022;OK;
+strict;Coherence production-filieres 53-2022;OK;
+strict;Coherence production renouvelable 53-2022;OK;
+strict;Grille horaire 53-2023;OK;8760
+strict;Population constante 53-2023;OK;
+strict;Couverture energetique 53-2023;OK;99.988584 %
+strict;Consommation et production positives 53-2023;OK;
+strict;Coherence production-filieres 53-2023;OK;
+strict;Coherence production renouvelable 53-2023;OK;
+strict;Grille horaire 53-2024;OK;8784
+strict;Population constante 53-2024;OK;
+strict;Couverture energetique 53-2024;OK;99.988616 %
+strict;Consommation et production positives 53-2024;OK;
+strict;Coherence production-filieres 53-2024;OK;
+strict;Coherence production renouvelable 53-2024;OK;
+strict;Grille horaire 53-2025;OK;8760
+strict;Population constante 53-2025;OK;
+strict;Couverture energetique 53-2025;OK;99.977169 %
+strict;Consommation et production positives 53-2025;OK;
+strict;Coherence production-filieres 53-2025;OK;
+strict;Coherence production renouvelable 53-2025;OK;
+strict;Grille horaire 75-2021;OK;8760
+strict;Population constante 75-2021;OK;
+strict;Couverture energetique 75-2021;OK;99.988584 %
+strict;Consommation et production positives 75-2021;OK;
+strict;Coherence production-filieres 75-2021;OK;
+strict;Coherence production renouvelable 75-2021;OK;
+strict;Grille horaire 75-2022;OK;8760
+strict;Population constante 75-2022;OK;
+strict;Couverture energetique 75-2022;OK;99.988584 %
+strict;Consommation et production positives 75-2022;OK;
+strict;Coherence production-filieres 75-2022;OK;
+strict;Coherence production renouvelable 75-2022;OK;
+strict;Grille horaire 75-2023;OK;8760
+strict;Population constante 75-2023;OK;
+strict;Couverture energetique 75-2023;OK;99.988584 %
+strict;Consommation et production positives 75-2023;OK;
+strict;Coherence production-filieres 75-2023;OK;
+strict;Coherence production renouvelable 75-2023;OK;
+strict;Grille horaire 75-2024;OK;8784
+strict;Population constante 75-2024;OK;
+strict;Couverture energetique 75-2024;OK;99.988616 %
+strict;Consommation et production positives 75-2024;OK;
+strict;Coherence production-filieres 75-2024;OK;
+strict;Coherence production renouvelable 75-2024;OK;
+strict;Grille horaire 75-2025;OK;8760
+strict;Population constante 75-2025;OK;
+strict;Couverture energetique 75-2025;OK;99.977169 %
+strict;Consommation et production positives 75-2025;OK;
+strict;Coherence production-filieres 75-2025;OK;
+strict;Coherence production renouvelable 75-2025;OK;
+strict;Grille horaire 76-2021;OK;8760
+strict;Population constante 76-2021;OK;
+strict;Couverture energetique 76-2021;OK;99.988584 %
+strict;Consommation et production positives 76-2021;OK;
+strict;Coherence production-filieres 76-2021;OK;
+strict;Coherence production renouvelable 76-2021;OK;
+strict;Grille horaire 76-2022;OK;8760
+strict;Population constante 76-2022;OK;
+strict;Couverture energetique 76-2022;OK;99.988584 %
+strict;Consommation et production positives 76-2022;OK;
+strict;Coherence production-filieres 76-2022;OK;
+strict;Coherence production renouvelable 76-2022;OK;
+strict;Grille horaire 76-2023;OK;8760
+strict;Population constante 76-2023;OK;
+strict;Couverture energetique 76-2023;OK;99.988584 %
+strict;Consommation et production positives 76-2023;OK;
+strict;Coherence production-filieres 76-2023;OK;
+strict;Coherence production renouvelable 76-2023;OK;
+strict;Grille horaire 76-2024;OK;8784
+strict;Population constante 76-2024;OK;
+strict;Couverture energetique 76-2024;OK;99.988616 %
+strict;Consommation et production positives 76-2024;OK;
+strict;Coherence production-filieres 76-2024;OK;
+strict;Coherence production renouvelable 76-2024;OK;
+strict;Grille horaire 76-2025;OK;8760
+strict;Population constante 76-2025;OK;
+strict;Couverture energetique 76-2025;OK;99.977169 %
+strict;Consommation et production positives 76-2025;OK;
+strict;Coherence production-filieres 76-2025;OK;
+strict;Coherence production renouvelable 76-2025;OK;
+strict;Grille horaire 84-2021;OK;8760
+strict;Population constante 84-2021;OK;
+strict;Couverture energetique 84-2021;OK;99.988584 %
+strict;Consommation et production positives 84-2021;OK;
+strict;Coherence production-filieres 84-2021;OK;
+strict;Coherence production renouvelable 84-2021;OK;
+strict;Grille horaire 84-2022;OK;8760
+strict;Population constante 84-2022;OK;
+strict;Couverture energetique 84-2022;OK;99.988584 %
+strict;Consommation et production positives 84-2022;OK;
+strict;Coherence production-filieres 84-2022;OK;
+strict;Coherence production renouvelable 84-2022;OK;
+strict;Grille horaire 84-2023;OK;8760
+strict;Population constante 84-2023;OK;
+strict;Couverture energetique 84-2023;OK;99.988584 %
+strict;Consommation et production positives 84-2023;OK;
+strict;Coherence production-filieres 84-2023;OK;
+strict;Coherence production renouvelable 84-2023;OK;
+strict;Grille horaire 84-2024;OK;8784
+strict;Population constante 84-2024;OK;
+strict;Couverture energetique 84-2024;OK;99.988616 %
+strict;Consommation et production positives 84-2024;OK;
+strict;Coherence production-filieres 84-2024;OK;
+strict;Coherence production renouvelable 84-2024;OK;
+strict;Grille horaire 84-2025;OK;8760
+strict;Population constante 84-2025;OK;
+strict;Couverture energetique 84-2025;OK;99.977169 %
+strict;Consommation et production positives 84-2025;OK;
+strict;Coherence production-filieres 84-2025;OK;
+strict;Coherence production renouvelable 84-2025;OK;
+strict;Grille horaire 93-2021;OK;8760
+strict;Population constante 93-2021;OK;
+strict;Couverture energetique 93-2021;OK;99.988584 %
+strict;Consommation et production positives 93-2021;OK;
+strict;Coherence production-filieres 93-2021;OK;
+strict;Coherence production renouvelable 93-2021;OK;
+strict;Grille horaire 93-2022;OK;8760
+strict;Population constante 93-2022;OK;
+strict;Couverture energetique 93-2022;OK;99.988584 %
+strict;Consommation et production positives 93-2022;OK;
+strict;Coherence production-filieres 93-2022;OK;
+strict;Coherence production renouvelable 93-2022;OK;
+strict;Grille horaire 93-2023;OK;8760
+strict;Population constante 93-2023;OK;
+strict;Couverture energetique 93-2023;OK;99.988584 %
+strict;Consommation et production positives 93-2023;OK;
+strict;Coherence production-filieres 93-2023;OK;
+strict;Coherence production renouvelable 93-2023;OK;
+strict;Grille horaire 93-2024;OK;8784
+strict;Population constante 93-2024;OK;
+strict;Couverture energetique 93-2024;OK;99.988616 %
+strict;Consommation et production positives 93-2024;OK;
+strict;Coherence production-filieres 93-2024;OK;
+strict;Coherence production renouvelable 93-2024;OK;
+strict;Grille horaire 93-2025;OK;8760
+strict;Population constante 93-2025;OK;
+strict;Couverture energetique 93-2025;OK;99.977169 %
+strict;Consommation et production positives 93-2025;OK;
+strict;Coherence production-filieres 93-2025;OK;
+strict;Coherence production renouvelable 93-2025;OK;
+strict;Nombre de profils region-annee;OK;60
+strict;Unicite des profils annuels;OK;
+strict;Variables de clustering completes et finies;OK;
+principal;Cinq annees disponibles 11;OK;
+principal;Cinq annees disponibles 24;OK;
+principal;Cinq annees disponibles 27;OK;
+principal;Cinq annees disponibles 28;OK;
+principal;Cinq annees disponibles 32;OK;
+principal;Cinq annees disponibles 44;OK;
+principal;Cinq annees disponibles 52;OK;
+principal;Cinq annees disponibles 53;OK;
+principal;Cinq annees disponibles 75;OK;
+principal;Cinq annees disponibles 76;OK;
+principal;Cinq annees disponibles 84;OK;
+principal;Cinq annees disponibles 93;OK;
+principal;Douze profils regionaux;OK;12
+principal;Matrice de clustering complete;OK;
+principal;Somme des parts de production egale a 100 %;OK;
+strict;Cinq annees disponibles 11;OK;
+strict;Cinq annees disponibles 24;OK;
+strict;Cinq annees disponibles 27;OK;
+strict;Cinq annees disponibles 28;OK;
+strict;Cinq annees disponibles 32;OK;
+strict;Cinq annees disponibles 44;OK;
+strict;Cinq annees disponibles 52;OK;
+strict;Cinq annees disponibles 53;OK;
+strict;Cinq annees disponibles 75;OK;
+strict;Cinq annees disponibles 76;OK;
+strict;Cinq annees disponibles 84;OK;
+strict;Cinq annees disponibles 93;OK;
+strict;Douze profils regionaux;OK;12
+strict;Matrice de clustering complete;OK;
+strict;Somme des parts de production egale a 100 %;OK;
+commun;Memes regions et meme ordre dans les deux modes;OK;
+commun;Absence de variable constante dans le mode principal;OK;
+commun;Centrage des variables principales;OK;
+commun;Reduction des variables principales;OK;
+commun;Matrices normalisees finies;OK;
+commun;K-Means k=2 : clusters non vides;OK;
+commun;K-Means k=3 : clusters non vides;OK;
+commun;K-Means k=4 : clusters non vides;OK;
+commun;K-Means k=5 : clusters non vides;OK;
+commun;K-Means k=6 : clusters non vides;OK;
+commun;Cinq configurations K-Means comparees;OK;
+commun;Nombre de clusters principaux;OK;
+commun;Variance expliquee PCA coherente;OK;
+commun;Comparaison des douze regions;OK;
+commun;Conservation des effectifs des deux modes;OK;
+principal;Reproduction des clusters apres rechargement;OK;
+strict;Reproduction des clusters apres rechargement;OK;
+principal;Integrite SHA256 de la source;OK;
+strict;Integrite SHA256 de la source;OK;
+commun;Export present : clustering_methode_coude.png;OK;
+commun;Export present : clustering_scores_silhouette.png;OK;
+commun;Export present : clustering_projection_pca.png;OK;
+commun;Export present : clustering_profils_standardises.png;OK;
+commun;Export present : clustering_mix_energetique_regional.png;OK;
+commun;Export present : clustering_consommation_production_habitant.png;OK;
+commun;Export present : clustering_profils_region_annee.csv;OK;
+commun;Export present : clustering_profils_regionaux.csv;OK;
+commun;Export present : clustering_comparaison_k.csv;OK;
+commun;Export present : clustering_affectations_regionales.csv;OK;
+commun;Export present : clustering_comparaison_modes.csv;OK;
+commun;Export present : clustering_synthese_clusters.csv;OK;
+commun;Export present : clustering_centres_clusters.csv;OK;
+commun;Export present : clustering_variance_pca.csv;OK;
+commun;Export present : clustering_charges_pca.csv;OK;
+commun;Export present : clustering_normalisation.csv;OK;
+commun;Export present : clustering_regional_kmeans.joblib;OK;
+commun;Export present : configuration_clustering_regional.json;OK;
+commun;Export present : reserves_clustering_regional.csv;OK;
+commun;Absence de doublons dans les exports;OK;

@@ -1,0 +1,648 @@
+﻿controle;statut;detail
+Existence du dossier Machine Learning;OK;/content/drive/MyDrive/Projet_Final_Data_Analyst/04_Machine_Learning
+Existence du dossier data;OK;/content/drive/MyDrive/Projet_Final_Data_Analyst/04_Machine_Learning/data
+Existence du dossier models;OK;/content/drive/MyDrive/Projet_Final_Data_Analyst/04_Machine_Learning/models
+Existence du dossier results;OK;/content/drive/MyDrive/Projet_Final_Data_Analyst/04_Machine_Learning/results
+Existence du dossier figures;OK;/content/drive/MyDrive/Projet_Final_Data_Analyst/04_Machine_Learning/figures
+Existence du dossier metadata;OK;/content/drive/MyDrive/Projet_Final_Data_Analyst/04_Machine_Learning/metadata
+Existence du dossier logs;OK;/content/drive/MyDrive/Projet_Final_Data_Analyst/04_Machine_Learning/logs
+Presence des livrables ML;OK;133
+Fichier non vide : clustering_profils_region_annee.csv;OK;
+Fichier non vide : clustering_profils_regionaux.csv;OK;
+Fichier non vide : dataset_ml_national_principal.csv;OK;
+Fichier non vide : dataset_ml_national_strict.csv;OK;
+Fichier non vide : ml_national_test_principal.csv;OK;
+Fichier non vide : ml_national_test_strict.csv;OK;
+Fichier non vide : ml_national_train_commun.csv;OK;
+Fichier non vide : ml_national_validation_commune.csv;OK;
+Fichier non vide : baselines_mae_mensuelle.png;OK;
+Fichier non vide : baselines_mae_validation.png;OK;
+Fichier non vide : baselines_predictions_semaine.png;OK;
+Fichier non vide : baselines_rmse_validation.png;OK;
+Fichier non vide : clustering_consommation_production_habitant.png;OK;
+Fichier non vide : clustering_methode_coude.png;OK;
+Fichier non vide : clustering_mix_energetique_regional.png;OK;
+Fichier non vide : clustering_profils_standardises.png;OK;
+Fichier non vide : clustering_projection_pca.png;OK;
+Fichier non vide : clustering_scores_silhouette.png;OK;
+Fichier non vide : interpretation_biais_horaire.png;OK;
+Fichier non vide : interpretation_distribution_cumulative.png;OK;
+Fichier non vide : interpretation_erreurs_heures.png;OK;
+Fichier non vide : interpretation_erreurs_mois.png;OK;
+Fichier non vide : interpretation_erreurs_saisons.png;OK;
+Fichier non vide : interpretation_erreurs_temperature.png;OK;
+Fichier non vide : interpretation_familles_variables.png;OK;
+Fichier non vide : interpretation_heatmap_mois_heures.png;OK;
+Fichier non vide : interpretation_top15_variables.png;OK;
+Fichier non vide : ml_classement_global_mae.png;OK;
+Fichier non vide : ml_comparaison_train_validation.png;OK;
+Fichier non vide : ml_distribution_residus_validation.png;OK;
+Fichier non vide : ml_mae_mensuelle_validation.png;OK;
+Fichier non vide : ml_predictions_semaine_validation.png;OK;
+Fichier non vide : ml_reel_estime_validation.png;OK;
+Fichier non vide : test_2025_classement_principal.png;OK;
+Fichier non vide : test_2025_classement_strict.png;OK;
+Fichier non vide : test_2025_distribution_residus.png;OK;
+Fichier non vide : test_2025_generalisation.png;OK;
+Fichier non vide : test_2025_mae_mensuelle.png;OK;
+Fichier non vide : test_2025_predictions_semaine.png;OK;
+Fichier non vide : test_2025_reel_estime.png;OK;
+Fichier non vide : test_2025_sensibilite_modes.png;OK;
+Fichier non vide : bilan_baselines.json;OK;
+Fichier non vide : bilan_clustering_regional.json;OK;
+Fichier non vide : bilan_decoupage_ml.json;OK;
+Fichier non vide : bilan_diagnostic_national_ml.json;OK;
+Fichier non vide : bilan_entrainement_ml.json;OK;
+Fichier non vide : bilan_features_ml.json;OK;
+Fichier non vide : bilan_interpretation_ml.json;OK;
+Fichier non vide : bilan_test_final_ml.json;OK;
+Fichier non vide : controles_baselines.csv;OK;
+Fichier non vide : controles_clustering_regional.csv;OK;
+Fichier non vide : controles_decoupage_ml.csv;OK;
+Fichier non vide : controles_diagnostic_national_ml.csv;OK;
+Fichier non vide : controles_entrainement_ml.csv;OK;
+Fichier non vide : controles_features_ml.csv;OK;
+Fichier non vide : controles_initialisation_ml.csv;OK;
+Fichier non vide : controles_interpretation_ml.csv;OK;
+Fichier non vide : controles_test_final_ml.csv;OK;
+Fichier non vide : bilan_annuel_features_principal.csv;OK;
+Fichier non vide : bilan_annuel_features_strict.csv;OK;
+Fichier non vide : bilan_decoupage_ml.csv;OK;
+Fichier non vide : bilan_features_ml.csv;OK;
+Fichier non vide : clustering_normalisation.csv;OK;
+Fichier non vide : comparaison_modes_nationaux_ml.csv;OK;
+Fichier non vide : configuration_baselines.json;OK;
+Fichier non vide : configuration_clustering_regional.json;OK;
+Fichier non vide : configuration_decoupage_ml.json;OK;
+Fichier non vide : configuration_features_ml.json;OK;
+Fichier non vide : configuration_machine_learning.json;OK;
+Fichier non vide : configuration_modeles_ml.json;OK;
+Fichier non vide : configuration_test_final_ml.json;OK;
+Fichier non vide : couverture_annuelle_cible_ml.csv;OK;
+Fichier non vide : couverture_features_principal.csv;OK;
+Fichier non vide : couverture_features_strict.csv;OK;
+Fichier non vide : couverture_meteo_nationale_ml.csv;OK;
+Fichier non vide : couverture_test_2025.csv;OK;
+Fichier non vide : diagnostic_cible_nationale.csv;OK;
+Fichier non vide : diagnostic_variables_nationales.csv;OK;
+Fichier non vide : dictionnaire_baselines.csv;OK;
+Fichier non vide : dictionnaire_features_ml.csv;OK;
+Fichier non vide : manifeste_baselines.csv;OK;
+Fichier non vide : manifeste_clustering_regional.csv;OK;
+Fichier non vide : manifeste_decoupage_ml.csv;OK;
+Fichier non vide : manifeste_entrainement_ml.csv;OK;
+Fichier non vide : manifeste_interpretation_ml.csv;OK;
+Fichier non vide : manifeste_modeles_ml.csv;OK;
+Fichier non vide : manifeste_test_final_ml.csv;OK;
+Fichier non vide : reserves_clustering_regional.csv;OK;
+Fichier non vide : roles_variables_nationales_ml.csv;OK;
+Fichier non vide : ML01_LinearRegression.joblib;OK;
+Fichier non vide : ML02_Ridge.joblib;OK;
+Fichier non vide : ML03_RandomForest.joblib;OK;
+Fichier non vide : ML04_ExtraTrees.joblib;OK;
+Fichier non vide : ML05_HistGradientBoosting.joblib;OK;
+Fichier non vide : clustering_regional_kmeans.joblib;OK;
+Fichier non vide : analyse_mensuelle_exclusions_2025.csv;OK;
+Fichier non vide : bilan_modele_selectionne_test.csv;OK;
+Fichier non vide : classement_ml_validation.csv;OK;
+Fichier non vide : classement_test_2025_apparie.csv;OK;
+Fichier non vide : clustering_affectations_regionales.csv;OK;
+Fichier non vide : clustering_centres_clusters.csv;OK;
+Fichier non vide : clustering_charges_pca.csv;OK;
+Fichier non vide : clustering_comparaison_k.csv;OK;
+Fichier non vide : clustering_comparaison_modes.csv;OK;
+Fichier non vide : clustering_synthese_clusters.csv;OK;
+Fichier non vide : clustering_variance_pca.csv;OK;
+Fichier non vide : comparaison_globale_validation.csv;OK;
+Fichier non vide : generalisation_validation_test.csv;OK;
+Fichier non vide : dictionnaire_familles_ml.csv;OK;
+Fichier non vide : distribution_erreurs_2025.csv;OK;
+Fichier non vide : erreurs_extremes_2025.csv;OK;
+Fichier non vide : erreurs_heures_2025.csv;OK;
+Fichier non vide : erreurs_jours_2025.csv;OK;
+Fichier non vide : erreurs_mois_2025.csv;OK;
+Fichier non vide : erreurs_mois_heures_2025.csv;OK;
+Fichier non vide : erreurs_saisons_2025.csv;OK;
+Fichier non vide : erreurs_temperature_2025.csv;OK;
+Fichier non vide : erreurs_weekend_2025.csv;OK;
+Fichier non vide : importance_familles_ml.csv;OK;
+Fichier non vide : importance_variables_ml.csv;OK;
+Fichier non vide : reserves_interpretation_ml.csv;OK;
+Fichier non vide : metriques_baselines_validation.csv;OK;
+Fichier non vide : metriques_mensuelles_baselines.csv;OK;
+Fichier non vide : metriques_mensuelles_ml.csv;OK;
+Fichier non vide : metriques_mensuelles_test_2025.csv;OK;
+Fichier non vide : metriques_ml_train_validation.csv;OK;
+Fichier non vide : metriques_test_2025.csv;OK;
+Fichier non vide : observations_exclues_test_2025.csv;OK;
+Fichier non vide : predictions_baselines_validation.csv;OK;
+Fichier non vide : predictions_ml_validation.csv;OK;
+Fichier non vide : predictions_test_2025_principal.csv;OK;
+Fichier non vide : predictions_test_2025_strict.csv;OK;
+Fichier non vide : sensibilite_modes_test_2025.csv;OK;
+Presence des bilans ML;OK;
+Statut valide : bilan_baselines.json;OK;BASELINES_NATIONALES_VALIDEES
+Absence d'echec : bilan_baselines.json / controles_echoues;OK;0
+Statut valide : bilan_clustering_regional.json;OK;CLUSTERING_REGIONAL_VALIDE
+Absence d'echec : bilan_clustering_regional.json / controles_echecs;OK;0
+Statut valide : bilan_decoupage_ml.json;OK;DECOUPAGE_CHRONOLOGIQUE_ML_VALIDE
+Absence d'echec : bilan_decoupage_ml.json / controles_echoues;OK;0
+Statut valide : bilan_diagnostic_national_ml.json;OK;DIAGNOSTIC_NATIONAL_ML_VALIDE
+Absence d'echec : bilan_diagnostic_national_ml.json / controles_echoues;OK;0
+Statut valide : bilan_entrainement_ml.json;OK;ENTRAINEMENT_ML_NATIONAL_VALIDE
+Absence d'echec : bilan_entrainement_ml.json / controles_echoues;OK;0
+Statut valide : bilan_features_ml.json;OK;FEATURE_ENGINEERING_NATIONAL_VALIDE
+Absence d'echec : bilan_features_ml.json / controles_echoues;OK;0
+Statut valide : bilan_interpretation_ml.json;OK;INTERPRETATION_ML_NATIONAL_VALIDEE
+Absence d'echec : bilan_interpretation_ml.json / controles_echoues;OK;0
+Statut valide : bilan_test_final_ml.json;OK;EVALUATION_FINALE_ML_NATIONAL_VALIDEE
+Absence d'echec : bilan_test_final_ml.json / controles_echoues;OK;0
+Validation precedente : FEATURE_ENGINEERING_NATIONAL_VALIDE;OK;
+Validation precedente : DECOUPAGE_CHRONOLOGIQUE_ML_VALIDE;OK;
+Validation precedente : BASELINES_NATIONALES_VALIDEES;OK;
+Validation precedente : ENTRAINEMENT_ML_NATIONAL_VALIDE;OK;
+Validation precedente : INTERPRETATION_ML_NATIONAL_VALIDEE;OK;
+Validation precedente : CLUSTERING_REGIONAL_VALIDE;OK;
+Presence des manifestes ML;OK;
+Resolution manifeste : manifeste_baselines.csv / metriques_baselines_validation.csv;OK;1 fichier(s)
+SHA256 : manifeste_baselines.csv / metriques_baselines_validation.csv;OK;
+Resolution manifeste : manifeste_baselines.csv / predictions_baselines_validation.csv;OK;1 fichier(s)
+SHA256 : manifeste_baselines.csv / predictions_baselines_validation.csv;OK;
+Resolution manifeste : manifeste_baselines.csv / metriques_mensuelles_baselines.csv;OK;1 fichier(s)
+SHA256 : manifeste_baselines.csv / metriques_mensuelles_baselines.csv;OK;
+Resolution manifeste : manifeste_baselines.csv / dictionnaire_baselines.csv;OK;1 fichier(s)
+SHA256 : manifeste_baselines.csv / dictionnaire_baselines.csv;OK;
+Resolution manifeste : manifeste_baselines.csv / baselines_mae_validation.png;OK;1 fichier(s)
+SHA256 : manifeste_baselines.csv / baselines_mae_validation.png;OK;
+Resolution manifeste : manifeste_baselines.csv / baselines_rmse_validation.png;OK;1 fichier(s)
+SHA256 : manifeste_baselines.csv / baselines_rmse_validation.png;OK;
+Resolution manifeste : manifeste_baselines.csv / baselines_predictions_semaine.png;OK;1 fichier(s)
+SHA256 : manifeste_baselines.csv / baselines_predictions_semaine.png;OK;
+Resolution manifeste : manifeste_baselines.csv / baselines_mae_mensuelle.png;OK;1 fichier(s)
+SHA256 : manifeste_baselines.csv / baselines_mae_mensuelle.png;OK;
+Resolution manifeste : manifeste_baselines.csv / configuration_baselines.json;OK;1 fichier(s)
+SHA256 : manifeste_baselines.csv / configuration_baselines.json;OK;
+Resolution manifeste : manifeste_clustering_regional.csv / clustering_methode_coude.png;OK;1 fichier(s)
+SHA256 : manifeste_clustering_regional.csv / clustering_methode_coude.png;OK;
+Resolution manifeste : manifeste_clustering_regional.csv / clustering_scores_silhouette.png;OK;1 fichier(s)
+SHA256 : manifeste_clustering_regional.csv / clustering_scores_silhouette.png;OK;
+Resolution manifeste : manifeste_clustering_regional.csv / clustering_projection_pca.png;OK;1 fichier(s)
+SHA256 : manifeste_clustering_regional.csv / clustering_projection_pca.png;OK;
+Resolution manifeste : manifeste_clustering_regional.csv / clustering_profils_standardises.png;OK;1 fichier(s)
+SHA256 : manifeste_clustering_regional.csv / clustering_profils_standardises.png;OK;
+Resolution manifeste : manifeste_clustering_regional.csv / clustering_mix_energetique_regional.png;OK;1 fichier(s)
+SHA256 : manifeste_clustering_regional.csv / clustering_mix_energetique_regional.png;OK;
+Resolution manifeste : manifeste_clustering_regional.csv / clustering_consommation_production_habitant.png;OK;1 fichier(s)
+SHA256 : manifeste_clustering_regional.csv / clustering_consommation_production_habitant.png;OK;
+Resolution manifeste : manifeste_clustering_regional.csv / clustering_profils_region_annee.csv;OK;1 fichier(s)
+SHA256 : manifeste_clustering_regional.csv / clustering_profils_region_annee.csv;OK;
+Resolution manifeste : manifeste_clustering_regional.csv / clustering_profils_regionaux.csv;OK;1 fichier(s)
+SHA256 : manifeste_clustering_regional.csv / clustering_profils_regionaux.csv;OK;
+Resolution manifeste : manifeste_clustering_regional.csv / clustering_comparaison_k.csv;OK;1 fichier(s)
+SHA256 : manifeste_clustering_regional.csv / clustering_comparaison_k.csv;OK;
+Resolution manifeste : manifeste_clustering_regional.csv / clustering_affectations_regionales.csv;OK;1 fichier(s)
+SHA256 : manifeste_clustering_regional.csv / clustering_affectations_regionales.csv;OK;
+Resolution manifeste : manifeste_clustering_regional.csv / clustering_comparaison_modes.csv;OK;1 fichier(s)
+SHA256 : manifeste_clustering_regional.csv / clustering_comparaison_modes.csv;OK;
+Resolution manifeste : manifeste_clustering_regional.csv / clustering_synthese_clusters.csv;OK;1 fichier(s)
+SHA256 : manifeste_clustering_regional.csv / clustering_synthese_clusters.csv;OK;
+Resolution manifeste : manifeste_clustering_regional.csv / clustering_centres_clusters.csv;OK;1 fichier(s)
+SHA256 : manifeste_clustering_regional.csv / clustering_centres_clusters.csv;OK;
+Resolution manifeste : manifeste_clustering_regional.csv / clustering_variance_pca.csv;OK;1 fichier(s)
+SHA256 : manifeste_clustering_regional.csv / clustering_variance_pca.csv;OK;
+Resolution manifeste : manifeste_clustering_regional.csv / clustering_charges_pca.csv;OK;1 fichier(s)
+SHA256 : manifeste_clustering_regional.csv / clustering_charges_pca.csv;OK;
+Resolution manifeste : manifeste_clustering_regional.csv / clustering_normalisation.csv;OK;1 fichier(s)
+SHA256 : manifeste_clustering_regional.csv / clustering_normalisation.csv;OK;
+Resolution manifeste : manifeste_clustering_regional.csv / clustering_regional_kmeans.joblib;OK;1 fichier(s)
+SHA256 : manifeste_clustering_regional.csv / clustering_regional_kmeans.joblib;OK;
+Resolution manifeste : manifeste_clustering_regional.csv / configuration_clustering_regional.json;OK;1 fichier(s)
+SHA256 : manifeste_clustering_regional.csv / configuration_clustering_regional.json;OK;
+Resolution manifeste : manifeste_clustering_regional.csv / reserves_clustering_regional.csv;OK;1 fichier(s)
+SHA256 : manifeste_clustering_regional.csv / reserves_clustering_regional.csv;OK;
+Resolution manifeste : manifeste_decoupage_ml.csv / ml_national_train_commun.csv;OK;1 fichier(s)
+SHA256 : manifeste_decoupage_ml.csv / ml_national_train_commun.csv;OK;
+Resolution manifeste : manifeste_decoupage_ml.csv / ml_national_validation_commune.csv;OK;1 fichier(s)
+SHA256 : manifeste_decoupage_ml.csv / ml_national_validation_commune.csv;OK;
+Resolution manifeste : manifeste_decoupage_ml.csv / ml_national_test_principal.csv;OK;1 fichier(s)
+SHA256 : manifeste_decoupage_ml.csv / ml_national_test_principal.csv;OK;
+Resolution manifeste : manifeste_decoupage_ml.csv / ml_national_test_strict.csv;OK;1 fichier(s)
+SHA256 : manifeste_decoupage_ml.csv / ml_national_test_strict.csv;OK;
+Resolution manifeste : manifeste_entrainement_ml.csv / ML01_LinearRegression.joblib;OK;1 fichier(s)
+SHA256 : manifeste_entrainement_ml.csv / ML01_LinearRegression.joblib;OK;
+Resolution manifeste : manifeste_entrainement_ml.csv / ML02_Ridge.joblib;OK;1 fichier(s)
+SHA256 : manifeste_entrainement_ml.csv / ML02_Ridge.joblib;OK;
+Resolution manifeste : manifeste_entrainement_ml.csv / ML03_RandomForest.joblib;OK;1 fichier(s)
+SHA256 : manifeste_entrainement_ml.csv / ML03_RandomForest.joblib;OK;
+Resolution manifeste : manifeste_entrainement_ml.csv / ML04_ExtraTrees.joblib;OK;1 fichier(s)
+SHA256 : manifeste_entrainement_ml.csv / ML04_ExtraTrees.joblib;OK;
+Resolution manifeste : manifeste_entrainement_ml.csv / ML05_HistGradientBoosting.joblib;OK;1 fichier(s)
+SHA256 : manifeste_entrainement_ml.csv / ML05_HistGradientBoosting.joblib;OK;
+Resolution manifeste : manifeste_entrainement_ml.csv / ml_classement_global_mae.png;OK;1 fichier(s)
+SHA256 : manifeste_entrainement_ml.csv / ml_classement_global_mae.png;OK;
+Resolution manifeste : manifeste_entrainement_ml.csv / ml_comparaison_train_validation.png;OK;1 fichier(s)
+SHA256 : manifeste_entrainement_ml.csv / ml_comparaison_train_validation.png;OK;
+Resolution manifeste : manifeste_entrainement_ml.csv / ml_predictions_semaine_validation.png;OK;1 fichier(s)
+SHA256 : manifeste_entrainement_ml.csv / ml_predictions_semaine_validation.png;OK;
+Resolution manifeste : manifeste_entrainement_ml.csv / ml_mae_mensuelle_validation.png;OK;1 fichier(s)
+SHA256 : manifeste_entrainement_ml.csv / ml_mae_mensuelle_validation.png;OK;
+Resolution manifeste : manifeste_entrainement_ml.csv / ml_distribution_residus_validation.png;OK;1 fichier(s)
+SHA256 : manifeste_entrainement_ml.csv / ml_distribution_residus_validation.png;OK;
+Resolution manifeste : manifeste_entrainement_ml.csv / ml_reel_estime_validation.png;OK;1 fichier(s)
+SHA256 : manifeste_entrainement_ml.csv / ml_reel_estime_validation.png;OK;
+Resolution manifeste : manifeste_entrainement_ml.csv / metriques_ml_train_validation.csv;OK;1 fichier(s)
+SHA256 : manifeste_entrainement_ml.csv / metriques_ml_train_validation.csv;OK;
+Resolution manifeste : manifeste_entrainement_ml.csv / classement_ml_validation.csv;OK;1 fichier(s)
+SHA256 : manifeste_entrainement_ml.csv / classement_ml_validation.csv;OK;
+Resolution manifeste : manifeste_entrainement_ml.csv / comparaison_globale_validation.csv;OK;1 fichier(s)
+SHA256 : manifeste_entrainement_ml.csv / comparaison_globale_validation.csv;OK;
+Resolution manifeste : manifeste_entrainement_ml.csv / predictions_ml_validation.csv;OK;1 fichier(s)
+SHA256 : manifeste_entrainement_ml.csv / predictions_ml_validation.csv;OK;
+Resolution manifeste : manifeste_entrainement_ml.csv / metriques_mensuelles_ml.csv;OK;1 fichier(s)
+SHA256 : manifeste_entrainement_ml.csv / metriques_mensuelles_ml.csv;OK;
+Resolution manifeste : manifeste_entrainement_ml.csv / manifeste_modeles_ml.csv;OK;1 fichier(s)
+SHA256 : manifeste_entrainement_ml.csv / manifeste_modeles_ml.csv;OK;
+Resolution manifeste : manifeste_entrainement_ml.csv / configuration_modeles_ml.json;OK;1 fichier(s)
+SHA256 : manifeste_entrainement_ml.csv / configuration_modeles_ml.json;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / dictionnaire_familles_ml.csv;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / dictionnaire_familles_ml.csv;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / importance_variables_ml.csv;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / importance_variables_ml.csv;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / importance_familles_ml.csv;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / importance_familles_ml.csv;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / erreurs_saisons_2025.csv;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / erreurs_saisons_2025.csv;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / erreurs_heures_2025.csv;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / erreurs_heures_2025.csv;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / erreurs_mois_2025.csv;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / erreurs_mois_2025.csv;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / erreurs_jours_2025.csv;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / erreurs_jours_2025.csv;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / erreurs_weekend_2025.csv;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / erreurs_weekend_2025.csv;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / erreurs_temperature_2025.csv;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / erreurs_temperature_2025.csv;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / erreurs_mois_heures_2025.csv;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / erreurs_mois_heures_2025.csv;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / erreurs_extremes_2025.csv;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / erreurs_extremes_2025.csv;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / distribution_erreurs_2025.csv;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / distribution_erreurs_2025.csv;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / reserves_interpretation_ml.csv;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / reserves_interpretation_ml.csv;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / interpretation_top15_variables.png;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / interpretation_top15_variables.png;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / interpretation_familles_variables.png;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / interpretation_familles_variables.png;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / interpretation_erreurs_saisons.png;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / interpretation_erreurs_saisons.png;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / interpretation_erreurs_heures.png;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / interpretation_erreurs_heures.png;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / interpretation_erreurs_mois.png;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / interpretation_erreurs_mois.png;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / interpretation_heatmap_mois_heures.png;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / interpretation_heatmap_mois_heures.png;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / interpretation_erreurs_temperature.png;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / interpretation_erreurs_temperature.png;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / interpretation_distribution_cumulative.png;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / interpretation_distribution_cumulative.png;OK;
+Resolution manifeste : manifeste_interpretation_ml.csv / interpretation_biais_horaire.png;OK;1 fichier(s)
+SHA256 : manifeste_interpretation_ml.csv / interpretation_biais_horaire.png;OK;
+Resolution manifeste : manifeste_modeles_ml.csv / ML01_LinearRegression.joblib;OK;1 fichier(s)
+SHA256 : manifeste_modeles_ml.csv / ML01_LinearRegression.joblib;OK;
+Resolution manifeste : manifeste_modeles_ml.csv / ML02_Ridge.joblib;OK;1 fichier(s)
+SHA256 : manifeste_modeles_ml.csv / ML02_Ridge.joblib;OK;
+Resolution manifeste : manifeste_modeles_ml.csv / ML03_RandomForest.joblib;OK;1 fichier(s)
+SHA256 : manifeste_modeles_ml.csv / ML03_RandomForest.joblib;OK;
+Resolution manifeste : manifeste_modeles_ml.csv / ML04_ExtraTrees.joblib;OK;1 fichier(s)
+SHA256 : manifeste_modeles_ml.csv / ML04_ExtraTrees.joblib;OK;
+Resolution manifeste : manifeste_modeles_ml.csv / ML05_HistGradientBoosting.joblib;OK;1 fichier(s)
+SHA256 : manifeste_modeles_ml.csv / ML05_HistGradientBoosting.joblib;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / test_2025_classement_principal.png;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / test_2025_classement_principal.png;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / test_2025_classement_strict.png;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / test_2025_classement_strict.png;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / test_2025_generalisation.png;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / test_2025_generalisation.png;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / test_2025_sensibilite_modes.png;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / test_2025_sensibilite_modes.png;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / test_2025_mae_mensuelle.png;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / test_2025_mae_mensuelle.png;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / test_2025_predictions_semaine.png;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / test_2025_predictions_semaine.png;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / test_2025_distribution_residus.png;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / test_2025_distribution_residus.png;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / test_2025_reel_estime.png;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / test_2025_reel_estime.png;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / metriques_test_2025.csv;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / metriques_test_2025.csv;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / classement_test_2025_apparie.csv;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / classement_test_2025_apparie.csv;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / metriques_mensuelles_test_2025.csv;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / metriques_mensuelles_test_2025.csv;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / sensibilite_modes_test_2025.csv;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / sensibilite_modes_test_2025.csv;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / generalisation_validation_test.csv;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / generalisation_validation_test.csv;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / predictions_test_2025_principal.csv;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / predictions_test_2025_principal.csv;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / predictions_test_2025_strict.csv;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / predictions_test_2025_strict.csv;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / observations_exclues_test_2025.csv;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / observations_exclues_test_2025.csv;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / analyse_mensuelle_exclusions_2025.csv;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / analyse_mensuelle_exclusions_2025.csv;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / bilan_modele_selectionne_test.csv;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / bilan_modele_selectionne_test.csv;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / couverture_test_2025.csv;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / couverture_test_2025.csv;OK;
+Resolution manifeste : manifeste_test_final_ml.csv / configuration_test_final_ml.json;OK;1 fichier(s)
+SHA256 : manifeste_test_final_ml.csv / configuration_test_final_ml.json;OK;
+Empreintes historiques effectivement controlees;OK;
+Modele sauvegarde : ML01_LinearRegression.joblib;OK;
+Modele sauvegarde : ML02_Ridge.joblib;OK;
+Modele sauvegarde : ML03_RandomForest.joblib;OK;
+Modele sauvegarde : ML04_ExtraTrees.joblib;OK;
+Modele sauvegarde : ML05_HistGradientBoosting.joblib;OK;
+Modele sauvegarde : clustering_regional_kmeans.joblib;OK;
+Confirmation du modele national retenu;OK;ML05_HistGradientBoosting
+Presence des resultats du test final;OK;
+Deux clusters regionaux retenus;OK;
+Conservation des 24 affectations;OK;
+Douze affectations identiques entre les modes;OK;
+Integrite conservee : clustering_profils_region_annee.csv;OK;
+Integrite conservee : clustering_profils_regionaux.csv;OK;
+Integrite conservee : dataset_ml_national_principal.csv;OK;
+Integrite conservee : dataset_ml_national_strict.csv;OK;
+Integrite conservee : ml_national_test_principal.csv;OK;
+Integrite conservee : ml_national_test_strict.csv;OK;
+Integrite conservee : ml_national_train_commun.csv;OK;
+Integrite conservee : ml_national_validation_commune.csv;OK;
+Integrite conservee : baselines_mae_mensuelle.png;OK;
+Integrite conservee : baselines_mae_validation.png;OK;
+Integrite conservee : baselines_predictions_semaine.png;OK;
+Integrite conservee : baselines_rmse_validation.png;OK;
+Integrite conservee : clustering_consommation_production_habitant.png;OK;
+Integrite conservee : clustering_methode_coude.png;OK;
+Integrite conservee : clustering_mix_energetique_regional.png;OK;
+Integrite conservee : clustering_profils_standardises.png;OK;
+Integrite conservee : clustering_projection_pca.png;OK;
+Integrite conservee : clustering_scores_silhouette.png;OK;
+Integrite conservee : interpretation_biais_horaire.png;OK;
+Integrite conservee : interpretation_distribution_cumulative.png;OK;
+Integrite conservee : interpretation_erreurs_heures.png;OK;
+Integrite conservee : interpretation_erreurs_mois.png;OK;
+Integrite conservee : interpretation_erreurs_saisons.png;OK;
+Integrite conservee : interpretation_erreurs_temperature.png;OK;
+Integrite conservee : interpretation_familles_variables.png;OK;
+Integrite conservee : interpretation_heatmap_mois_heures.png;OK;
+Integrite conservee : interpretation_top15_variables.png;OK;
+Integrite conservee : ml_classement_global_mae.png;OK;
+Integrite conservee : ml_comparaison_train_validation.png;OK;
+Integrite conservee : ml_distribution_residus_validation.png;OK;
+Integrite conservee : ml_mae_mensuelle_validation.png;OK;
+Integrite conservee : ml_predictions_semaine_validation.png;OK;
+Integrite conservee : ml_reel_estime_validation.png;OK;
+Integrite conservee : test_2025_classement_principal.png;OK;
+Integrite conservee : test_2025_classement_strict.png;OK;
+Integrite conservee : test_2025_distribution_residus.png;OK;
+Integrite conservee : test_2025_generalisation.png;OK;
+Integrite conservee : test_2025_mae_mensuelle.png;OK;
+Integrite conservee : test_2025_predictions_semaine.png;OK;
+Integrite conservee : test_2025_reel_estime.png;OK;
+Integrite conservee : test_2025_sensibilite_modes.png;OK;
+Integrite conservee : bilan_baselines.json;OK;
+Integrite conservee : bilan_clustering_regional.json;OK;
+Integrite conservee : bilan_decoupage_ml.json;OK;
+Integrite conservee : bilan_diagnostic_national_ml.json;OK;
+Integrite conservee : bilan_entrainement_ml.json;OK;
+Integrite conservee : bilan_features_ml.json;OK;
+Integrite conservee : bilan_interpretation_ml.json;OK;
+Integrite conservee : bilan_test_final_ml.json;OK;
+Integrite conservee : controles_baselines.csv;OK;
+Integrite conservee : controles_clustering_regional.csv;OK;
+Integrite conservee : controles_decoupage_ml.csv;OK;
+Integrite conservee : controles_diagnostic_national_ml.csv;OK;
+Integrite conservee : controles_entrainement_ml.csv;OK;
+Integrite conservee : controles_features_ml.csv;OK;
+Integrite conservee : controles_initialisation_ml.csv;OK;
+Integrite conservee : controles_interpretation_ml.csv;OK;
+Integrite conservee : controles_test_final_ml.csv;OK;
+Integrite conservee : bilan_annuel_features_principal.csv;OK;
+Integrite conservee : bilan_annuel_features_strict.csv;OK;
+Integrite conservee : bilan_decoupage_ml.csv;OK;
+Integrite conservee : bilan_features_ml.csv;OK;
+Integrite conservee : clustering_normalisation.csv;OK;
+Integrite conservee : comparaison_modes_nationaux_ml.csv;OK;
+Integrite conservee : configuration_baselines.json;OK;
+Integrite conservee : configuration_clustering_regional.json;OK;
+Integrite conservee : configuration_decoupage_ml.json;OK;
+Integrite conservee : configuration_features_ml.json;OK;
+Integrite conservee : configuration_machine_learning.json;OK;
+Integrite conservee : configuration_modeles_ml.json;OK;
+Integrite conservee : configuration_test_final_ml.json;OK;
+Integrite conservee : couverture_annuelle_cible_ml.csv;OK;
+Integrite conservee : couverture_features_principal.csv;OK;
+Integrite conservee : couverture_features_strict.csv;OK;
+Integrite conservee : couverture_meteo_nationale_ml.csv;OK;
+Integrite conservee : couverture_test_2025.csv;OK;
+Integrite conservee : diagnostic_cible_nationale.csv;OK;
+Integrite conservee : diagnostic_variables_nationales.csv;OK;
+Integrite conservee : dictionnaire_baselines.csv;OK;
+Integrite conservee : dictionnaire_features_ml.csv;OK;
+Integrite conservee : manifeste_baselines.csv;OK;
+Integrite conservee : manifeste_clustering_regional.csv;OK;
+Integrite conservee : manifeste_decoupage_ml.csv;OK;
+Integrite conservee : manifeste_entrainement_ml.csv;OK;
+Integrite conservee : manifeste_interpretation_ml.csv;OK;
+Integrite conservee : manifeste_modeles_ml.csv;OK;
+Integrite conservee : manifeste_test_final_ml.csv;OK;
+Integrite conservee : reserves_clustering_regional.csv;OK;
+Integrite conservee : roles_variables_nationales_ml.csv;OK;
+Integrite conservee : ML01_LinearRegression.joblib;OK;
+Integrite conservee : ML02_Ridge.joblib;OK;
+Integrite conservee : ML03_RandomForest.joblib;OK;
+Integrite conservee : ML04_ExtraTrees.joblib;OK;
+Integrite conservee : ML05_HistGradientBoosting.joblib;OK;
+Integrite conservee : clustering_regional_kmeans.joblib;OK;
+Integrite conservee : analyse_mensuelle_exclusions_2025.csv;OK;
+Integrite conservee : bilan_modele_selectionne_test.csv;OK;
+Integrite conservee : classement_ml_validation.csv;OK;
+Integrite conservee : classement_test_2025_apparie.csv;OK;
+Integrite conservee : clustering_affectations_regionales.csv;OK;
+Integrite conservee : clustering_centres_clusters.csv;OK;
+Integrite conservee : clustering_charges_pca.csv;OK;
+Integrite conservee : clustering_comparaison_k.csv;OK;
+Integrite conservee : clustering_comparaison_modes.csv;OK;
+Integrite conservee : clustering_synthese_clusters.csv;OK;
+Integrite conservee : clustering_variance_pca.csv;OK;
+Integrite conservee : comparaison_globale_validation.csv;OK;
+Integrite conservee : generalisation_validation_test.csv;OK;
+Integrite conservee : dictionnaire_familles_ml.csv;OK;
+Integrite conservee : distribution_erreurs_2025.csv;OK;
+Integrite conservee : erreurs_extremes_2025.csv;OK;
+Integrite conservee : erreurs_heures_2025.csv;OK;
+Integrite conservee : erreurs_jours_2025.csv;OK;
+Integrite conservee : erreurs_mois_2025.csv;OK;
+Integrite conservee : erreurs_mois_heures_2025.csv;OK;
+Integrite conservee : erreurs_saisons_2025.csv;OK;
+Integrite conservee : erreurs_temperature_2025.csv;OK;
+Integrite conservee : erreurs_weekend_2025.csv;OK;
+Integrite conservee : importance_familles_ml.csv;OK;
+Integrite conservee : importance_variables_ml.csv;OK;
+Integrite conservee : reserves_interpretation_ml.csv;OK;
+Integrite conservee : metriques_baselines_validation.csv;OK;
+Integrite conservee : metriques_mensuelles_baselines.csv;OK;
+Integrite conservee : metriques_mensuelles_ml.csv;OK;
+Integrite conservee : metriques_mensuelles_test_2025.csv;OK;
+Integrite conservee : metriques_ml_train_validation.csv;OK;
+Integrite conservee : metriques_test_2025.csv;OK;
+Integrite conservee : observations_exclues_test_2025.csv;OK;
+Integrite conservee : predictions_baselines_validation.csv;OK;
+Integrite conservee : predictions_ml_validation.csv;OK;
+Integrite conservee : predictions_test_2025_principal.csv;OK;
+Integrite conservee : predictions_test_2025_strict.csv;OK;
+Integrite conservee : sensibilite_modes_test_2025.csv;OK;
+Espace disque disponible;OK;2.01 Gio
+Integrite CRC de l'archive;OK;
+Nombre de fichiers dans l'archive;OK;
+Absence de doublons dans l'archive;OK;
+SHA256 archive : data/clustering_profils_region_annee.csv;OK;
+SHA256 archive : data/clustering_profils_regionaux.csv;OK;
+SHA256 archive : data/dataset_ml_national_principal.csv;OK;
+SHA256 archive : data/dataset_ml_national_strict.csv;OK;
+SHA256 archive : data/splits/ml_national_test_principal.csv;OK;
+SHA256 archive : data/splits/ml_national_test_strict.csv;OK;
+SHA256 archive : data/splits/ml_national_train_commun.csv;OK;
+SHA256 archive : data/splits/ml_national_validation_commune.csv;OK;
+SHA256 archive : figures/baselines_mae_mensuelle.png;OK;
+SHA256 archive : figures/baselines_mae_validation.png;OK;
+SHA256 archive : figures/baselines_predictions_semaine.png;OK;
+SHA256 archive : figures/baselines_rmse_validation.png;OK;
+SHA256 archive : figures/clustering_consommation_production_habitant.png;OK;
+SHA256 archive : figures/clustering_methode_coude.png;OK;
+SHA256 archive : figures/clustering_mix_energetique_regional.png;OK;
+SHA256 archive : figures/clustering_profils_standardises.png;OK;
+SHA256 archive : figures/clustering_projection_pca.png;OK;
+SHA256 archive : figures/clustering_scores_silhouette.png;OK;
+SHA256 archive : figures/interpretation/interpretation_biais_horaire.png;OK;
+SHA256 archive : figures/interpretation/interpretation_distribution_cumulative.png;OK;
+SHA256 archive : figures/interpretation/interpretation_erreurs_heures.png;OK;
+SHA256 archive : figures/interpretation/interpretation_erreurs_mois.png;OK;
+SHA256 archive : figures/interpretation/interpretation_erreurs_saisons.png;OK;
+SHA256 archive : figures/interpretation/interpretation_erreurs_temperature.png;OK;
+SHA256 archive : figures/interpretation/interpretation_familles_variables.png;OK;
+SHA256 archive : figures/interpretation/interpretation_heatmap_mois_heures.png;OK;
+SHA256 archive : figures/interpretation/interpretation_top15_variables.png;OK;
+SHA256 archive : figures/ml_classement_global_mae.png;OK;
+SHA256 archive : figures/ml_comparaison_train_validation.png;OK;
+SHA256 archive : figures/ml_distribution_residus_validation.png;OK;
+SHA256 archive : figures/ml_mae_mensuelle_validation.png;OK;
+SHA256 archive : figures/ml_predictions_semaine_validation.png;OK;
+SHA256 archive : figures/ml_reel_estime_validation.png;OK;
+SHA256 archive : figures/test_2025_classement_principal.png;OK;
+SHA256 archive : figures/test_2025_classement_strict.png;OK;
+SHA256 archive : figures/test_2025_distribution_residus.png;OK;
+SHA256 archive : figures/test_2025_generalisation.png;OK;
+SHA256 archive : figures/test_2025_mae_mensuelle.png;OK;
+SHA256 archive : figures/test_2025_predictions_semaine.png;OK;
+SHA256 archive : figures/test_2025_reel_estime.png;OK;
+SHA256 archive : figures/test_2025_sensibilite_modes.png;OK;
+SHA256 archive : logs/bilan_baselines.json;OK;
+SHA256 archive : logs/bilan_clustering_regional.json;OK;
+SHA256 archive : logs/bilan_decoupage_ml.json;OK;
+SHA256 archive : logs/bilan_diagnostic_national_ml.json;OK;
+SHA256 archive : logs/bilan_entrainement_ml.json;OK;
+SHA256 archive : logs/bilan_features_ml.json;OK;
+SHA256 archive : logs/bilan_interpretation_ml.json;OK;
+SHA256 archive : logs/bilan_test_final_ml.json;OK;
+SHA256 archive : logs/controles_baselines.csv;OK;
+SHA256 archive : logs/controles_clustering_regional.csv;OK;
+SHA256 archive : logs/controles_decoupage_ml.csv;OK;
+SHA256 archive : logs/controles_diagnostic_national_ml.csv;OK;
+SHA256 archive : logs/controles_entrainement_ml.csv;OK;
+SHA256 archive : logs/controles_features_ml.csv;OK;
+SHA256 archive : logs/controles_initialisation_ml.csv;OK;
+SHA256 archive : logs/controles_interpretation_ml.csv;OK;
+SHA256 archive : logs/controles_test_final_ml.csv;OK;
+SHA256 archive : metadata/bilan_annuel_features_principal.csv;OK;
+SHA256 archive : metadata/bilan_annuel_features_strict.csv;OK;
+SHA256 archive : metadata/bilan_decoupage_ml.csv;OK;
+SHA256 archive : metadata/bilan_features_ml.csv;OK;
+SHA256 archive : metadata/clustering_normalisation.csv;OK;
+SHA256 archive : metadata/comparaison_modes_nationaux_ml.csv;OK;
+SHA256 archive : metadata/configuration_baselines.json;OK;
+SHA256 archive : metadata/configuration_clustering_regional.json;OK;
+SHA256 archive : metadata/configuration_decoupage_ml.json;OK;
+SHA256 archive : metadata/configuration_features_ml.json;OK;
+SHA256 archive : metadata/configuration_machine_learning.json;OK;
+SHA256 archive : metadata/configuration_modeles_ml.json;OK;
+SHA256 archive : metadata/configuration_test_final_ml.json;OK;
+SHA256 archive : metadata/couverture_annuelle_cible_ml.csv;OK;
+SHA256 archive : metadata/couverture_features_principal.csv;OK;
+SHA256 archive : metadata/couverture_features_strict.csv;OK;
+SHA256 archive : metadata/couverture_meteo_nationale_ml.csv;OK;
+SHA256 archive : metadata/couverture_test_2025.csv;OK;
+SHA256 archive : metadata/diagnostic_cible_nationale.csv;OK;
+SHA256 archive : metadata/diagnostic_variables_nationales.csv;OK;
+SHA256 archive : metadata/dictionnaire_baselines.csv;OK;
+SHA256 archive : metadata/dictionnaire_features_ml.csv;OK;
+SHA256 archive : metadata/manifeste_baselines.csv;OK;
+SHA256 archive : metadata/manifeste_clustering_regional.csv;OK;
+SHA256 archive : metadata/manifeste_decoupage_ml.csv;OK;
+SHA256 archive : metadata/manifeste_entrainement_ml.csv;OK;
+SHA256 archive : metadata/manifeste_interpretation_ml.csv;OK;
+SHA256 archive : metadata/manifeste_modeles_ml.csv;OK;
+SHA256 archive : metadata/manifeste_test_final_ml.csv;OK;
+SHA256 archive : metadata/reserves_clustering_regional.csv;OK;
+SHA256 archive : metadata/roles_variables_nationales_ml.csv;OK;
+SHA256 archive : models/ML01_LinearRegression.joblib;OK;
+SHA256 archive : models/ML02_Ridge.joblib;OK;
+SHA256 archive : models/ML03_RandomForest.joblib;OK;
+SHA256 archive : models/ML04_ExtraTrees.joblib;OK;
+SHA256 archive : models/ML05_HistGradientBoosting.joblib;OK;
+SHA256 archive : models/clustering_regional_kmeans.joblib;OK;
+SHA256 archive : results/analyse_mensuelle_exclusions_2025.csv;OK;
+SHA256 archive : results/bilan_modele_selectionne_test.csv;OK;
+SHA256 archive : results/classement_ml_validation.csv;OK;
+SHA256 archive : results/classement_test_2025_apparie.csv;OK;
+SHA256 archive : results/clustering_affectations_regionales.csv;OK;
+SHA256 archive : results/clustering_centres_clusters.csv;OK;
+SHA256 archive : results/clustering_charges_pca.csv;OK;
+SHA256 archive : results/clustering_comparaison_k.csv;OK;
+SHA256 archive : results/clustering_comparaison_modes.csv;OK;
+SHA256 archive : results/clustering_synthese_clusters.csv;OK;
+SHA256 archive : results/clustering_variance_pca.csv;OK;
+SHA256 archive : results/comparaison_globale_validation.csv;OK;
+SHA256 archive : results/generalisation_validation_test.csv;OK;
+SHA256 archive : results/interpretation/dictionnaire_familles_ml.csv;OK;
+SHA256 archive : results/interpretation/distribution_erreurs_2025.csv;OK;
+SHA256 archive : results/interpretation/erreurs_extremes_2025.csv;OK;
+SHA256 archive : results/interpretation/erreurs_heures_2025.csv;OK;
+SHA256 archive : results/interpretation/erreurs_jours_2025.csv;OK;
+SHA256 archive : results/interpretation/erreurs_mois_2025.csv;OK;
+SHA256 archive : results/interpretation/erreurs_mois_heures_2025.csv;OK;
+SHA256 archive : results/interpretation/erreurs_saisons_2025.csv;OK;
+SHA256 archive : results/interpretation/erreurs_temperature_2025.csv;OK;
+SHA256 archive : results/interpretation/erreurs_weekend_2025.csv;OK;
+SHA256 archive : results/interpretation/importance_familles_ml.csv;OK;
+SHA256 archive : results/interpretation/importance_variables_ml.csv;OK;
+SHA256 archive : results/interpretation/reserves_interpretation_ml.csv;OK;
+SHA256 archive : results/metriques_baselines_validation.csv;OK;
+SHA256 archive : results/metriques_mensuelles_baselines.csv;OK;
+SHA256 archive : results/metriques_mensuelles_ml.csv;OK;
+SHA256 archive : results/metriques_mensuelles_test_2025.csv;OK;
+SHA256 archive : results/metriques_ml_train_validation.csv;OK;
+SHA256 archive : results/metriques_test_2025.csv;OK;
+SHA256 archive : results/observations_exclues_test_2025.csv;OK;
+SHA256 archive : results/predictions_baselines_validation.csv;OK;
+SHA256 archive : results/predictions_ml_validation.csv;OK;
+SHA256 archive : results/predictions_test_2025_principal.csv;OK;
+SHA256 archive : results/predictions_test_2025_strict.csv;OK;
+SHA256 archive : results/sensibilite_modes_test_2025.csv;OK;
+SHA256 archive : livraison_finale/synthese_machine_learning.csv;OK;
+SHA256 archive : livraison_finale/inventaire_machine_learning.csv;OK;
+SHA256 archive : livraison_finale/verification_manifestes_ml.csv;OK;
+SHA256 archive : livraison_finale/affectations_regionales_finales.csv;OK;
+SHA256 archive : livraison_finale/bilans_etapes_machine_learning.json;OK;
+SHA256 archive : livraison_finale/README_Machine_Learning.md;OK;

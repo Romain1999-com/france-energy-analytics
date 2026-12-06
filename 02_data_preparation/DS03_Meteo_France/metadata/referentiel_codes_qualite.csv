@@ -1,0 +1,5 @@
+﻿code;definition;traitement
+0;Donnee protegee - validation definitive;CONSERVER
+1;Donnee validee;CONSERVER
+2;Donnee douteuse en cours de verification;EXCLURE LA MESURE
+9;Donnee filtree - premiers controles passes;CONSERVER

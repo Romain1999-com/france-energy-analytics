@@ -1,0 +1,34 @@
+﻿famille;variable
+Meteorologie;meteo_T
+Meteorologie;meteo_TN
+Meteorologie;meteo_TX
+Meteorologie;meteo_RR1
+Meteorologie;meteo_FF
+Meteorologie;meteo_DD
+Meteorologie;meteo_U
+Meteorologie;meteo_TD
+Meteorologie;meteo_FXI
+Meteorologie;meteo_FXY
+Meteorologie;meteo_PSTAT
+Meteorologie;meteo_PMER
+Calendrier;annee
+Calendrier;mois
+Calendrier;trimestre
+Calendrier;jour_mois
+Calendrier;jour_semaine
+Calendrier;heure_locale
+Calendrier;weekend
+Calendrier;heure_ete
+Variables cycliques;heure_sin
+Variables cycliques;heure_cos
+Variables cycliques;jour_semaine_sin
+Variables cycliques;jour_semaine_cos
+Variables cycliques;mois_sin
+Variables cycliques;mois_cos
+Consommations retardees;consommation_lag_1h
+Consommations retardees;consommation_lag_24h
+Consommations retardees;consommation_lag_48h
+Consommations retardees;consommation_lag_168h
+Moyennes mobiles;consommation_moyenne_24h
+Moyennes mobiles;consommation_moyenne_168h
+Demographie;population_totale

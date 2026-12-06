@@ -1,0 +1,71 @@
+﻿niveau;variable;presents_principal;presents_strict;valeurs_ecartees
+national;energie_Consommation (MW);43819;43818;1
+national;energie_Prévision J-1 (MW);43819;43814;5
+national;energie_Prévision J (MW);43771;43766;5
+national;energie_Fioul (MW);43819;43818;1
+national;energie_Charbon (MW);43819;43819;0
+national;energie_Gaz (MW);43819;43818;1
+national;energie_Nucléaire (MW);43819;43818;1
+national;energie_Eolien (MW);43819;43818;1
+national;energie_Solaire (MW);43819;43819;0
+national;energie_Hydraulique (MW);43819;43818;1
+national;energie_Pompage (MW);43819;43818;1
+national;energie_Bioénergies (MW);43819;43818;1
+national;energie_Ech. physiques (MW);43819;43818;1
+national;energie_Taux de CO2 (g/kWh);43819;43819;0
+national;energie_Ech. comm. Angleterre (MW);43819;43816;3
+national;energie_Ech. comm. Espagne (MW);43819;43817;2
+national;energie_Ech. comm. Italie (MW);43819;43815;4
+national;energie_Ech. comm. Suisse (MW);43819;43815;4
+national;energie_Ech. comm. Allemagne-Belgique (MW);43819;43814;5
+national;energie_Fioul - TAC (MW);43819;43819;0
+national;energie_Fioul - Cogénération (MW);43819;43818;1
+national;energie_Fioul - Autres (MW);43819;43819;0
+national;energie_Gaz - TAC (MW);43819;43819;0
+national;energie_Gaz - Cogénération (MW);43819;43819;0
+national;energie_Gaz - CCG (MW);43819;43818;1
+national;energie_Gaz - Autres (MW);43819;43818;1
+national;energie_Hydraulique - Fil de l'eau + éclusée (MW);43819;43818;1
+national;energie_Hydraulique - Lacs (MW);43819;43818;1
+national;energie_Hydraulique - STEP turbinage (MW);43819;43818;1
+national;energie_Bioénergies - Déchets (MW);43819;43818;1
+national;energie_Bioénergies - Biomasse (MW);43819;43818;1
+national;energie_Bioénergies - Biogaz (MW);43819;43818;1
+national;energie_Thermique_calcule (MW);43819;43818;1
+national;energie_Production_totale_calculee (MW);43819;43818;1
+national;energie_Production_renouvelable_calculee (MW);43819;43818;1
+national;energie_Consommation_estimee (MWh);43819;43818;1
+national;energie_Production_estimee (MWh);43819;43818;1
+national;energie_Production_renouvelable_estimee (MWh);43819;43818;1
+national;energie_Part_renouvelable_calculee (%);43819;43818;1
+regional;energie_Consommation (MW);525828;525816;12
+regional;energie_Thermique (MW);525828;525822;6
+regional;energie_Nucléaire (MW);525828;525821;7
+regional;energie_Eolien (MW);525828;525816;12
+regional;energie_Solaire (MW);525828;525828;0
+regional;energie_Hydraulique (MW);525828;525821;7
+regional;energie_Pompage (MW);525828;525825;3
+regional;energie_Bioénergies (MW);525828;525818;10
+regional;energie_Ech. physiques (MW);525828;525816;12
+regional;energie_Eolien terrestre;210504;210492;12
+regional;energie_Eolien offshore;210504;210501;3
+regional;energie_TCO Thermique (%);525828;525816;12
+regional;energie_TCO Nucléaire (%);525828;525816;12
+regional;energie_TCO Eolien (%);525828;525816;12
+regional;energie_TCO Solaire (%);525828;525816;12
+regional;energie_TCO Hydraulique (%);525828;525816;12
+regional;energie_TCO Bioénergies (%);525828;525816;12
+regional;energie_TCH Thermique (%);525828;525822;6
+regional;energie_TCH Nucléaire (%);306733;306726;7
+regional;energie_TCH Eolien (%);525828;525816;12
+regional;energie_TCH Solaire (%);525828;525828;0
+regional;energie_TCH Hydraulique (%);525828;525821;7
+regional;energie_TCH Bioénergies (%);525828;525818;10
+regional;energie_Production_totale_calculee (MW);525828;525816;12
+regional;energie_Production_renouvelable_calculee (MW);525828;525816;12
+regional;energie_Consommation_estimee (MWh);525828;525816;12
+regional;energie_Production_estimee (MWh);525828;525816;12
+regional;energie_Production_renouvelable_estimee (MWh);525828;525816;12
+regional;energie_Part_renouvelable_calculee (%);525828;525816;12
+regional;consommation_estimee_kWh_par_habitant;525828;525816;12
+regional;production_estimee_kWh_par_habitant;525828;525816;12

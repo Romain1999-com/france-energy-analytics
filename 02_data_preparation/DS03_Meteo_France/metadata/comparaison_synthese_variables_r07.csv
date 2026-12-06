@@ -1,0 +1,7 @@
+﻿variable,decision_analytique,nombre_occurrences_recalcule,nombre_occurrences_reference,_merge,concordance_effectifs,concordance_globale
+FF,EXCLUSION_ANALYTIQUE_PRINCIPALE,25,25,both,True,True
+FXI,EXCLUSION_ANALYTIQUE_PRINCIPALE,13,13,both,True,True
+PMER,UTILISATION_CONDITIONNELLE,5,5,both,True,True
+T,UTILISATION_CONDITIONNELLE,2,2,both,True,True
+TD,UTILISATION_CONDITIONNELLE,3,3,both,True,True
+U,UTILISATION_CONDITIONNELLE,1,1,both,True,True

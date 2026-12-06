@@ -1,0 +1,2 @@
+﻿etape,nombre_fichiers_traites,nombre_enregistrements_parcourus,nombre_blocs_traites,nombre_occurrences_attendues,nombre_occurrences_extraites,nombre_variables,nombre_departements,nombre_controles,nombre_controles_valides,tolerance_horodatage_historique_secondes,nombre_avertissements_horodatage,ecart_horodatage_maximal_secondes,modification_sources,evaluation_individuelle_effectuee,nettoyage_definitif_effectue,statut_extraction
+7.8.4.2,4,1999906,42,49,49,6,4,20,20,1.0,1,1.0,False,False,False,EXTRACTION_R07_VALIDEE

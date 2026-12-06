@@ -1,0 +1,2 @@
+﻿etape,nombre_occurrences,nombre_fichiers,nombre_stations,enregistrements_parcourus,nombre_blocs,fenetre_avant_heures,fenetre_apres_heures,lignes_contexte,couvertures_completes,couvertures_partielles,nombre_controles,nombre_controles_valides,modification_sources,evaluation_individuelle_effectuee,statut
+7.8.4.3.1,49,4,5,1999906,42,48,48,4692,38,11,18,18,False,False,EXTRACTION_CONTEXTE_R07_VALIDEE

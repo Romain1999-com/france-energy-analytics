@@ -1,0 +1,12 @@
+﻿id;theme;reserve
+ML_R01;Horizon;Estimation horaire conditionnelle, non assimilee a une prevision J-1.
+ML_R02;Meteorologie;Utilisation de meteorologie contemporaine observee et non de previsions meteorologiques.
+ML_R03;Historique;Disponibilite supposee des consommations reelles passees dans le protocole glissant.
+ML_R04;Comparaison RTE;Horizons et informations disponibles non strictement equivalents.
+ML_R05;Permutation;Les permutations peuvent produire des combinaisons temporelles non realistes.
+ML_R06;Correlation;Les importances des variables correlees ne sont pas independantes ni additives.
+ML_R07;Causalite;L'importance mesure la dependance du modele et ne demontre pas une relation causale.
+ML_R08;Modes;Les modes principal et strict partagent la majorite de leurs observations.
+ML_R09;Demographie;Population annuelle constante au sein d'une meme annee de validation.
+ML_R10;Selection des variables;La couverture des variables meteorologiques a ete examinee sur la periode complete.
+ML_R11;Test final;Les erreurs 2025 sont analysees a titre descriptif, sans optimisation du modele.

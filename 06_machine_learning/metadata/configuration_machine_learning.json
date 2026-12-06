@@ -1,0 +1,79 @@
+{
+    "configuration": {
+        "projet": "France Energy Analytics",
+        "phase": 15,
+        "etape": "15.2.3",
+        "annee_debut": 2021,
+        "annee_fin": 2025,
+        "nombre_regions": 12,
+        "granularite": "horaire",
+        "modes": [
+            "principal",
+            "strict"
+        ],
+        "random_state": 42,
+        "separateur_csv": ";",
+        "encodage_csv": "utf-8-sig",
+        "modification_sources": false,
+        "duplication_tables_analytiques": false,
+        "statut": "INITIALISATION_MACHINE_LEARNING_VALIDEE"
+    },
+    "environnement": {
+        "date_initialisation": "2026-12-06T08:57:38",
+        "python": "3.13.18",
+        "pandas": "2.2.3",
+        "numpy": "2.4.6",
+        "scikit_learn": "1.6.1",
+        "matplotlib": "3.10.0",
+        "joblib": "1.6.0",
+        "systeme": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "processeurs_logiques": 2,
+        "ram_totale_gio": 12.67,
+        "ram_disponible_gio": 11.23,
+        "stockage_colab_total_gio": 107.72,
+        "stockage_colab_libre_gio": 107.61,
+        "random_state": 42
+    },
+    "repertoires": {
+        "root": "/content/drive/MyDrive/Projet_Final_Data_Analyst/04_Machine_Learning",
+        "data": "/content/drive/MyDrive/Projet_Final_Data_Analyst/04_Machine_Learning/data",
+        "models": "/content/drive/MyDrive/Projet_Final_Data_Analyst/04_Machine_Learning/models",
+        "results": "/content/drive/MyDrive/Projet_Final_Data_Analyst/04_Machine_Learning/results",
+        "figures": "/content/drive/MyDrive/Projet_Final_Data_Analyst/04_Machine_Learning/figures",
+        "metadata": "/content/drive/MyDrive/Projet_Final_Data_Analyst/04_Machine_Learning/metadata",
+        "logs": "/content/drive/MyDrive/Projet_Final_Data_Analyst/04_Machine_Learning/logs"
+    },
+    "tables_analytiques": {
+        "national_principal": "/content/drive/MyDrive/Projet_Final_Data_Analyst/01_Harmonisation_Intersources/energie_meteo_population_national_principal.csv",
+        "national_strict": "/content/drive/MyDrive/Projet_Final_Data_Analyst/01_Harmonisation_Intersources/energie_meteo_population_national_strict.csv",
+        "regional_principal": "/content/drive/MyDrive/Projet_Final_Data_Analyst/01_Harmonisation_Intersources/energie_meteo_population_regional_principal.csv",
+        "regional_strict": "/content/drive/MyDrive/Projet_Final_Data_Analyst/01_Harmonisation_Intersources/energie_meteo_population_regional_strict.csv"
+    },
+    "documents_validation": {
+        "bilan_validation": "/content/drive/MyDrive/Projet_Final_Data_Analyst/02_Validation_Finale/bilan_validation_finale.csv",
+        "controles_validation": "/content/drive/MyDrive/Projet_Final_Data_Analyst/02_Validation_Finale/controles_validation_finale.csv",
+        "comparaison_modes": "/content/drive/MyDrive/Projet_Final_Data_Analyst/02_Validation_Finale/comparaison_modes_finale.csv",
+        "dictionnaire": "/content/drive/MyDrive/Projet_Final_Data_Analyst/02_Validation_Finale/dictionnaire_final.csv",
+        "indicateurs_annuels": "/content/drive/MyDrive/Projet_Final_Data_Analyst/02_Validation_Finale/indicateurs_annuels_observes.csv",
+        "reserves_methodologiques": "/content/drive/MyDrive/Projet_Final_Data_Analyst/02_Validation_Finale/reserves_methodologiques_finales.csv",
+        "integrite": "/content/drive/MyDrive/Projet_Final_Data_Analyst/02_Validation_Finale/integrite_validation_finale.csv",
+        "manifeste": "/content/drive/MyDrive/Projet_Final_Data_Analyst/02_Validation_Finale/manifeste_validation_finale.csv",
+        "registre_livraison": "/content/drive/MyDrive/Projet_Final_Data_Analyst/02_Validation_Finale/registre_livraison_donnees.csv"
+    },
+    "referentiels": {
+        "calendrier": "/content/drive/MyDrive/Projet_Final_Data_Analyst/00_Referentiels_Communs/dim_calendrier_horaire.csv",
+        "regions": "/content/drive/MyDrive/Projet_Final_Data_Analyst/00_Referentiels_Communs/dim_region.csv"
+    },
+    "lignes_attendues": {
+        "national_principal": 43824,
+        "national_strict": 43824,
+        "regional_principal": 525888,
+        "regional_strict": 525888
+    },
+    "colonnes_attendues": {
+        "national_principal": 59,
+        "national_strict": 59,
+        "regional_principal": 52,
+        "regional_strict": 52
+    }
+}

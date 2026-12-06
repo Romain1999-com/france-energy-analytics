@@ -1,0 +1,23 @@
+﻿controle,statut
+Extraction contextuelle validee,OK
+Nombre de lignes contextuelles,OK
+Nombre d'occurrences analysees,OK
+Unicite des identifiants,OK
+Concordance des identifiants,OK
+Nombre de variables,OK
+Nombre de stations,OK
+Nombre de departements,OK
+Conservation des valeurs originales,OK
+Conservation des codes qualite,OK
+Codes qualite R07 exclusivement,OK
+Nombre de references valide,OK
+Persistance comprise entre 1 et 97 heures,OK
+Controles physiques pour toutes les occurrences,OK
+Unicite des controles physiques,OK
+Couvertures completes conservees,OK
+Couvertures partielles conservees,OK
+Concordance synthese variables,OK
+Concordance synthese stations,OK
+Nombre de signaux coherent,OK
+Decisions finales non anticipees,OK
+Fichiers d'entree inalteres SHA256,OK

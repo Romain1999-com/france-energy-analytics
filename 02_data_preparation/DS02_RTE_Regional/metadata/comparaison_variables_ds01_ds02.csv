@@ -1,0 +1,51 @@
+﻿variable,presente_ds01,presente_ds02,statut
+Bioénergies (MW),True,True,COMMUNE_NOM_EXACT
+Bioénergies - Biogaz (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Bioénergies - Biomasse (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Bioénergies - Déchets (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Charbon (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Column 30,False,True,SPECIFIQUE_A_UNE_SOURCE
+Consommation (MW),True,True,COMMUNE_NOM_EXACT
+Déstockage batterie,False,True,SPECIFIQUE_A_UNE_SOURCE
+Ech. comm. Allemagne-Belgique (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Ech. comm. Angleterre (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Ech. comm. Espagne (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Ech. comm. Italie (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Ech. comm. Suisse (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Ech. physiques (MW),True,True,COMMUNE_NOM_EXACT
+Eolien (MW),True,True,COMMUNE_NOM_EXACT
+Eolien offshore,False,True,SPECIFIQUE_A_UNE_SOURCE
+Eolien terrestre,False,True,SPECIFIQUE_A_UNE_SOURCE
+Fioul (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Fioul - Autres (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Fioul - Cogénération (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Fioul - TAC (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Gaz (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Gaz - Autres (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Gaz - CCG (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Gaz - Cogénération (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Gaz - TAC (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Hydraulique (MW),True,True,COMMUNE_NOM_EXACT
+Hydraulique - Fil de l'eau + éclusée (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Hydraulique - Lacs (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Hydraulique - STEP turbinage (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Nucléaire (MW),True,True,COMMUNE_NOM_EXACT
+Pompage (MW),True,True,COMMUNE_NOM_EXACT
+Prévision J (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Prévision J-1 (MW),True,False,SPECIFIQUE_A_UNE_SOURCE
+Solaire (MW),True,True,COMMUNE_NOM_EXACT
+Stockage batterie,False,True,SPECIFIQUE_A_UNE_SOURCE
+TCH Bioénergies (%),False,True,SPECIFIQUE_A_UNE_SOURCE
+TCH Eolien (%),False,True,SPECIFIQUE_A_UNE_SOURCE
+TCH Hydraulique (%),False,True,SPECIFIQUE_A_UNE_SOURCE
+TCH Nucléaire (%),False,True,SPECIFIQUE_A_UNE_SOURCE
+TCH Solaire (%),False,True,SPECIFIQUE_A_UNE_SOURCE
+TCH Thermique (%),False,True,SPECIFIQUE_A_UNE_SOURCE
+TCO Bioénergies (%),False,True,SPECIFIQUE_A_UNE_SOURCE
+TCO Eolien (%),False,True,SPECIFIQUE_A_UNE_SOURCE
+TCO Hydraulique (%),False,True,SPECIFIQUE_A_UNE_SOURCE
+TCO Nucléaire (%),False,True,SPECIFIQUE_A_UNE_SOURCE
+TCO Solaire (%),False,True,SPECIFIQUE_A_UNE_SOURCE
+TCO Thermique (%),False,True,SPECIFIQUE_A_UNE_SOURCE
+Taux de CO2 (g/kWh),True,False,SPECIFIQUE_A_UNE_SOURCE
+Thermique (MW),False,True,SPECIFIQUE_A_UNE_SOURCE

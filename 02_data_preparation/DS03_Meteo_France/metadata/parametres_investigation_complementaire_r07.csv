@@ -1,0 +1,9 @@
+﻿parametre,valeur,nature
+magnus_A,17.62,CONSTANTE_APPROXIMATION
+magnus_B,243.12,CONSTANTE_APPROXIMATION
+temperature_min,-45.0,DOMAINE_EXPLORATOIRE
+temperature_max,60.0,DOMAINE_EXPLORATOIRE
+ecart_humidite_points,5.0,SEUIL_PROJET
+score_robuste_pression,3.5,SEUIL_EXPLORATOIRE
+minimum_references,5,CHOIX_PROJET
+codes_favorables,0|1,POLITIQUE_QUALITE_PROJET

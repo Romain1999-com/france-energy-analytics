@@ -1,0 +1,116 @@
+controle;statut
+Empreinte manifeste REC05A;OK
+Six fichiers REC05A;OK
+SHA256 - p09_regional_horaire_long.parquet;OK
+SHA256 - p09_national_horaire_long.parquet;OK
+SHA256 - p09_couverture_regionale.parquet;OK
+SHA256 - p09_couverture_nationale.parquet;OK
+SHA256 - p09_bilan_regions.parquet;OK
+SHA256 - p09_controles_rec05a.parquet;OK
+43824 heures uniques;OK
+NATIONAL - Volume initial conforme;OK
+NATIONAL - Trois variables attendues;OK
+NATIONAL - Deux modes attendus;OK
+NATIONAL - Unicite format long;OK
+NATIONAL - Aucune cle manquante;OK
+NATIONAL - Indicateurs obligatoires disponibles;OK
+NATIONAL - Volume grille horaire;OK
+NATIONAL - Unicite grille horaire;OK
+NATIONAL - Calendrier conforme;OK
+NATIONAL - Volume glo_reference;OK
+NATIONAL - Cles glo_reference;OK
+NATIONAL - Volume glo_complementaire;OK
+NATIONAL - Cles glo_complementaire;OK
+NATIONAL - Volume ins_reference;OK
+NATIONAL - Cles ins_reference;OK
+NATIONAL - Volume ins_complementaire;OK
+NATIONAL - Cles ins_complementaire;OK
+NATIONAL - Volume n_reference;OK
+NATIONAL - Cles n_reference;OK
+NATIONAL - Volume n_complementaire;OK
+NATIONAL - Cles n_complementaire;OK
+NATIONAL - Volume final conforme;OK
+NATIONAL - Unicite finale;OK
+NATIONAL - Colonnes finales uniques;OK
+NATIONAL - Nombre de colonnes conforme;OK
+NATIONAL - Conservation exacte glo_reference;OK
+NATIONAL - Absence imputation glo_reference;OK
+NATIONAL - Contributions Q9 conformes glo_reference;OK
+NATIONAL - Aucun Q9 glo_reference;OK
+NATIONAL - Conservation exacte glo_complementaire;OK
+NATIONAL - Absence imputation glo_complementaire;OK
+NATIONAL - Contributions Q9 conformes glo_complementaire;OK
+NATIONAL - Conservation exacte ins_reference;OK
+NATIONAL - Absence imputation ins_reference;OK
+NATIONAL - Contributions Q9 conformes ins_reference;OK
+NATIONAL - Aucun Q9 ins_reference;OK
+NATIONAL - Conservation exacte ins_complementaire;OK
+NATIONAL - Absence imputation ins_complementaire;OK
+NATIONAL - Contributions Q9 conformes ins_complementaire;OK
+NATIONAL - Conservation exacte n_reference;OK
+NATIONAL - Absence imputation n_reference;OK
+NATIONAL - Contributions Q9 conformes n_reference;OK
+NATIONAL - Aucun Q9 n_reference;OK
+NATIONAL - Conservation exacte n_complementaire;OK
+NATIONAL - Absence imputation n_complementaire;OK
+NATIONAL - Contributions Q9 conformes n_complementaire;OK
+NATIONAL - Conservation des contributions GLO;OK
+NATIONAL - Conservation des contributions INS;OK
+NATIONAL - Conservation des contributions N;OK
+REGIONAL - Douze regions;OK
+REGIONAL - Volume initial conforme;OK
+REGIONAL - Trois variables attendues;OK
+REGIONAL - Deux modes attendus;OK
+REGIONAL - Unicite format long;OK
+REGIONAL - Aucune cle manquante;OK
+REGIONAL - Indicateurs obligatoires disponibles;OK
+REGIONAL - Volume grille horaire;OK
+REGIONAL - Unicite grille horaire;OK
+REGIONAL - Calendrier conforme;OK
+REGIONAL - Volume glo_reference;OK
+REGIONAL - Cles glo_reference;OK
+REGIONAL - Volume glo_complementaire;OK
+REGIONAL - Cles glo_complementaire;OK
+REGIONAL - Volume ins_reference;OK
+REGIONAL - Cles ins_reference;OK
+REGIONAL - Volume ins_complementaire;OK
+REGIONAL - Cles ins_complementaire;OK
+REGIONAL - Volume n_reference;OK
+REGIONAL - Cles n_reference;OK
+REGIONAL - Volume n_complementaire;OK
+REGIONAL - Cles n_complementaire;OK
+REGIONAL - Volume final conforme;OK
+REGIONAL - Unicite finale;OK
+REGIONAL - Colonnes finales uniques;OK
+REGIONAL - Nombre de colonnes conforme;OK
+REGIONAL - Conservation exacte glo_reference;OK
+REGIONAL - Absence imputation glo_reference;OK
+REGIONAL - Contributions Q9 conformes glo_reference;OK
+REGIONAL - Aucun Q9 glo_reference;OK
+REGIONAL - Conservation exacte glo_complementaire;OK
+REGIONAL - Absence imputation glo_complementaire;OK
+REGIONAL - Contributions Q9 conformes glo_complementaire;OK
+REGIONAL - Conservation exacte ins_reference;OK
+REGIONAL - Absence imputation ins_reference;OK
+REGIONAL - Contributions Q9 conformes ins_reference;OK
+REGIONAL - Aucun Q9 ins_reference;OK
+REGIONAL - Conservation exacte ins_complementaire;OK
+REGIONAL - Absence imputation ins_complementaire;OK
+REGIONAL - Contributions Q9 conformes ins_complementaire;OK
+REGIONAL - Conservation exacte n_reference;OK
+REGIONAL - Absence imputation n_reference;OK
+REGIONAL - Contributions Q9 conformes n_reference;OK
+REGIONAL - Aucun Q9 n_reference;OK
+REGIONAL - Conservation exacte n_complementaire;OK
+REGIONAL - Absence imputation n_complementaire;OK
+REGIONAL - Contributions Q9 conformes n_complementaire;OK
+REGIONAL - Conservation des contributions GLO;OK
+REGIONAL - Conservation des contributions INS;OK
+REGIONAL - Conservation des contributions N;OK
+Douze combinaisons analytiques;OK
+Toutes les valeurs conservees;OK
+569712 lignes horaires finales;OK
+Relecture exacte - p09_meteo_national_large.parquet;OK
+Relecture exacte - p09_meteo_regional_large.parquet;OK
+Relecture exacte - diagnostics_rec06b.csv;OK
+Relecture exacte - dictionnaire_rec06b.csv;OK

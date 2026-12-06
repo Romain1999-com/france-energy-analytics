@@ -1,0 +1,75 @@
+{
+    "source": "Meteo-France",
+    "periode": {
+        "annee_debut": 2021,
+        "annee_fin": 2025
+    },
+    "geographie": {
+        "perimetre": "France metropolitaine",
+        "nombre_departements": 96,
+        "nombre_codes_sources": 95,
+        "code_source_corse": "20",
+        "departements_corse": [
+            "2A",
+            "2B"
+        ],
+        "distinction_corse_a_verifier": true
+    },
+    "granularite_source": "station-heure",
+    "cle_observation": [
+        "NUM_POSTE",
+        "AAAAMMJJHH"
+    ],
+    "qualite": {
+        "codes_officiels": {
+            "0": "Donnee protegee - validation definitive",
+            "1": "Donnee validee",
+            "2": "Donnee douteuse en cours de verification",
+            "9": "Donnee filtree - premiers controles passes"
+        },
+        "codes_acceptes": [
+            0,
+            1,
+            9
+        ],
+        "codes_exclus": [
+            2
+        ],
+        "conserver_codes_qualite": true,
+        "code_manquant": "Controler",
+        "code_inconnu": "Controler",
+        "mesure_douteuse": "Remplacer par valeur manquante"
+    },
+    "valeurs_manquantes": {
+        "conserver_nan": true,
+        "remplacer_par_zero": false,
+        "imputation_automatique": false,
+        "supprimer_ligne_automatiquement": false
+    },
+    "doublons": {
+        "cle": [
+            "NUM_POSTE",
+            "AAAAMMJJHH"
+        ],
+        "doublons_identiques": "Supprimer",
+        "doublons_contradictoires": "Isoler et controler"
+    },
+    "types_donnees": {
+        "NUM_POSTE": "string",
+        "NOM_USUEL": "string",
+        "LAT": "float",
+        "LON": "float",
+        "ALTI": "numeric",
+        "AAAAMMJJHH": "datetime"
+    },
+    "traitement": {
+        "lecture_par_blocs": true,
+        "taille_bloc": 100000,
+        "conserver_fichiers_bruts": true,
+        "journaliser_erreurs": true,
+        "controler_integrite_gzip": true,
+        "verifier_schema_source": true,
+        "verifier_unites": true,
+        "verifier_reference_temporelle": true
+    }
+}

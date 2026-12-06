@@ -1,0 +1,2 @@
+﻿etape,nombre_occurrences,nombre_investigations_thermodynamiques,nombre_investigations_pression,nombre_occurrences_vent,nombre_episodes_vent,nombre_lignes_contexte_vent,nombre_controles,nombre_controles_valides,nombre_fichiers_entree_verifies,entrees_inchangees,modification_sources,suppression,imputation,modification_codes_qualite,decision_finale_effectuee,statut
+7.8.4.3.3.1,49,6,5,38,2,229,25,25,6,True,False,False,False,False,False,INVESTIGATION_COMPLEMENTAIRE_R07_VALIDEE

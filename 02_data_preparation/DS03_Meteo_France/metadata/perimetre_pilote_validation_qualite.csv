@@ -1,0 +1,3 @@
+﻿fichier,chemin,departement,taille_mo,nombre_colonnes,nombre_variables_requises,nombre_codes_requis,nombre_colonnes_manquantes,colonnes_manquantes,reference_audit_unique,enregistrements_reference,statut
+HOR_departement_91_periode_2020-2024.csv.gz,/content/drive/MyDrive/Projet_Final_Data_Analyst/DS03_Meteo_France/raw/HOR_departement_91_periode_2020-2024.csv.gz,91,10.12,206,15,15,0,,True,273800,OK
+HOR_departement_91_periode_2025-2026.csv.gz,/content/drive/MyDrive/Projet_Final_Data_Analyst/DS03_Meteo_France/raw/HOR_departement_91_periode_2025-2026.csv.gz,91,3.53,206,15,15,0,,True,100248,OK
